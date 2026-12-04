@@ -26,7 +26,33 @@ not tied to a merger or change of control.
 | Yahoo Finance via `yfinance` | Daily prices/volume (secondary features only) | Public, unofficial API |
 
 Data are frozen as of **2026-11-30**. Processed data are committed in `data/processed/`, so the
-analysis runs without any downloads. *Sizes: TBD*
+analysis runs without any downloads. SEC EDGAR data are U.S. government works in the public domain; Yahoo Finance
+prices are not redistributed (only derived 12-month statistics and monthly closes of defense/aerospace stocks).
+
+| Frozen data set | Size |
+|---|---|
+| Companies in the SEC universe (reported total assets 2011–2025) | 15,180 |
+| Firm-years (10-Ks filed 2012-01-01 to 2026-11-30, excluding financials and utilities) | 64,953 from 9,625 companies |
+| Firm-years with a known 12-month outcome (10-K filed by 2025-11-30) | 61,111 |
+| Distressed firm-years | 4,352 (7.1%): 610 bankruptcy, 4,048 financial delisting notice |
+| Defense / aerospace companies | 101 (911 firm-years) |
+| Firm-years with Yahoo Finance market features (secondary analysis) | 34,073 |
+
+| File | Content |
+|---|---|
+| `data/processed/firm_years.csv.gz` | One row per 10-K: financial-statement values as filed, labels |
+| `data/processed/companies.csv` | Company profile: SIC industry, filer category, ticker, defense/aerospace flag |
+| `data/processed/events_8k.csv` | Every Item 1.03 / 3.01 8-K and how it was classified |
+| `data/processed/market_features.csv.gz` | 12-month return, volatility, max drawdown, dollar volume before each 10-K |
+| `data/processed/defense_prices_monthly.csv` | Monthly adjusted closes of defense/aerospace stocks |
+| `data/processed/manifest.json` | Freeze date and the counts above |
+
+**How the label was cleaned.** 8-K item numbers alone mislabel many companies. A bankruptcy 8-K counts only if
+the company itself (not just a subsidiary) is a debtor. A delisting notice counts only if it is not tied to a
+merger and describes a *financial* compliance failure (share price below $1, equity shortfall, late 10-K/10-Q,
+bankruptcy, suspension by the exchange); voluntary exchange transfers, deregistrations and governance notices are
+excluded. This uses the text of the 8-K item section only to build the label; no filing text is a model input.
+A random sample of counted and excluded events is in `results/tables/label_validation_sample.csv` for review.
 
 ## Repository layout
 ```

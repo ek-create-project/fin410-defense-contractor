@@ -1,0 +1,14 @@
+{
+  "freeze_date": "2026-11-30",
+  "first_10k_filing_date": "2012-01-01",
+  "horizon_days": 365,
+  "companies_in_universe": 15180,
+  "firm_years": 64953,
+  "firm_year_companies": 9625,
+  "labelled_firm_years": 61111,
+  "distress_events_labelled": 4352,
+  "bankruptcy_events_labelled": 610,
+  "delisting_events_labelled": 4048,
+  "defense_aero_companies": 101,
+  "firm_years_with_market_features": 34073
+}
