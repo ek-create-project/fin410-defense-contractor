@@ -32,16 +32,16 @@ prices are not redistributed (only derived 12-month statistics and monthly close
 | Frozen data set | Size |
 |---|---|
 | Companies in the SEC universe (reported total assets 2011–2025) | 15,180 |
-| Firm-years (10-Ks filed 2012-01-01 to 2026-11-30, excluding financials and utilities) | 64,953 from 9,625 companies |
-| Firm-years with a known 12-month outcome (10-K filed by 2025-11-30) | 61,111 |
-| Distressed firm-years | 4,322 (7.1%): 610 bankruptcy, 4,018 financial delisting notice |
-| Defense / aerospace companies | 101 (911 firm-years) |
-| Firm-years with Yahoo Finance market features (secondary analysis) | 34,073 |
+| Firm-years (10-Ks filed 2012-01-01 to 2026-11-30, excluding financials, utilities and SPACs) | 64,739 from 9,530 companies |
+| Firm-years with a known 12-month outcome (10-K filed by 2025-11-30) | 60,929 |
+| Distressed firm-years | 4,260 (7.0%): 610 bankruptcy, 3,956 financial delisting notice |
+| Defense / aerospace companies | 100 (909 firm-years) |
+| Firm-years with Yahoo Finance market features (secondary analysis) | 34,038 |
 
 | File | Content |
 |---|---|
 | `data/processed/firm_years.csv.gz` | One row per 10-K: financial-statement values as filed, labels |
-| `data/processed/companies.csv` | Company profile: SIC industry, filer category, ticker, defense/aerospace flag |
+| `data/processed/companies.csv` | Company profile: SIC industry, filer category, ticker, defense/aerospace and SPAC flags |
 | `data/processed/events_8k.csv` | Every Item 1.03 / 3.01 8-K and how it was classified |
 | `data/processed/market_features.csv.gz` | 12-month return, volatility, max drawdown, dollar volume before each 10-K |
 | `data/processed/defense_prices_monthly.csv` | Monthly adjusted closes of defense/aerospace stocks |
@@ -55,9 +55,15 @@ warrant-only delistings and the 2021 wave of late filings caused by SPAC warrant
 excluded. This uses the text of the 8-K item section only to build the label; no filing text is a model input.
 A random sample of counted and excluded events is in `results/tables/label_validation_sample.csv` for review.
 
+**SPACs are excluded.** Special purpose acquisition companies (shells that hold IPO money in trust until they
+merge with a private company) normally carry SEC code 6770 and are excluded with the financial companies. 97
+SPACs filed under an operating industry code (e.g. FACT II Acquisition Corp. under "aircraft parts") are also
+removed: name contains "Acquisition Corp/Co/Inc", "Merger Corp" or "Blank Check" and no revenue in any 10-K.
+Their delisting notices reflect missed merger deadlines, not failing businesses (33% "distress" rate vs 7%).
+
 ## Repository layout
 ```
-notebooks/   01_data_collection.ipynb (downloads; optional to re-run), 02_analysis.ipynb (TBD)
+notebooks/   01_data_collection.ipynb (downloads; optional to re-run), 02_analysis.ipynb (all results)
 data/        processed/ (frozen, committed)  raw/ (download cache, not committed)
 results/     figures/ and tables/ produced by the notebooks
 ai_log/      prompts given to the AI coding agent and notes on what was kept/fixed

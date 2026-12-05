@@ -1,5 +1,5 @@
 model,settings,val_roc_auc,val_avg_precision
-Altman Z'' (benchmark),-,0.677168,0.165373
-Logistic regression,"{""C"": 10.0}",0.789454,0.389811
-Random forest,"{""min_samples_leaf"": 50, ""max_features"": 0.4, ""n_estimators"": 400}",0.875753,0.503567
-Gradient boosting,"{""learning_rate"": 0.03, ""max_leaf_nodes"": 15, ""max_iter"": 400}",0.879068,0.482826
+Altman Z'' (benchmark),-,0.677493,0.164158
+Logistic regression,"{""C"": 1.0}",0.797087,0.394176
+Random forest,"{""min_samples_leaf"": 50, ""max_features"": 0.4, ""n_estimators"": 400}",0.87925,0.506544
+Gradient boosting,"{""learning_rate"": 0.03, ""max_leaf_nodes"": 31, ""max_iter"": 400}",0.878867,0.493608

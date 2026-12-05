@@ -1,15 +1,15 @@
 model,params,val_avg_precision,val_roc_auc
-Logistic regression,"{""C"": 0.01}",0.388634,0.789203
-Logistic regression,"{""C"": 0.1}",0.388919,0.789195
-Logistic regression,"{""C"": 1.0}",0.38972,0.789432
-Logistic regression,"{""C"": 10.0}",0.389811,0.789454
-Random forest,"{""min_samples_leaf"": 5, ""max_features"": 0.2, ""n_estimators"": 400}",0.486061,0.871192
-Random forest,"{""min_samples_leaf"": 5, ""max_features"": 0.4, ""n_estimators"": 400}",0.478817,0.866873
-Random forest,"{""min_samples_leaf"": 20, ""max_features"": 0.2, ""n_estimators"": 400}",0.500739,0.877065
-Random forest,"{""min_samples_leaf"": 20, ""max_features"": 0.4, ""n_estimators"": 400}",0.493945,0.874894
-Random forest,"{""min_samples_leaf"": 50, ""max_features"": 0.2, ""n_estimators"": 400}",0.500487,0.878016
-Random forest,"{""min_samples_leaf"": 50, ""max_features"": 0.4, ""n_estimators"": 400}",0.503567,0.875753
-Gradient boosting,"{""learning_rate"": 0.03, ""max_leaf_nodes"": 15, ""max_iter"": 400}",0.482826,0.879068
-Gradient boosting,"{""learning_rate"": 0.03, ""max_leaf_nodes"": 31, ""max_iter"": 400}",0.480839,0.876193
-Gradient boosting,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 15, ""max_iter"": 400}",0.467489,0.872513
-Gradient boosting,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 31, ""max_iter"": 400}",0.462719,0.8652
+Logistic regression,"{""C"": 0.01}",0.39266,0.797081
+Logistic regression,"{""C"": 0.1}",0.39382,0.796992
+Logistic regression,"{""C"": 1.0}",0.394176,0.797087
+Logistic regression,"{""C"": 10.0}",0.393322,0.797153
+Random forest,"{""min_samples_leaf"": 5, ""max_features"": 0.2, ""n_estimators"": 400}",0.488409,0.872562
+Random forest,"{""min_samples_leaf"": 5, ""max_features"": 0.4, ""n_estimators"": 400}",0.483597,0.869075
+Random forest,"{""min_samples_leaf"": 20, ""max_features"": 0.2, ""n_estimators"": 400}",0.501539,0.87885
+Random forest,"{""min_samples_leaf"": 20, ""max_features"": 0.4, ""n_estimators"": 400}",0.500882,0.876893
+Random forest,"{""min_samples_leaf"": 50, ""max_features"": 0.2, ""n_estimators"": 400}",0.505952,0.880315
+Random forest,"{""min_samples_leaf"": 50, ""max_features"": 0.4, ""n_estimators"": 400}",0.506544,0.87925
+Gradient boosting,"{""learning_rate"": 0.03, ""max_leaf_nodes"": 15, ""max_iter"": 400}",0.493126,0.882668
+Gradient boosting,"{""learning_rate"": 0.03, ""max_leaf_nodes"": 31, ""max_iter"": 400}",0.493608,0.878867
+Gradient boosting,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 15, ""max_iter"": 400}",0.476248,0.872228
+Gradient boosting,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 31, ""max_iter"": 400}",0.458924,0.865328
