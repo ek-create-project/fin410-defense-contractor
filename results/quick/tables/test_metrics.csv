@@ -1,0 +1,5 @@
+model,ROC-AUC,ROC-AUC 95% CI,avg precision,AP 95% CI,precision @ 80% recall threshold,recall @ 80% recall threshold,F1 @ 80% recall threshold,flagged % @ 80% recall threshold,precision @ max-F1 threshold,recall @ max-F1 threshold,F1 @ max-F1 threshold,flagged % @ max-F1 threshold
+Altman Z'' (benchmark),0.754937,0.745–0.767,0.236028,0.225–0.250,0.190837,0.918919,0.31604,61.787241,0.274072,0.780013,0.405622,36.519074
+Logistic regression,0.843346,0.834–0.855,0.459341,0.438–0.485,0.256595,0.874293,0.396748,43.721268,0.377286,0.674419,0.483878,22.937334
+Random forest,0.905334,0.899–0.913,0.547177,0.522–0.575,0.335771,0.923319,0.492457,35.285104,0.491221,0.738529,0.590008,19.291878
+Gradient boosting,0.904501,0.897–0.912,0.550041,0.523–0.575,0.330225,0.912634,0.48497,35.462537,0.461223,0.777498,0.578984,21.630777
