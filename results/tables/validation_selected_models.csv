@@ -1,0 +1,5 @@
+model,settings,val_roc_auc,val_avg_precision
+Altman Z'' (benchmark),-,0.6776353040881814,0.16592613672183212
+Logistic regression,"{""C"": 1.0}",0.8002088564584138,0.39879116268263365
+Random forest,"{""min_samples_leaf"": 20, ""max_features"": 0.2, ""n_estimators"": 150}",0.8759494966192017,0.5008008859855606
+Gradient boosting,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 15, ""max_iter"": 150}",0.8826208336941093,0.49486873358102806

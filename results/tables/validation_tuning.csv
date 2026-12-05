@@ -1,0 +1,7 @@
+model,params,val_avg_precision,val_roc_auc,seconds
+Logistic regression,"{""C"": 0.1}",0.3984384232878997,0.8001910144494034,0.7
+Logistic regression,"{""C"": 1.0}",0.39879116268263365,0.8002088564584138,0.6
+Random forest,"{""min_samples_leaf"": 20, ""max_features"": 0.2, ""n_estimators"": 150}",0.5008008859855606,0.8759494966192017,4.1
+Random forest,"{""min_samples_leaf"": 20, ""max_features"": 0.4, ""n_estimators"": 150}",0.49987898568572336,0.8734663087769565,7.8
+Gradient boosting,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 15, ""max_iter"": 150}",0.49486873358102806,0.8826208336941093,0.5
+Gradient boosting,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 31, ""max_iter"": 150}",0.4916605435419431,0.8786942797994348,0.7

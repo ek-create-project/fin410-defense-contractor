@@ -24,7 +24,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 4187,0000004187-13-000079,8-K,2013-11-22,"3.01,9.01",False,True,False,True,False,True,timely file
 4187,0000004187-13-000053,8-K,2013-07-31,"3.01,5.02",False,True,False,True,False,False,
 4447,0000950142-25-001950,8-K,2025-07-18,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
-4457,0000004457-22-000110,8-K,2022-11-16,"3.01,9.01",False,True,False,True,False,False,holding company
+4457,0000004457-22-000110,8-K,2022-11-16,"3.01,9.01",False,True,False,True,False,False,"transfer the listing of the company’s common stock,   (the “common stock”), and the company’s series n non-voting common stock,   (the “non-voting common stock”) to the new york stock exchange"
 4515,0001193125-13-465950,8-K,2013-12-09,"2.01,3.01,7.01,9.01",False,True,True,True,False,False,
 4515,0001193125-13-408263,8-K,2013-10-23,"1.03,9.01",True,False,False,True,True,False,
 4515,0000909518-11-000394,8-K,2011-11-29,"1.03,2.04,5.02,8.01,9.01",True,False,False,True,True,False,
@@ -55,7 +55,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 6885,0000006885-19-000021,8-K,2019-02-01,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 7039,0001193125-22-182819,8-K,2022-06-27,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
 7332,0001104659-24-104962,8-K,2024-10-01,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,7.01,9.01",False,True,True,True,False,False,
-7789,0000892712-14-000911,8-K,2014-12-11,"3.01,9.01",False,True,False,True,False,False,
+7789,0000892712-14-000911,8-K,2014-12-11,"3.01,9.01",False,True,False,True,False,False,"transfer of the listing of the company’s common stock,   (the “common stock”), and its warrants (expiring november 21, 2018) (the “warrants”) from the nasdaq global select market (“nasdaq”) to the new york stock exchange"
 8146,0001193125-26-368764,8-K,2026-08-26,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
 8146,0001193125-17-316657,8-K,2017-10-23,3.01,False,True,True,True,False,False,
 8177,0001140361-26-046110,8-K,2026-11-30,"3.01,9.01",False,True,False,True,False,True,timely file
@@ -79,7 +79,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 8504,0001144204-17-053330,8-K,2017-10-20,"1.01,3.01,3.02,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
 8504,0001144204-17-002542,8-K,2017-01-18,"3.01,9.01",False,True,False,True,False,False,
 8504,0001144204-17-001780,8-K,2017-01-11,"3.01,9.01",False,True,False,True,False,False,
-8858,0000008858-18-000018,8-K,2018-04-26,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
+8858,0000008858-18-000018,8-K,2018-04-26,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 8868,0000950157-20-000022,8-K,2020-01-03,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 9263,0001193125-13-399744,8-K,2013-10-15,"1.01,2.01,2.03,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 9346,0000009346-21-000046,8-K,2021-06-01,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -516,7 +516,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 60876,0001193125-11-169521,8-K,2011-06-21,3.01,False,True,False,True,False,True,$1.00
 60876,0001193125-11-092567,8-K,2011-04-08,3.01,False,True,False,True,False,True,stockholders’ equity
 60876,0001193125-11-015082,8-K,2011-01-27,3.01,False,True,False,True,False,True,$1.00
-61004,0000061004-16-000050,8-K,2016-02-29,"3.01,8.01,9.01",False,True,False,True,False,True,abnormally low
+61004,0000061004-16-000050,8-K,2016-02-29,"3.01,8.01,9.01",False,True,False,True,False,False,
 61398,0001104659-24-107216,8-K,2024-10-09,"2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
 61398,0001104659-21-128967,8-K,2021-10-22,"3.01,7.01,9.01",False,True,False,True,False,False,
 61398,0001104659-20-104473,8-K,2020-09-11,3.01,False,True,False,True,False,True,bid price
@@ -577,7 +577,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 67625,0001493152-21-031855,8-K,2021-12-17,"3.01,5.07,9.01",False,True,True,True,False,False,
 67625,0001140361-21-034739,8-K,2021-10-18,3.01,False,True,False,True,False,False,
 67625,0000067625-10-000036,8-K,2010-05-18,"3.01,9.01",False,True,False,True,False,False,
-67716,0001104659-19-000025,8-K,2019-01-02,"1.01,3.01,3.03,5.02,5.03,9.01",False,True,False,True,False,True,$1.00
+67716,0001104659-19-000025,8-K,2019-01-02,"1.01,3.01,3.03,5.02,5.03,9.01",False,True,False,True,False,False,suspend
 68270,0000950103-17-012649,8-K,2017-12-21,"1.01,1.02,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 68709,0001493152-21-008209,8-K,2021-04-07,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 68709,0001104659-17-024216,8-K,2017-04-18,"3.01,5.02,9.01",False,True,False,True,False,False,
@@ -641,7 +641,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 74818,0001140361-14-037746,8-K,2014-10-09,"3.01,9.01",False,True,False,True,False,False,suspend
 75208,0001493152-24-026750,8-K,2024-07-10,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 75208,0001144204-16-109513,8-K,2016-06-23,"3.01,7.01,9.01",False,True,False,True,False,False,
-75208,0000903423-16-001085,8-K,2016-06-07,"3.01,5.03,9.01",False,True,False,True,False,False,
+75208,0000903423-16-001085,8-K,2016-06-07,"3.01,5.03,9.01",False,True,False,True,False,False,"transfer the listing of its class a common stock,   (“class a common stock”), from the nyse mkt to the new york stock exchange"
 75208,0000075208-12-000032,8-K,2012-11-15,"1.03,2.04,3.01,5.02,8.01,9.01",True,True,False,True,True,True,no longer suitable for listing
 75252,0001104659-26-129254,8-K,2026-11-18,"3.01,7.01,9.01",False,True,False,True,False,True,no longer suitable for listing
 75252,0001104659-26-120716,8-K,2026-10-30,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
@@ -804,7 +804,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 96793,0001641172-25-024195,8-K,2025-08-14,"2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
 96793,0000950170-25-094377,8-K,2025-07-08,"3.01,9.01",False,True,True,True,False,False,
 96831,0001193125-15-324575,8-K,2015-09-21,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
-96869,0001193125-16-481953,8-K,2016-02-26,3.01,False,True,False,True,False,True,abnormally low
+96869,0001193125-16-481953,8-K,2016-02-26,3.01,False,True,False,True,False,False,
 96885,0001185185-19-000353,8-K,2019-03-13,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
 96885,0001185185-18-002238,8-K,2018-12-26,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
 96885,0001185185-18-001478,8-K,2018-08-14,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
@@ -1063,7 +1063,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 315545,0001193125-17-143270,8-K,2017-04-27,3.01,False,True,False,True,False,True,abnormally low
 315545,0001193125-16-780888,8-K,2016-11-30,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
 315545,0001193125-16-740791,8-K,2016-10-18,"3.01,7.01,9.01",False,True,False,True,False,True,abnormally low
-315709,0001104659-26-113899,8-K,2026-10-06,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
+315709,0001104659-26-113899,8-K,2026-10-06,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 315849,0001104659-20-042749,8-K,2020-04-03,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 315852,0001193125-12-142560,8-K,2012-03-30,3.01,False,True,False,True,False,False,
 315858,0001193125-24-008970,8-K,2024-01-17,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -1102,7 +1102,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 318833,0000318833-22-000070,8-K,2022-07-15,"3.01,9.01",False,True,False,True,False,True,$1.00
 318833,0000318833-22-000057,8-K,2022-06-17,"3.01,7.01,9.01",False,True,False,True,False,True,shareholders’ equity
 318833,0001193125-22-028402,8-K,2022-02-04,3.01,False,True,False,True,False,True,$1.00
-318833,0001171843-11-003760,8-K,2011-12-21,"3.01,8.01,9.01",False,True,False,True,False,False,
+318833,0001171843-11-003760,8-K,2011-12-21,"3.01,8.01,9.01",False,True,False,True,False,False,"transfer the listing of its common stock,  , from the nasdaq to the new york stock exchange"
 318996,0001193125-19-302712,8-K,2019-11-27,"3.01,9.01",False,True,False,True,False,True,market capitalization
 318996,0001193125-19-296647,8-K,2019-11-20,"3.01,5.03,9.01",False,True,False,True,False,True,$1.00
 318996,0001193125-19-186178,8-K,2019-06-28,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
@@ -1184,7 +1184,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 351077,0000950123-11-004426,8-K,2011-01-21,3.01,False,True,False,True,False,True,bid price
 351077,0000950123-10-067293,8-K,2010-07-22,"2.02,3.01,8.01,9.01",False,True,False,True,False,True,bid price
 351231,0001104659-15-008898,8-K,2015-02-11,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
-351569,0000351569-24-000021,8-K,2024-07-12,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
+351569,0000351569-24-000021,8-K,2024-07-12,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 351789,0001140361-26-030505,8-K,2026-07-31,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 351817,0001193125-24-188988,8-K,2024-07-30,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,5.07,9.01",False,True,True,True,False,False,
 351817,0000351817-16-000054,8-K,2016-04-06,"1.03,9.01",True,False,False,True,True,False,
@@ -1562,8 +1562,8 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 725876,0001354488-16-006406,8-K,2016-02-29,3.01,False,True,True,True,False,False,
 725876,0001354488-15-005252,8-K,2015-11-23,3.01,False,True,True,True,False,False,
 725876,0001354488-15-005236,8-K,2015-11-20,3.01,False,True,True,True,False,False,
-725876,0001354488-13-005178,8-K,2013-09-12,"1.01,3.01,8.01,9.01",False,True,False,True,False,True,$1.00
-725876,0001354488-13-003932,8-K,2013-07-16,3.01,False,True,False,True,False,True,$1.00
+725876,0001354488-13-005178,8-K,2013-09-12,"1.01,3.01,8.01,9.01",False,True,False,True,False,False,
+725876,0001354488-13-003932,8-K,2013-07-16,3.01,False,True,False,True,False,False,
 726513,0001193125-19-250119,8-K,2019-09-20,"1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,9.01",False,True,True,True,False,False,
 726514,0001140361-19-002246,8-K,2019-02-01,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 726514,0001193125-12-462909,8-K,2012-11-09,"3.01,5.03,8.01,9.01",False,True,False,True,False,False,
@@ -1774,8 +1774,8 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 749647,0000749647-10-000032,8-K,2010-07-09,"3.01,9.01",False,True,False,True,False,True,market value of
 749660,0001193805-25-001039,8-K,2025-07-17,"2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
 749660,0001193125-12-106009,8-K,2012-03-09,3.01,False,True,False,True,False,True,$1.00
-749872,0001193125-14-331492,8-K,2014-09-04,"3.01,5.07,8.01,9.01",False,True,False,True,False,True,$1.00
-749872,0001193125-14-309430,8-K,2014-08-14,"3.01,8.01,9.01",False,True,False,True,False,True,$1.00
+749872,0001193125-14-331492,8-K,2014-09-04,"3.01,5.07,8.01,9.01",False,True,False,True,False,False,suspend
+749872,0001193125-14-309430,8-K,2014-08-14,"3.01,8.01,9.01",False,True,False,True,False,False,suspend
 749935,0001140361-13-013413,8-K,2013-03-20,"3.01,9.01",False,True,False,True,False,False,
 749935,0001140361-13-012051,8-K,2013-03-12,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
 749935,0000749935-12-000007,8-K,2012-04-17,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
@@ -1918,7 +1918,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 772897,0001193125-16-731186,8-K,2016-10-05,3.01,False,True,True,True,False,False,
 773141,0000773141-24-000029,8-K,2024-05-24,"3.01,8.01,9.01",False,True,True,True,False,False,
 773141,0000950142-24-001115,8-K,2024-04-19,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
-773840,0000773840-21-000036,8-K,2021-04-30,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
+773840,0000773840-21-000036,8-K,2021-04-30,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 773910,0000950157-19-000863,8-K,2019-08-08,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,5.07,9.01",False,True,True,True,False,False,
 774517,0001144204-13-017034,8-K,2013-03-22,"3.01,9.01",False,True,False,True,False,False,
 774517,0001144204-13-013006,8-K,2013-03-05,"3.01,9.01",False,True,False,True,False,True,bid price
@@ -2348,7 +2348,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 813828,0001193125-19-268741,8-K,2019-10-17,"1.01,3.01,9.01",False,True,True,True,False,False,
 813920,0001193125-14-055164,8-K,2014-02-14,"3.01,5.02,5.03,9.01",False,True,True,True,False,False,
 814184,0000814184-19-000113,8-K,2019-08-01,"2.01,3.01,3.03,5.02,9.01",False,True,True,True,False,False,
-814453,0001193125-18-335903,8-K,2018-11-28,"3.01,7.01,9.01",False,True,False,True,False,True,$1 per share
+814453,0001193125-18-335903,8-K,2018-11-28,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 814549,0001193125-24-211238,8-K,2024-08-30,"1.01,1.02,1.03,3.02,3.03,5.01,5.02,8.01,9.01",True,False,False,True,True,False,
 814549,0001193125-24-196984,8-K,2024-08-08,"1.03,9.01",True,False,False,True,True,False,
 814549,0001193125-24-039235,8-K,2024-02-20,3.01,False,True,True,True,False,False,
@@ -2365,7 +2365,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 816159,0001104659-17-025945,8-K,2017-04-25,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 816159,0001140361-11-054169,8-K,2011-11-17,"3.01,9.01",False,True,False,True,False,True,timely file
 816284,0001104659-19-065939,8-K,2019-11-20,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
-816956,0001174947-20-000068,8-K,2020-01-29,"2.02,3.01,9.01",False,True,False,True,False,False,voluntarily
+816956,0001174947-20-000068,8-K,2020-01-29,"2.02,3.01,9.01",False,True,False,True,False,False,"transfer the principal listing of the company’s common shares,   (“common shares”), from nasdaq to the new york stock exchange"
 817129,0001292814-13-001310,8-K,2013-05-30,"3.01,8.01,9.01",False,True,False,True,False,True,nasdaq has determined to suspend
 817129,0001144204-13-022835,8-K,2013-04-19,"3.01,8.01,9.01",False,True,False,True,False,True,nasdaq halt
 817135,0001193125-17-262928,8-K,2017-08-21,"1.02,2.01,3.01,3.03,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -2632,7 +2632,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 840264,0000840264-12-000053,8-K,2012-08-09,"1.03,2.02,2.04,9.01",True,False,False,True,True,False,
 840264,0000840264-11-000015,8-K,2011-01-19,"3.01,9.01",False,True,False,True,False,True,$1.00
 840264,0000840264-10-000086,8-K,2010-12-07,"3.01,9.01",False,True,False,True,False,True,$1.00
-840489,0000840489-18-000083,8-K,2018-09-25,"3.01,9.01",False,True,False,True,False,False,voluntarily
+840489,0000840489-18-000083,8-K,2018-09-25,"3.01,9.01",False,True,False,True,False,False,"transfer the listing of its common stock,   (“common stock”), from the nyse to the nasdaq global"
 840489,0000840489-16-000113,8-K,2016-08-19,3.01,False,True,True,True,False,False,
 840489,0000840489-13-000028,8-K,2013-07-19,"2.02,3.01,5.02,9.01",False,True,True,True,False,False,
 840715,0001753926-26-001927,8-K,2026-10-13,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
@@ -2731,7 +2731,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 849547,0001193125-19-003796,8-K,2019-01-07,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 849636,0001493152-22-016922,8-K,2022-06-16,3.01,False,True,False,True,False,True,bid price
 849636,0001493152-20-023468,8-K,2020-12-14,3.01,False,True,False,True,False,True,bid price
-849869,0000849869-22-000098,8-K,2022-07-19,"3.01,7.01,9.01",False,True,False,True,False,False,transfer of the listing of the common stock to the nyse
+849869,0000849869-22-000098,8-K,2022-07-19,"3.01,7.01,9.01",False,True,False,True,False,False,"transfer the listing of its common stock,   (the “common stock”), to the new york stock exchange"
 849869,0000849869-17-000046,8-K,2017-12-07,3.01,False,True,False,True,False,False,
 849869,0000849869-14-000004,8-K,2014-02-07,"3.01,5.02",False,True,False,True,False,False,
 850209,0001104659-25-088056,8-K,2025-09-08,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
@@ -2794,7 +2794,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 857737,0001144204-18-032398,8-K,2018-06-01,3.01,False,True,False,True,False,True,bid price
 857737,0001193125-17-345695,8-K,2017-11-16,"2.06,3.01,8.01,9.01",False,True,False,True,False,False,
 857737,0001193125-16-510477,8-K,2016-03-18,"3.01,9.01",False,True,False,True,False,False,
-857855,0000857855-24-000051,8-K,2024-07-26,"3.01,7.01,9.01",False,True,False,True,False,True,$1 per share
+857855,0000857855-24-000051,8-K,2024-07-26,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 857949,0001213900-25-102666,8-K,2025-10-27,"3.01,8.01,9.01",False,True,False,True,False,True,market capitalization
 857949,0001213900-25-086597,8-K,2025-09-10,"3.01,9.01",False,True,False,True,False,True,$1.00
 857949,0001213900-25-083485,8-K,2025-09-02,"3.01,9.01",False,True,False,True,False,True,$1.00
@@ -3153,7 +3153,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 880059,0000950123-11-030272,8-K,2011-03-29,"3.01,5.02",False,True,False,True,False,False,
 880115,0001567619-17-000784,8-K,2017-04-25,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 880115,0000880115-17-000002,8-K,2017-01-11,"3.01,5.02",False,True,False,True,False,False,
-880115,0000880115-13-000042,8-K,2013-12-16,"3.01,5.02,9.01",False,True,False,True,False,False,transfer of listing to the nyse
+880115,0000880115-13-000042,8-K,2013-12-16,"3.01,5.02,9.01",False,True,False,True,False,False,"transfer the listing of its shares of common stock,   (the “common stock”), from the nasdaq to the new york stock exchange"
 880177,0000880177-14-000171,8-K,2014-12-15,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 880285,0001193125-18-354624,8-K,2018-12-20,"2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
 880432,0001193125-21-313473,8-K,2021-10-29,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -4160,7 +4160,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 926423,0001437749-22-018013,8-K,2022-07-28,3.01,False,True,False,True,False,True,bid price
 926423,0001437749-22-004869,8-K,2022-03-01,"3.01,7.01,9.01",False,True,False,True,False,False,
 926617,0001641172-25-005086,8-K,2025-04-16,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
-926617,0001493152-25-006890,8-K,2025-02-14,3.01,False,True,False,True,False,True,bid price
+926617,0001493152-25-006890,8-K,2025-02-14,3.01,False,True,False,True,False,False,
 926617,0001493152-24-052755,8-K,2024-12-31,3.01,False,True,False,True,False,True,market value of
 926617,0001493152-24-041561,8-K,2024-10-18,3.01,False,True,False,True,False,True,bid price
 926617,0000950170-24-081880,8-K,2024-07-05,3.01,False,True,False,True,False,True,stockholders’ equity
@@ -5089,7 +5089,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1023459,0001023459-26-000092,8-K,2026-10-06,"2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
 1023459,0001683168-16-000902,8-K,2016-12-09,3.01,False,True,False,True,False,False,
 1023731,0001023731-22-000210,8-K,2022-11-01,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
-1023731,0001136261-17-000276,8-K,2017-11-15,3.01,False,True,False,True,False,False,voluntarily
+1023731,0001136261-17-000276,8-K,2017-11-15,3.01,False,True,False,True,False,False,"transfer of the listing of the company's common stock,   (the ""common stock""), from the nasdaq global select market (""nasdaq"") to the new york stock exchange"
 1023734,0001437749-15-022940,8-K,2015-12-31,"1.03,3.03,7.01,9.01",True,False,False,True,True,False,
 1023734,0001437749-15-021120,8-K,2015-11-18,"1.03,3.03,5.01,5.02,9.01",True,False,False,True,True,False,
 1023734,0001437749-15-013588,8-K,2015-07-14,"1.01,1.03,9.01",True,False,False,True,True,False,
@@ -5760,7 +5760,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1060523,0001104659-17-027619,8-K,2017-04-28,"2.01,3.01,3.03,5.01,9.01",False,True,True,True,False,False,
 1060736,0001193125-23-294938,8-K,2023-12-14,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1060749,0001193125-13-284968,8-K,2013-07-08,"2.03,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
-1060749,0001193125-10-119947,8-K,2010-05-14,"3.01,9.01",False,True,False,True,False,False,voluntarily
+1060749,0001193125-10-119947,8-K,2010-05-14,"3.01,9.01",False,True,False,True,False,False,"transfer the listing of its shares of class a common stock,   (the “class a common stock”), to the new york stock exchange"
 1060990,0001060990-16-000161,8-K,2016-09-01,"1.03,3.03",True,False,False,True,True,False,
 1060990,0001060990-16-000157,8-K,2016-08-22,"1.03,3.03,5.02,9.01",True,False,False,True,True,False,
 1060990,0001060990-15-000056,8-K,2015-03-17,"1.01,1.03,2.02,2.04,7.01,9.01",True,False,False,True,True,False,
@@ -5817,7 +5817,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1064728,0001193125-16-539191,8-K,2016-04-13,"1.01,1.02,1.03,2.04,7.01,9.01",True,False,False,True,True,False,
 1064863,0001193125-12-514045,8-K,2012-12-26,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1065049,0000898822-14-000121,8-K,2014-03-14,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
-1065059,0001628280-25-054290,8-K,2025-12-01,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
+1065059,0001628280-25-054290,8-K,2025-12-01,"3.01,7.01,9.01",False,True,False,True,False,False,
 1065059,0001065059-16-000055,8-K,2016-01-28,"3.01,7.01,9.01",False,True,False,True,False,False,
 1065059,0001065059-15-000047,8-K,2015-11-23,"3.01,7.01,9.01",False,True,False,True,False,False,
 1065059,0001065059-15-000013,8-K,2015-03-16,"2.02,3.01,5.02,9.01",False,True,False,True,False,False,voluntarily
@@ -6353,7 +6353,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1091596,0001144204-10-062465,8-K,2010-11-19,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1091735,0001193125-14-125063,8-K,2014-04-01,"2.01,3.01,3.03,5.01,5.02,5.03,5.07,7.01,9.01",False,True,True,True,False,False,
 1091748,0001104659-23-118922,8-K,2023-11-16,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
-1091748,0001193125-18-126911,8-K,2018-04-23,"3.01,9.01",False,True,False,True,False,True,$1.00
+1091748,0001193125-18-126911,8-K,2018-04-23,"3.01,9.01",False,True,False,True,False,False,"transfer the listing of its common stock,   (the “ common stock ”), from nasdaq to the new york stock exchange"
 1091801,0001193125-15-393169,8-K,2015-12-02,"3.01,8.01,9.01",False,True,True,True,False,False,
 1091862,0001341004-17-000251,8-K,2017-04-21,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1091862,0001144204-10-057687,8-K,2010-11-04,"1.03,9.01",True,False,False,True,True,False,
@@ -6933,7 +6933,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1122304,0001122304-18-000178,8-K,2018-11-28,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1122342,0000947871-16-001246,8-K,2016-06-06,"2.01,3.01,3.03,5.01,5.03,9.01",False,True,True,True,False,False,
 1122388,0001193125-19-108543,8-K,2019-04-17,"2.01,3.01,3.03,5.01,5.02,5.03,5.07,8.01,9.01",False,True,True,True,False,False,
-1122388,0001193125-12-255574,8-K,2012-05-31,"3.01,7.01,9.01",False,True,False,True,False,False,transfer the listing of its common stock to the nyse
+1122388,0001193125-12-255574,8-K,2012-05-31,"3.01,7.01,9.01",False,True,False,True,False,False,"transfer the listing of its common stock,   (“common stock”) from the nyse mkt (formerly the nyse amex) to the new york stock exchange"
 1122897,0001193125-16-779481,8-K,2016-11-29,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1123270,0001144204-18-005018,8-K,2018-02-01,"2.01,3.01,3.03,5.01,5.02,9.01",False,True,True,True,False,False,
 1123316,0001193125-18-093017,8-K,2018-03-23,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -8359,7 +8359,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1283630,0001193125-22-216177,8-K,2022-08-09,"1.02,2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
 1283699,0001283699-15-000045,8-K,2015-10-16,"3.01,9.01",False,True,False,True,False,False,voluntarily
 1283709,0000729237-13-000122,8-K,2013-12-24,"2.01,3.01,3.03,5.01,5.02,9.01",False,True,True,True,False,False,
-1283709,0001283709-13-000019,8-K,2013-04-26,"3.01,9.01",False,True,False,True,False,False,
+1283709,0001283709-13-000019,8-K,2013-04-26,"3.01,9.01",False,True,False,True,False,False,"transfer the listing of its common stock,  , from the nasdaq to the new york stock exchange"
 1283810,0001193125-16-660651,8-K,2016-07-28,"1.03,5.03,9.01",True,False,False,True,True,False,
 1283843,0001144204-16-090202,8-K,2016-03-25,"3.01,7.01,9.01",False,True,True,True,False,False,
 1283843,0001144204-16-089675,8-K,2016-03-23,"1.03,2.04,7.01,9.01",True,False,False,True,True,False,
@@ -9191,7 +9191,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1338613,0001193125-15-161441,8-K,2015-04-30,"1.01,2.01,2.04,3.01,3.03,5.01,5.02,7.01,9.01",False,True,True,True,False,False,
 1338613,0001338613-11-000033,8-K,2011-07-29,"3.01,7.01,9.01",False,True,True,True,False,False,
 1338749,0001193125-26-032108,8-K,2026-02-02,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
-1338749,0001193125-10-274178,8-K,2010-12-06,"3.01,9.01",False,True,False,True,False,True,$1.00
+1338749,0001193125-10-274178,8-K,2010-12-06,"3.01,9.01",False,True,False,True,False,False,voluntarily
 1339005,0001140361-26-001268,8-K,2026-01-15,3.01,False,True,False,True,False,True,bid price
 1339005,0001140361-25-038733,8-K,2025-10-21,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1339005,0001140361-25-026431,8-K,2025-07-18,3.01,False,True,False,True,False,True,bid price
@@ -11650,7 +11650,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1465470,0001493152-25-007034,8-K,2025-02-18,"1.03,9.01",True,False,False,True,True,False,
 1465470,0001493152-24-036227,8-K,2024-09-13,1.03,True,False,False,True,True,False,
 1465740,0001104659-26-100622,8-K,2026-08-25,"2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
-1465740,0001104659-13-075138,8-K,2013-10-10,"3.01,8.01,9.01",False,True,False,True,False,True,suspend
+1465740,0001104659-13-075138,8-K,2013-10-10,"3.01,8.01,9.01",False,True,False,True,False,False,
 1465740,0001144204-11-006348,8-K,2011-02-07,"3.01,9.01",False,True,False,True,False,False,transfer the listing of its common stock to the new york stock exchange
 1465872,0001193125-16-467281,8-K,2016-02-17,"1.01,1.02,1.03,2.03,3.02,5.01,5.02,5.03,9.01",True,False,False,True,False,False,
 1465885,0001628280-23-040888,8-K,2023-12-06,"1.02,2.01,3.01,3.03,5.01,5.02,9.01",False,True,True,True,False,False,
@@ -11926,7 +11926,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1481512,0001104659-20-042433,8-K,2020-04-02,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1481646,0001140361-25-012719,8-K,2025-04-08,"1.01,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1481832,0001481832-22-000180,8-K,2022-06-23,"1.02,2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
-1481832,0001481832-15-000050,8-K,2015-07-13,"3.01,7.01,9.01",False,True,False,True,False,False,transfer the listing of its common stock to the nyse
+1481832,0001481832-15-000050,8-K,2015-07-13,"3.01,7.01,9.01",False,True,False,True,False,False,"transfer the listing of its common stock,   (""common stock"") from the nyse mkt to the new york stock exchange"
 1482080,0001193125-15-166388,8-K,2015-05-01,"3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1482541,0001482541-26-000006,8-K,2026-05-13,"3.01,9.01",False,True,False,True,False,False,
 1482541,0001493152-25-018521,8-K,2025-10-17,"3.01,9.01",False,True,False,True,False,False,
@@ -13054,7 +13054,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1534525,0001683168-20-001278,8-K,2020-04-24,3.01,False,True,False,True,False,True,bid price
 1534525,0001683168-19-002076,8-K,2019-07-02,3.01,False,True,False,True,False,True,publicly held shares
 1534525,0001683168-17-002120,8-K,2017-08-14,"3.01,5.02,9.01",False,True,False,True,False,False,
-1534675,0001493152-22-010775,8-K,2022-04-25,"3.01,9.01",False,True,False,True,False,False,voluntarily
+1534675,0001493152-22-010775,8-K,2022-04-25,"3.01,9.01",False,True,False,True,False,False,"transfer the listing of the company’s ordinary shares,   (“ordinary shares”), from the nasdaq stock market llc (“nasdaq”) to the new york stock exchange"
 1534675,0001144204-16-105579,8-K,2016-05-27,"3.01,9.01",False,True,False,True,False,True,delinquen
 1534675,0001144204-16-094942,8-K,2016-04-19,"3.01,9.01",False,True,False,True,False,False,
 1534675,0001144204-14-005122,8-K,2014-01-31,"3.01,8.01,9.01",False,True,True,True,False,False,
@@ -13342,7 +13342,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1553643,0001213900-25-006727,8-K,2025-01-27,3.01,False,True,False,True,False,True,bid price
 1553788,0001731122-26-000927,8-K,2026-07-09,"3.01,7.01,9.01",False,True,False,True,False,True,shareholders’ equity
 1553788,0001731122-26-000668,8-K,2026-05-05,"1.01,1.02,3.01,3.02,5.03,7.01,9.01",False,True,False,True,False,True,shareholders’ equity
-1553788,0001731122-25-001046,8-K,2025-07-29,"3.01,7.01,9.01",False,True,False,True,False,True,no longer suitable for continued listing
+1553788,0001731122-25-001046,8-K,2025-07-29,"3.01,7.01,9.01",False,True,False,True,False,False,
 1553788,0001731122-25-000584,8-K,2025-04-17,"3.01,9.01",False,True,False,True,False,True,delinquen
 1553788,0001731122-25-000569,8-K,2025-04-11,"3.01,8.01,9.01",False,True,False,True,False,True,no longer suitable for listing
 1553788,0001731122-24-000967,8-K,2024-06-18,"3.01,8.01,9.01",False,True,False,True,False,True,stockholders’ equity
@@ -14028,7 +14028,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1591165,0001415889-16-007036,8-K,2016-09-02,3.01,False,True,False,True,False,True,stockholders’ equity
 1591517,0001193125-18-027482,8-K,2018-01-31,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1591587,0001591587-24-000062,8-K,2024-09-05,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
-1591588,0001193125-25-291250,8-K,2025-11-21,3.01,False,True,False,True,False,False,
+1591588,0001193125-25-291250,8-K,2025-11-21,3.01,False,True,False,True,False,False,"transfer the listing of a-mark’s common stock,   (the “common stock”), from nasdaq to the new york stock exchange"
 1591670,0001104659-15-063425,8-K,2015-09-03,"3.01,9.01",False,True,True,True,False,False,
 1591763,0001193125-21-348000,8-K,2021-12-03,"1.02,2.01,3.01,3.03,5.01,5.02,7.01,9.01",False,True,True,True,False,False,
 1591877,0001178913-16-006574,8-K,2016-09-27,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
@@ -14165,7 +14165,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1597846,0001493152-21-021832,8-K,2021-09-02,3.01,False,True,False,True,False,True,bid price
 1597846,0001493152-19-018764,8-K,2019-12-05,3.01,False,True,False,True,False,True,bid price
 1598014,0001193125-22-056012,8-K,2022-02-28,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,5.05,8.01,9.01",False,True,True,True,False,False,
-1598014,0001598014-19-000076,8-K,2019-06-19,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
+1598014,0001598014-19-000076,8-K,2019-06-19,"3.01,7.01,9.01",False,True,False,True,False,False,"transfer the principal listing of the company’s common shares,   (“common shares”), from nasdaq to the new york stock exchange"
 1598646,0001193125-24-236726,8-K,2024-10-11,3.01,False,True,False,True,False,True,market value of
 1598646,0001193125-24-094620,8-K,2024-04-12,3.01,False,True,False,True,False,True,market value of
 1598646,0001193125-23-159827,8-K,2023-06-02,3.01,False,True,False,True,False,True,market value of
@@ -14323,7 +14323,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1605888,0001213900-21-045913,8-K,2021-08-31,"1.01,3.01,5.02,5.03,9.01",False,True,False,True,False,False,
 1605997,0001171843-18-007184,8-K,2018-10-24,"3.01,7.01,9.01",False,True,True,True,False,False,
 1605997,0001171843-18-006666,8-K,2018-09-21,"3.01,7.01,9.01",False,True,True,True,False,False,
-1605997,0001171843-18-004331,8-K,2018-05-31,"3.01,7.01,9.01",False,True,False,True,False,True,market value of
+1605997,0001171843-18-004331,8-K,2018-05-31,"3.01,7.01,9.01",False,True,False,True,False,True,suspend
 1606163,0001144204-17-046399,8-K,2017-09-01,"3.01,5.02,7.01,9.01",False,True,False,True,False,False,
 1606163,0001144204-16-112748,8-K,2016-07-13,"1.01,3.01,3.02,8.01,9.01",False,True,True,True,False,False,
 1606163,0001144204-16-075239,8-K,2016-01-12,3.01,False,True,False,True,False,False,
@@ -14434,7 +14434,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1611231,0001611231-17-000121,8-K,2017-10-10,"2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
 1611231,0001611231-16-000037,8-K,2016-05-02,"3.01,9.01",False,True,False,True,False,False,voluntarily
 1611747,0001213900-23-036435,8-K,2023-05-04,3.01,False,True,False,True,False,True,stockholders’ equity
-1611852,0001213900-16-019281,8-K,2016-12-12,"3.01,9.01",False,True,False,True,False,True,round lot
+1611852,0001213900-16-019281,8-K,2016-12-12,"3.01,9.01",False,True,False,True,False,False,
 1611852,0001213900-16-017583,8-K,2016-10-17,3.01,False,True,True,True,False,False,
 1611852,0001213900-16-014890,8-K,2016-07-11,"1.01,2.01,3.01,3.02,5.01,5.03,5.06,5.07,9.01",False,True,True,True,False,False,
 1611983,0001140361-26-033932,8-K,2026-08-21,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -14468,7 +14468,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1615055,0001140361-23-012950,8-K,2023-03-22,"1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1615063,0001493152-24-014009,8-K,2024-04-09,"3.01,9.01",False,True,False,True,False,True,timely file
 1615063,0001493152-23-043052,8-K,2023-11-29,"3.01,4.01,9.01",False,True,False,True,False,True,timely file
-1615063,0001615774-17-001867,8-K,2017-04-27,"3.01,8.01,9.01",False,True,False,True,False,True,round lot
+1615063,0001615774-17-001867,8-K,2017-04-27,"3.01,8.01,9.01",False,True,False,True,False,False,
 1615063,0001144204-17-016370,8-K,2017-03-24,"3.01,9.01",False,True,True,True,False,False,
 1615153,0001615153-17-000051,8-K,2017-06-28,"1.01,3.01,9.01",False,True,False,True,False,True,failure to file
 1615153,0001615153-17-000048,8-K,2017-05-31,"3.01,9.01",False,True,False,True,False,False,
@@ -14964,9 +14964,9 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1643953,0001213900-25-107157,8-K,2025-11-06,3.01,False,True,False,True,False,True,bid price
 1643953,0001213900-25-029408,8-K,2025-04-07,3.01,False,True,False,True,False,True,bid price
 1643953,0001213900-24-097436,8-K,2024-11-13,3.01,False,True,False,True,False,True,bid price
-1643953,0001213900-20-038656,8-K/A,2020-11-23,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
-1643953,0001213900-20-038232,8-K,2020-11-19,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
-1643953,0001213900-18-013073,8-K,2018-09-27,3.01,False,True,False,True,False,True,round lot
+1643953,0001213900-20-038656,8-K/A,2020-11-23,"3.01,7.01,9.01",False,True,False,True,False,False,
+1643953,0001213900-20-038232,8-K,2020-11-19,"3.01,7.01,9.01",False,True,False,True,False,False,
+1643953,0001213900-18-013073,8-K,2018-09-27,3.01,False,True,False,True,False,False,
 1643953,0001213900-18-004058,8-K,2018-04-04,3.01,False,True,True,True,False,False,
 1643953,0001213900-18-000243,8-K,2018-01-08,"1.01,3.01,7.01,8.01,9.01",False,True,True,True,False,False,
 1643953,0001213900-17-009390,8-K,2017-09-01,3.01,False,True,False,True,False,False,
@@ -15246,8 +15246,8 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1661059,0001104659-26-130409,8-K,2026-11-20,3.01,False,True,False,True,False,True,stockholders’ equity
 1661059,0001558370-25-000603,8-K,2025-02-03,3.01,False,True,False,True,False,True,$1.00
 1661181,0001193125-21-175288,8-K,2021-05-27,"3.01,5.02",False,True,False,True,False,False,
-1661181,0001193125-19-074833,8-K,2019-03-14,"1.01,1.02,2.03,3.01,7.01,9.01",False,True,False,True,False,True,round lot
-1661181,0001193125-19-071061,8-K,2019-03-12,3.01,False,True,False,True,False,False,round lot
+1661181,0001193125-19-074833,8-K,2019-03-14,"1.01,1.02,2.03,3.01,7.01,9.01",False,True,False,True,False,False,
+1661181,0001193125-19-071061,8-K,2019-03-12,3.01,False,True,False,True,False,False,voluntarily
 1661181,0001193125-19-003890,8-K,2019-01-07,"3.01,8.01",False,True,True,True,False,False,
 1661181,0001193125-18-347794,8-K,2018-12-12,3.01,False,True,True,True,False,False,
 1661181,0001104659-18-065857,8-K,2018-11-05,3.01,False,True,True,True,False,False,
@@ -15402,7 +15402,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1673481,0001213900-22-050132,8-K,2022-08-22,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
 1673481,0001213900-21-034262,8-K,2021-06-25,3.01,False,True,False,True,False,False,
 1673481,0001213900-21-031677,8-K,2021-06-09,3.01,False,True,False,True,False,False,
-1673481,0001213900-21-030544,8-K,2021-06-02,"3.01,9.01",False,True,False,True,False,True,not filed its quarterly
+1673481,0001213900-21-030544,8-K,2021-06-02,"3.01,9.01",False,True,False,True,False,False,
 1673772,0001193125-26-086878,8-K,2026-03-03,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1673772,0000950170-25-078341,8-K,2025-05-28,3.01,False,True,False,True,False,True,bid price
 1674227,0001213900-26-106749,8-K,2026-10-05,"1.01,3.01,7.01,9.01",False,True,False,True,False,True,bid price
@@ -15698,7 +15698,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1695357,0001493152-23-013783,8-K,2023-04-27,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1695963,0001214659-19-004158,8-K,2019-06-12,"3.01,3.03,5.02,5.03,9.01",False,True,False,True,False,False,
 1697152,0001193125-19-002253,8-K,2019-01-04,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
-1697152,0001193125-18-198105,8-K,2018-06-20,"3.01,9.01",False,True,False,True,False,True,nasdaq will suspend
+1697152,0001193125-18-198105,8-K,2018-06-20,"3.01,9.01",False,True,False,True,False,True,round lot
 1697152,0001193125-18-094367,8-K,2018-03-23,"3.01,9.01",False,True,True,True,False,False,
 1697152,0001193125-18-030337,8-K,2018-02-02,"3.01,9.01",False,True,True,True,False,False,
 1697532,0001193125-26-034559,8-K,2026-02-03,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -16143,7 +16143,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1721741,0001493152-25-025447,8-K,2025-12-01,"1.01,1.03,2.01,2.04,3.03,5.02,8.01,9.01",True,False,False,True,True,False,
 1721741,0001493152-25-021275,8-K,2025-11-07,"3.01,9.01",False,True,True,True,False,False,
 1721741,0001493152-25-003422,8-K,2025-01-23,3.01,False,True,False,True,False,True,bid price
-1721741,0001493152-21-013467,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1721741,0001493152-21-013467,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,False,
 1721947,0001104659-26-009193,8-K,2026-02-02,"1.01,1.02,2.01,2.03,2.04,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1722271,0001193125-22-296537,8-K,2022-12-01,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1722287,0001564590-20-057036,8-K,2020-12-15,"1.03,7.01,9.01",True,False,False,True,True,False,
@@ -16374,7 +16374,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1739174,0001213900-24-087459,8-K,2024-10-15,3.01,False,True,False,True,False,False,
 1739174,0001013762-24-001812,8-K,2024-07-29,3.01,False,True,False,True,False,False,
 1739174,0001213900-24-048030,8-K,2024-05-30,"3.01,5.02",False,True,True,True,False,False,
-1739174,0001213900-23-047490,8-K,2023-06-08,3.01,False,True,False,True,False,True,no longer suitable for listing
+1739174,0001213900-23-047490,8-K,2023-06-08,3.01,False,True,False,True,False,False,
 1739410,0001193125-25-192749,8-K,2025-08-29,"3.01,9.01",False,True,True,True,False,False,
 1739410,0001739410-25-000021,8-K,2025-02-25,3.01,False,True,False,True,False,True,bid price
 1739426,0001104659-23-121234,8-K,2023-11-27,"1.03,2.01,8.01,9.01",True,False,False,True,True,False,
@@ -16584,7 +16584,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1759186,0001683168-23-004043,8-K,2023-06-09,"3.01,8.01,9.01",False,True,True,True,False,False,
 1759186,0001683168-22-008676,8-K,2022-12-29,3.01,False,True,True,True,False,False,
 1759186,0001213900-21-046677,8-K,2021-09-03,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1759186,0001213900-21-030010,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1759186,0001213900-21-030010,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,False,
 1759546,0001104659-24-031706,8-K,2024-03-07,"1.03,5.02,9.01",True,False,False,True,True,False,
 1759546,0001104659-23-076003,8-K,2023-06-29,3.01,False,True,False,True,False,True,chapter 11
 1759546,0001104659-23-074944,8-K,2023-06-27,"1.03,2.05,2.06,7.01,8.01,9.01",True,False,False,True,True,False,
@@ -16611,7 +16611,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1760542,0001104659-22-023799,8-K,2022-02-15,"1.01,3.01,7.01,9.01",False,True,False,True,False,False,
 1760683,0001213900-22-072648,8-K,2022-11-15,"1.01,2.01,3.01,3.02,3.03,5.01,5.02,5.03,5.07,8.01,9.01",False,True,True,True,False,False,
 1760683,0001213900-22-031196,8-K,2022-06-03,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1760683,0001213900-21-031006,8-K,2021-06-04,"3.01,5.03,8.01,9.01",False,True,False,True,False,True,timely file
+1760683,0001213900-21-031006,8-K,2021-06-04,"3.01,5.03,8.01,9.01",False,True,False,True,False,False,
 1760689,0000947871-26-000854,8-K,2026-08-31,3.01,False,True,False,True,False,True,bid price
 1760689,0000947871-24-000777,8-K,2024-09-27,3.01,False,True,False,True,False,True,bid price
 1760689,0001760689-24-000009,8-K,2024-04-01,3.01,False,True,False,True,False,True,bid price
@@ -16709,7 +16709,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1769624,0001213900-24-002341,8-K,2024-01-09,3.01,False,True,False,True,False,True,market value of
 1769624,0001213900-23-078832,8-K,2023-09-22,3.01,False,True,False,True,False,True,bid price
 1769624,0001213900-22-028094,8-K,2022-05-19,3.01,False,True,False,True,False,False,
-1769624,0001213900-21-030867,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1769624,0001213900-21-030867,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
 1769624,0001213900-21-006488,8-K,2021-02-03,3.01,False,True,False,True,False,False,
 1769663,0000943374-19-000499,8-K,2019-11-22,"3.01,9.01",False,True,False,True,False,True,delinquen
 1769663,0000943374-19-000469,8-K,2019-10-22,"3.01,9.01",False,True,False,True,False,True,delinquen
@@ -16717,13 +16717,13 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1769804,0001193125-24-230765,8-K,2024-10-02,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1770141,0001770141-24-000003,8-K,2024-01-18,"1.01,3.01,8.01,9.01",False,True,True,True,False,False,
 1770141,0001628280-23-041443,8-K,2023-12-13,3.01,False,True,False,True,False,True,no longer suitable for listing
-1770141,0001628280-23-040224,8-K,2023-11-29,3.01,False,True,False,True,False,True,no longer suitable for listing
+1770141,0001628280-23-040224,8-K,2023-11-29,3.01,False,True,False,True,False,True,suspend
 1770141,0001193125-23-259732,8-K,2023-10-20,"1.03,8.01,9.01",True,False,False,True,True,False,
 1770141,0001193125-23-237292,8-K,2023-09-19,"1.03,2.04,8.01,9.01",True,False,False,True,False,False,
 1770141,0001628280-22-014922,8-K,2022-05-19,3.01,False,True,False,True,False,True,$1.00
 1770236,0001104659-22-028650,8-K,2022-03-01,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
 1770251,0001213900-19-017037,8-K,2019-08-30,3.01,False,True,False,True,False,True,round lot
-1770450,0001193125-21-268295,8-K,2021-09-09,"3.01,7.01,9.01",False,True,False,True,False,True,$1 per share
+1770450,0001193125-21-268295,8-K,2021-09-09,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 1771706,0001104659-25-057335,8-K,2025-06-06,"1.01,2.01,3.01,7.01,9.01",False,True,True,True,False,False,
 1771706,0001104659-25-047350,8-K,2025-05-12,"1.01,2.01,3.01,5.02,7.01,9.01",False,True,True,True,False,False,
 1771706,0001104659-24-131371,8-K,2024-12-23,"1.01,3.01,5.02,7.01,9.01",False,True,False,True,False,False,
@@ -16758,8 +16758,8 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1772720,0001213900-22-065585,8-K,2022-10-21,"3.01,9.01",False,True,True,True,False,False,
 1772757,0001104659-22-056126,8-K,2022-05-05,"1.01,2.01,2.03,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1773086,0001104659-21-129552,8-K,2021-10-25,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1773086,0001104659-21-077093,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1773087,0001213900-22-074028,8-K,2022-11-21,3.01,False,True,False,True,False,True,suspend
+1773086,0001104659-21-077093,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
+1773087,0001213900-22-074028,8-K,2022-11-21,3.01,False,True,False,True,False,False,
 1773087,0001213900-22-039669,8-K,2022-07-15,3.01,False,True,False,True,False,False,
 1773087,0001213900-22-031596,8-K,2022-06-07,"3.01,9.01",False,True,False,True,False,True,delinquen
 1773087,0001213900-22-022746,8-K,2022-04-29,3.01,False,True,False,True,False,False,
@@ -16875,7 +16875,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1781162,0001140361-23-055076,8-K,2023-11-29,3.01,False,True,False,True,False,True,stockholders’ equity
 1781162,0001140361-23-013745,8-K,2023-03-24,"3.01,5.02,8.01,9.01",False,True,False,True,False,True,bid price
 1781162,0001213900-21-030770,8-K,2021-06-03,"3.01,9.01",False,True,True,True,False,False,
-1781730,0001193125-25-211369,8-K,2025-09-22,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
+1781730,0001193125-25-211369,8-K,2025-09-22,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 1781983,0001104659-26-086254,8-K,2026-07-23,3.01,False,True,False,True,False,True,$1.00
 1781983,0001104659-26-006267,8-K,2026-01-23,3.01,False,True,False,True,False,True,bid price
 1781983,0001104659-23-078072,8-K,2023-07-05,3.01,False,True,False,True,False,False,
@@ -16908,7 +16908,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1783183,0001193125-19-304331,8-K,2019-12-02,"3.01,5.02,8.01,9.01",False,True,False,True,False,False,
 1783317,0001193125-22-060146,8-K,2022-03-01,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1783328,0001193125-26-379343,8-K,2026-09-02,"2.05,3.01,5.02,7.01,8.01,9.01",False,True,False,True,False,True,$1.00
-1783398,0001783398-25-000070,8-K,2025-12-29,3.01,False,True,False,True,False,True,abnormally low
+1783398,0001783398-25-000070,8-K,2025-12-29,3.01,False,True,False,True,False,False,
 1783398,0001193125-21-014912,8-K,2021-01-22,"1.01,2.01,2.03,3.01,3.02,4.01,5.01,5.02,9.01",False,True,True,True,False,False,
 1783400,0001104659-22-054616,8-K,2022-05-02,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1783400,0001104659-19-066044,8-K,2019-11-21,"3.01,9.01",False,True,True,True,False,False,
@@ -16937,7 +16937,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1784851,0001628280-24-025193,8-K,2024-05-24,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
 1784851,0001628280-23-025232,8-K,2023-07-20,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 1784851,0001628280-22-023307,8-K,2022-08-19,"3.01,7.01,9.01",False,True,False,True,False,False,
-1784851,0001104659-21-075160,8-K,2021-06-01,3.01,False,True,False,True,False,True,timely file
+1784851,0001104659-21-075160,8-K,2021-06-01,3.01,False,True,False,True,False,False,
 1784970,0001213900-25-085190,8-K,2025-09-08,"1.01,3.01,8.01,9.01",False,True,False,True,False,False,
 1784970,0001213900-25-081800,8-K,2025-08-28,3.01,False,True,False,True,False,False,
 1784970,0001213900-25-031752,8-K,2025-04-15,3.01,False,True,False,True,False,True,bid price
@@ -17071,7 +17071,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1794621,0001193125-22-177084,8-K,2022-06-21,"3.01,7.01,9.01",False,True,True,True,False,False,
 1794717,0001213900-22-010826,8-K,2022-03-07,"3.01,9.01",False,True,False,True,False,False,market capitalization
 1794717,0001213900-22-010487,8-K,2022-03-03,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
-1794717,0001213900-21-029985,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1794717,0001213900-21-029985,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1794783,0001794783-26-000022,8-K,2026-03-25,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1794783,0001794783-22-000080,8-K,2022-10-26,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1794905,0001794905-24-000006,8-K,2024-01-19,"1.03,3.03,5.02,9.01",True,False,False,True,True,False,
@@ -17083,7 +17083,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1796129,0001193125-24-265244,8-K,2024-11-25,3.01,False,True,False,True,False,True,bid price
 1796129,0001193125-24-148090,8-K,2024-05-28,"3.01,5.03,5.07,9.01",False,True,False,True,False,True,bid price
 1796129,0001193125-23-236156,8-K,2023-09-15,3.01,False,True,False,True,False,True,bid price
-1797099,0001193125-21-176969,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1797099,0001193125-21-176969,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,False,
 1797336,0001493152-23-002463,8-K,2023-01-25,"2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
 1797336,0001193125-22-292007,8-K,2022-11-23,3.01,False,True,True,True,False,False,
 1797336,0001193125-22-287710,8-K,2022-11-17,3.01,False,True,True,True,False,False,
@@ -17129,11 +17129,11 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1800637,0001213900-24-020454,8-K,2024-03-06,"3.01,9.01",False,True,False,True,False,True,bid price
 1800637,0001213900-24-008117,8-K,2024-01-31,"3.01,8.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1800637,0001213900-23-093703,8-K,2023-12-06,"1.01,2.03,3.01,9.01",False,True,False,True,False,True,stockholders’ equity
-1800637,0001213900-23-089611,8-K,2023-11-22,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
+1800637,0001213900-23-089611,8-K,2023-11-22,"3.01,7.01,9.01",False,True,False,True,False,False,
 1800637,0001013762-23-005513,8-K,2023-10-20,"3.01,7.01,9.01",False,True,False,True,False,True,delinquen
-1800637,0001213900-23-069116,8-K,2023-08-21,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
-1800637,0001213900-23-042403,8-K,2023-05-23,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
-1800637,0001213900-23-031803,8-K,2023-04-24,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
+1800637,0001213900-23-069116,8-K,2023-08-21,"3.01,7.01,9.01",False,True,False,True,False,False,
+1800637,0001213900-23-042403,8-K,2023-05-23,"3.01,7.01,9.01",False,True,False,True,False,False,
+1800637,0001213900-23-031803,8-K,2023-04-24,"3.01,7.01,9.01",False,True,False,True,False,False,
 1800637,0001213900-23-004857,8-K,2023-01-24,"3.01,5.02,8.01,9.01",False,True,False,True,False,True,bid price
 1800637,0001213900-22-062512,8-K,2022-10-06,"3.01,8.01,9.01",False,True,False,True,False,True,bid price
 1800637,0001213900-22-019437,8-K,2022-04-12,3.01,False,True,False,True,False,False,
@@ -17159,7 +17159,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1801602,0001801602-23-000017,8-K,2023-03-13,3.01,False,True,False,True,False,True,market value of
 1801602,0001801602-22-000056,8-K,2022-12-27,3.01,False,True,False,True,False,True,bid price
 1801602,0001140361-22-033067,8-K,2022-09-12,3.01,False,True,True,True,False,False,
-1801602,0000950103-21-008141,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,True,late filing
+1801602,0000950103-21-008141,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,False,
 1801661,0001801661-25-000037,8-K,2025-10-01,3.01,False,True,False,True,False,True,delinquen
 1801661,0001801661-25-000009,8-K,2025-04-08,"3.01,9.01",False,True,False,True,False,True,timely file
 1801661,0001801661-24-000038,8-K,2024-04-08,"3.01,9.01",False,True,False,True,False,True,timely file
@@ -17204,7 +17204,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1803914,0001803914-23-000099,8-K,2023-11-06,"1.01,2.01,3.01,8.01,9.01",False,True,True,True,False,False,
 1803914,0001803914-21-000067,8-K,2021-08-11,"1.01,2.01,2.03,3.01,3.02,5.02,8.01,9.01",False,True,True,True,False,False,
 1803977,0001065949-20-000145,8-K,2020-11-12,"3.01,8.01",False,True,False,True,False,False,
-1804176,0001804176-26-000005,8-K,2026-01-14,3.01,False,True,False,True,False,True,abnormally low
+1804176,0001804176-26-000005,8-K,2026-01-14,3.01,False,True,False,True,False,False,
 1804176,0001558370-24-006389,8-K,2024-05-01,"2.02,3.01,9.01",False,True,False,True,False,True,$1.00
 1804591,0001193125-25-308060,8-K,2025-12-04,"1.03,9.01",True,False,False,True,True,False,
 1804591,0001193125-25-067076,8-K,2025-03-28,3.01,False,True,False,True,False,True,bankruptcy
@@ -17226,7 +17226,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1805087,0000950170-23-012365,8-K,2023-04-11,3.01,False,True,False,True,False,True,suspend
 1805087,0000950170-22-025462,8-K,2022-11-21,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1805087,0000950170-22-022254,8-K,2022-11-07,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
-1805087,0001104659-21-075811,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1805087,0001104659-21-075811,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,False,
 1805385,0001104659-25-037530,8-K,2025-04-22,"3.01,7.01,9.01",False,True,False,True,False,True,delayed filing
 1805385,0001104659-24-122102,8-K,2024-11-22,"3.01,7.01,9.01",False,True,False,True,False,True,delinquen
 1805387,0001193125-24-190764,8-K,2024-08-01,"1.01,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
@@ -17257,14 +17257,14 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1805651,0001193125-21-206496,8-K,2021-07-01,"3.01,7.01,8.01,9.01",False,True,True,True,False,False,
 1805795,0001213900-22-022111,8-K,2022-04-28,"3.01,5.07,8.01,9.01",False,True,False,True,False,True,timely file
 1805795,0001213900-21-063496,8-K,2021-12-06,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1805795,0001213900-21-030552,8-K,2021-06-02,3.01,False,True,False,True,False,True,timely file
-1805795,0001213900-21-022602,8-K,2021-04-22,"3.01,4.02,8.01,9.01",False,True,False,True,False,True,timely file
+1805795,0001213900-21-030552,8-K,2021-06-02,3.01,False,True,False,True,False,False,
+1805795,0001213900-21-022602,8-K,2021-04-22,"3.01,4.02,8.01,9.01",False,True,False,True,False,False,
 1805833,0001805833-26-000059,8-K,2026-11-12,"2.02,3.01,7.01,9.01",False,True,False,True,False,False,price of the company’s common stock
 1805833,0001805833-25-000020,8-K,2025-12-12,"3.01,7.01,9.01",False,True,False,True,False,True,market capitalization
 1805833,0001628280-25-016948,8-K,2025-04-07,"3.01,9.01",False,True,False,True,False,True,abnormally low
 1805833,0001628280-25-001158,8-K,2025-01-10,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1805833,0001805833-23-000038,8-K,2023-04-06,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
-1805833,0001104659-21-075126,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1805833,0001104659-21-075126,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1805890,0001193125-24-154275,8-K,2024-06-04,"2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
 1806156,0001193125-22-305957,8-K,2022-12-15,"1.01,3.01,3.03,5.07,8.01,9.01",False,True,False,True,False,False,
 1806201,0001193125-26-325062,8-K,2026-07-30,"1.02,2.01,3.01,3.03,5.01,5.03,9.01",False,True,True,True,False,False,
@@ -17278,7 +17278,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1807166,0001213900-22-012218,8-K,2022-03-14,"3.01,8.01,9.01",False,True,False,True,False,True,bid price
 1807427,0001628280-25-001248,8-K,2025-01-13,"2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
 1807594,0001213900-23-032831,8-K,2023-04-26,"3.01,8.01,9.01",False,True,False,True,False,True,publicly held shares
-1807594,0001213900-21-030979,8-K,2021-06-04,3.01,False,True,False,True,False,True,timely file
+1807594,0001213900-21-030979,8-K,2021-06-04,3.01,False,True,False,True,False,False,
 1807707,0001807707-23-000152,8-K,2023-12-05,"1.03,2.01,3.03,8.01,9.01",True,False,False,True,True,False,
 1807707,0001807707-23-000122,8-K,2023-09-20,"1.01,1.03,9.01",True,False,False,True,True,False,
 1807707,0001807707-23-000104,8-K,2023-07-24,"1.01,1.03,2.03,2.04,3.01,7.01,9.01",True,True,True,True,True,False,
@@ -17329,7 +17329,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1809104,0001193125-21-211067,8-K,2021-07-09,"1.01,2.01,3.01,3.02,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1809353,0001104659-22-122874,8-K,2022-11-29,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
 1809353,0001104659-22-110898,8-K,2022-10-24,"3.01,7.01,9.01",False,True,False,True,False,False,
-1809353,0001104659-21-074242,8-K,2021-05-28,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
+1809353,0001104659-21-074242,8-K,2021-05-28,"3.01,7.01,9.01",False,True,False,True,False,False,
 1809519,0001809519-26-000212,8-K,2026-11-23,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
 1809519,0000950170-23-026663,8-K,2023-06-06,"3.01,5.02",False,True,False,True,False,False,
 1809750,0001477932-26-003501,8-K,2026-05-29,3.01,False,True,False,True,False,True,bid price
@@ -17341,9 +17341,9 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1809750,0001477932-22-006470,8-K,2022-08-26,3.01,False,True,True,True,False,False,
 1809750,0001477932-22-005540,8-K,2022-08-02,"3.01,5.02",False,True,True,True,False,False,
 1810140,0001213900-24-001621,8-K,2024-01-05,"3.01,8.01,9.01",False,True,False,True,False,False,
-1810140,0001013762-23-004430,8-K,2023-10-17,3.01,False,True,False,True,False,True,suspended by the exchange
+1810140,0001013762-23-004430,8-K,2023-10-17,3.01,False,True,False,True,False,False,
 1810140,0001213900-23-077084,8-K,2023-09-15,"3.01,8.01,9.01",False,True,False,True,False,True,abnormally low
-1810140,0001213900-23-068014,8-K,2023-08-16,"3.01,7.01,9.01",False,True,False,True,False,True,no longer suitable for listing
+1810140,0001213900-23-068014,8-K,2023-08-16,"3.01,7.01,9.01",False,True,False,True,False,False,
 1810140,0001213900-23-013832,8-K,2023-02-23,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
 1810140,0001213900-23-001726,8-K,2023-01-09,"3.01,8.01,9.01",False,True,False,True,False,False,
 1810140,0001213900-22-051215,8-K,2022-08-26,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
@@ -17419,7 +17419,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1812360,0001213900-23-072610,8-K,2023-08-31,"3.01,7.01,9.01",False,True,False,True,False,True,abnormally low
 1812360,0001213900-23-068981,8-K,2023-08-18,"3.01,5.02,7.01,9.01",False,True,False,True,False,True,abnormally low
 1812360,0001213900-23-049411,8-K,2023-06-16,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
-1812360,0001213900-23-040871,8-K,2023-05-17,"3.01,7.01,9.01",False,True,False,True,False,True,no longer suitable for listing
+1812360,0001213900-23-040871,8-K,2023-05-17,"3.01,7.01,9.01",False,True,False,True,False,False,
 1812360,0001213900-22-055747,8-K,2022-09-14,"3.01,7.01,9.01",False,True,True,True,False,False,
 1812447,0001096906-26-000405,8-K,2026-03-30,3.01,False,True,False,True,False,True,bid price
 1812447,0001096906-25-001599,8-K,2025-09-30,"3.01,9.01",False,True,False,True,False,True,bid price
@@ -17452,7 +17452,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1814140,0000950170-23-012571,8-K,2023-04-12,3.01,False,True,False,True,False,True,bid price
 1814140,0001193125-22-212570,8-K,2022-08-04,"1.01,2.01,3.01,3.02,3.03,5.01,5.02,5.03,5.05,5.06,5.07,9.01",False,True,True,True,False,False,
 1814140,0001193125-21-357907,8-K,2021-12-15,3.01,False,True,False,True,False,True,late filing
-1814140,0001193125-21-183149,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,True,late filing
+1814140,0001193125-21-183149,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,False,
 1814215,0001193125-26-427115,8-K,2026-10-21,"1.01,2.01,3.01,9.01",False,True,True,True,False,False,
 1814215,0001193125-26-310537,8-K,2026-07-21,"1.01,3.01,3.03,8.01,9.01",False,True,False,True,False,True,below $0.1
 1814215,0001193125-26-227202,8-K,2026-05-15,"1.01,3.01,3.02",False,True,False,True,False,False,
@@ -17467,7 +17467,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1814215,0000950170-24-001927,8-K,2024-01-04,"3.01,7.01,9.01",False,True,False,True,False,True,price of its common stock
 1814215,0001193125-23-025555,8-K,2023-02-06,"1.01,2.01,3.01,3.02,3.03,5.01,5.02,5.03,5.05,5.06,9.01",False,True,True,True,False,False,
 1814215,0001104659-22-106933,8-K,2022-10-07,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
-1814215,0001104659-21-075145,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1814215,0001104659-21-075145,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1814287,0001628280-26-076124,8-K,2026-11-30,"3.01,8.01,9.01",False,True,False,True,False,True,late filing
 1814287,0001628280-25-059007,8-K,2025-12-29,"3.01,8.01,9.01",False,True,False,True,False,False,
 1814287,0001628280-25-058098,8-K,2025-12-19,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
@@ -17478,27 +17478,27 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1814287,0001564590-22-015738,8-K,2022-04-26,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
 1814287,0001564590-21-058958,8-K,2021-12-01,"3.01,8.01,9.01",False,True,False,True,False,True,net tangible assets
 1814287,0001564590-21-045198,8-K,2021-08-19,3.01,False,True,False,True,False,False,
-1814287,0001564590-21-030814,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1814287,0001564590-21-030814,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,False,
 1814287,0001564590-21-018194,8-K,2021-04-08,3.01,False,True,False,True,False,False,
 1814329,0001193125-24-180782,8-K,2024-07-18,"1.01,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1814329,0001193125-24-147028,8-K,2024-05-24,3.01,False,True,True,True,False,False,
 1814329,0001193125-24-117973,8-K,2024-04-26,"2.03,3.01,3.02,9.01",False,True,True,True,False,False,
 1814329,0001193125-24-102891,8-K,2024-04-19,3.01,False,True,True,True,False,False,
 1814329,0000950170-22-019390,8-K,2022-10-07,3.01,False,True,True,True,False,False,
-1814728,0001213900-21-031016,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1814824,0001213900-21-030802,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1814728,0001213900-21-031016,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
+1814824,0001213900-21-030802,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,False,
 1814974,0001814974-21-000040,8-K,2021-06-17,"1.01,1.03,2.01,9.01",True,False,False,True,True,False,
 1814974,0001193125-20-253161,8-K,2020-09-24,"1.03,9.01",True,False,False,True,False,False,
 1815086,0001193125-23-255006,8-K,2023-10-12,"2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
 1815086,0001193125-23-246323,8-K,2023-09-29,"3.01,8.01,9.01",False,True,True,True,False,False,
-1815086,0001213900-21-030771,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1815302,0001193125-21-178657,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1815086,0001213900-21-030771,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,False,
+1815302,0001193125-21-178657,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1815495,0001213900-21-024936,8-K,2021-05-06,"1.01,2.01,3.01,3.03,5.01,5.03,8.01,9.01",False,True,True,True,False,False,
-1815526,0001104659-21-076341,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,True,late filing
+1815526,0001104659-21-076341,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,False,
 1815632,0001654954-22-009807,8-K,2022-07-19,"1.01,2.03,3.01,9.01",False,True,False,True,False,False,
 1815753,0001213900-23-085442,8-K,2023-11-13,3.01,False,True,False,True,False,True,market value of
 1815753,0001213900-23-051040,8-K,2023-06-22,3.01,False,True,False,True,False,True,market value of
-1815805,0001104659-21-075061,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1815805,0001104659-21-075061,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,False,
 1815849,0001815849-24-000063,8-K,2024-12-03,"3.01,7.01,8.01,9.01",False,True,False,True,False,True,market capitalization
 1815849,0001140361-23-032780,8-K,2023-07-03,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1815849,0001140361-23-029149,8-K,2023-06-09,3.01,False,True,False,True,False,True,abnormally low
@@ -17522,7 +17522,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1816233,0001104659-24-113100,8-K/A,2024-10-31,"2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
 1816233,0001104659-24-110556,8-K,2024-10-22,"2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
 1816233,0001816233-24-000092,8-K,2024-04-05,3.01,False,True,False,True,False,True,bid price
-1816261,0001193125-21-178626,8-K,2021-06-01,3.01,False,True,False,True,False,True,timely file
+1816261,0001193125-21-178626,8-K,2021-06-01,3.01,False,True,False,True,False,False,
 1816431,0001816431-26-000049,8-K,2026-07-24,3.01,False,True,False,True,False,True,bid price
 1816431,0001816431-24-000018,8-K/A,2024-11-12,3.01,False,True,False,True,False,True,bid price
 1816431,0001816431-24-000009,8-K,2024-11-08,3.01,False,True,False,True,False,True,bid price
@@ -17532,8 +17532,8 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1816613,0001193125-24-227956,8-K,2024-09-27,3.01,False,True,False,True,False,True,abnormally low
 1816613,0000950170-23-065129,8-K,2023-11-20,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1816613,0000950170-23-013327,8-K,2023-04-19,"3.01,7.01",False,True,False,True,False,True,$1.00
-1816696,0001213900-21-031018,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1816708,0001628280-23-023003,8-K,2023-06-22,"3.01,8.01",False,True,False,True,False,True,nyse had halt
+1816696,0001213900-21-031018,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
+1816708,0001628280-23-023003,8-K,2023-06-22,"3.01,8.01",False,True,False,True,False,False,
 1816708,0001628280-23-011179,8-K,2023-04-10,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1816708,0001628280-22-031415,8-K,2022-12-06,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1816708,0001140361-21-019242,8-K,2021-05-28,3.01,False,True,True,True,False,False,
@@ -17589,7 +17589,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1817640,0001213900-24-047198,8-K,2024-05-29,3.01,False,True,False,True,False,True,suspend
 1817640,0001213900-23-091070,8-K,2023-11-29,3.01,False,True,False,True,False,True,timely file
 1817640,0001564590-21-059433,8-K,2021-12-06,3.01,False,True,False,True,False,True,late filing
-1817640,0001564590-21-031517,8-K,2021-06-03,3.01,False,True,False,True,False,True,late filing
+1817640,0001564590-21-031517,8-K,2021-06-03,3.01,False,True,False,True,False,False,
 1817713,0000950170-23-028982,8-K,2023-06-20,"3.01,5.07",False,True,False,True,False,False,
 1817760,0001104659-26-107296,8-K,2026-09-14,3.01,False,True,False,True,False,True,bid price
 1817760,0001104659-26-047274,8-K,2026-04-23,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
@@ -17597,15 +17597,15 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1817760,0001104659-26-015258,8-K,2026-02-13,3.01,False,True,False,True,False,True,stockholders’ equity
 1817760,0001104659-25-079274,8-K,2025-08-15,3.01,False,True,False,True,False,True,stockholders’ equity
 1817760,0001104659-24-119762,8-K,2024-11-15,3.01,False,True,False,True,False,True,stockholders’ equity
-1817786,0001104659-21-076510,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1817786,0001104659-21-076510,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
 1817868,0001213900-23-002797,8-K,2023-01-13,3.01,False,True,False,True,False,False,
 1817944,0001213900-23-015846,8-K,2023-03-01,"1.03,2.01,3.03,5.01,5.02,8.01",True,False,False,True,True,False,
 1817944,0001213900-22-054293,8-K,2022-09-06,"1.03,5.02,8.01,9.01",True,False,False,True,True,False,
 1817944,0001193125-22-231320,8-K,2022-08-26,3.01,False,True,True,True,False,False,
 1817944,0001193125-22-174790,8-K,2022-06-15,3.01,False,True,False,True,False,True,bid price
 1817944,0001193125-22-054425,8-K,2022-02-25,3.01,False,True,False,True,False,True,market value of
-1817944,0001213900-21-022589,8-K,2021-04-22,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1818089,0001104659-23-112990,8-K,2023-10-31,3.01,False,True,False,True,False,True,suspend
+1817944,0001213900-21-022589,8-K,2021-04-22,"3.01,8.01,9.01",False,True,False,True,False,False,
+1818089,0001104659-23-112990,8-K,2023-10-31,3.01,False,True,False,True,False,False,
 1818093,0001628280-26-034101,8-K,2026-05-12,3.01,False,True,False,True,False,True,bid price
 1818093,0001818093-21-000011,8-K,2021-05-20,"3.01,8.01,9.01",False,True,True,True,False,False,
 1818201,0000950170-22-026091,8-K,2022-12-06,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
@@ -17633,18 +17633,18 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1818844,0001558370-24-007096,8-K,2024-05-07,3.01,False,True,False,True,False,True,bid price
 1818844,0001558370-23-017851,8-K,2023-11-07,3.01,False,True,False,True,False,True,bid price
 1818844,0001558370-22-015975,8-K,2022-11-02,"3.01,9.01",False,True,False,True,False,True,bid price
-1818873,0001104659-22-101951,8-K,2022-09-21,3.01,False,True,False,True,False,True,suspend
-1818873,0001104659-21-074318,8-K,2021-05-28,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
+1818873,0001104659-22-101951,8-K,2022-09-21,3.01,False,True,False,True,False,False,
+1818873,0001104659-21-074318,8-K,2021-05-28,"3.01,7.01,9.01",False,True,False,True,False,False,
 1818874,0001104659-21-068565,8-K,2021-05-18,"3.01,7.01,9.01",False,True,True,True,False,False,
-1818876,0001104659-22-101948,8-K,2022-09-21,3.01,False,True,False,True,False,True,suspend
-1818876,0001104659-21-074315,8-K,2021-05-28,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
+1818876,0001104659-22-101948,8-K,2022-09-21,3.01,False,True,False,True,False,False,
+1818876,0001104659-21-074315,8-K,2021-05-28,"3.01,7.01,9.01",False,True,False,True,False,False,
 1818880,0001213900-21-030999,8-K,2021-06-04,3.01,False,True,False,True,False,False,
 1819035,0001104659-22-083464,8-K,2022-07-28,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1819113,0001104659-24-033266,8-K,2024-03-12,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1819113,0001819113-23-000091,8-K,2023-12-22,3.01,False,True,True,True,False,False,
 1819113,0001819113-23-000057,8-K,2023-06-27,3.01,False,True,False,True,False,True,bid price
 1819113,0001819113-22-000111,8-K,2022-12-30,3.01,False,True,False,True,False,True,bid price
-1819142,0001819142-26-000047,8-K,2026-08-14,3.01,False,True,False,True,False,True,abnormally low
+1819142,0001819142-26-000047,8-K,2026-08-14,3.01,False,True,False,True,False,False,
 1819142,0001819142-26-000038,8-K,2026-07-20,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1819142,0001819142-25-000020,8-K,2025-03-12,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1819142,0001819142-24-000038,8-K,2024-09-27,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
@@ -17668,8 +17668,8 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1819395,0001819395-24-000020,8-K,2024-04-05,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
 1819395,0001819395-23-000063,8-K,2023-04-24,3.01,False,True,False,True,False,True,bid price
 1819395,0001628280-22-001184,8-K,2022-01-24,"1.01,2.01,2.03,3.01,3.02,3.03,4.01,5.01,5.02,5.03,5.05,5.06,9.01",False,True,True,True,False,False,
-1819395,0001193125-21-175414,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1819399,0001193125-22-252172,8-K,2022-09-27,3.01,False,True,False,True,False,True,suspend
+1819395,0001193125-21-175414,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,False,
+1819399,0001193125-22-252172,8-K,2022-09-27,3.01,False,True,False,True,False,False,
 1819399,0001193125-20-315002,8-K,2020-12-10,"1.01,3.01,3.02,7.01,8.01,9.01",False,True,False,True,False,False,
 1819404,0001819404-26-000024,8-K,2026-03-06,3.01,False,True,False,True,False,True,$1.00
 1819404,0001819404-24-000055,8-K,2024-11-12,3.01,False,True,False,True,False,True,$1.00
@@ -17693,17 +17693,17 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1819498,0001213900-24-045668,8-K,2024-05-22,"3.01,9.01",False,True,False,True,False,True,timely file
 1819498,0001213900-24-039112,8-K,2024-05-02,"3.01,9.01",False,True,False,True,False,True,timely file
 1819498,0001213900-24-018482,8-K,2024-02-29,3.01,False,True,False,True,False,False,
-1819498,0001213900-21-031005,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1819510,0001140361-21-019092,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1819498,0001213900-21-031005,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
+1819510,0001140361-21-019092,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,False,
 1819516,0001628280-25-058340,8-K,2025-12-19,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1819516,0001819516-25-000014,8-K,2025-04-25,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1819516,0001819516-23-000027,8-K,2023-04-14,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
-1819574,0001628280-25-058100,8-K,2025-12-19,"3.01,8.01",False,True,False,True,False,True,abnormally low
+1819574,0001628280-25-058100,8-K,2025-12-19,"3.01,8.01",False,True,False,True,False,False,
 1819574,0001819574-25-000028,8-K,2025-07-11,"3.01,7.01",False,True,False,True,False,True,$1.00
 1819574,0001819574-23-000045,8-K,2023-11-24,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1819584,0001213900-23-025280,8-K,2023-03-31,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,5.07,9.01",False,True,True,True,False,False,
 1819584,0001213900-22-075296,8-K,2022-11-25,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
-1819608,0001193125-21-177224,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1819608,0001193125-21-177224,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1819615,0001213900-24-036656,8-K,2024-04-26,"3.01,7.01,9.01",False,True,True,True,False,False,
 1819615,0001819615-23-000026,8-K,2023-03-30,"2.02,3.01,9.01",False,True,False,True,False,True,bid price
 1819615,0001819615-22-000149,8-K,2022-09-29,3.01,False,True,False,True,False,True,bid price
@@ -17721,12 +17721,12 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1820190,0001193125-26-470221,8-K,2026-11-20,3.01,False,True,False,True,False,True,stockholders’ equity
 1820190,0001193125-24-263748,8-K,2024-11-22,"3.01,8.01,9.01",False,True,False,True,False,True,failure to file
 1820190,0001193125-24-253177,8-K,2024-11-07,"3.01,9.01",False,True,False,True,False,True,bid price
-1820190,0001213900-21-030255,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,delinquen
-1820191,0001193125-21-177172,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1820190,0001213900-21-030255,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
+1820191,0001193125-21-177172,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1820201,0001104659-22-089067,8-K,2022-08-11,"2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
 1820209,0001564590-22-031323,8-K,2022-09-08,3.01,False,True,False,True,False,True,suspend
 1820209,0001564590-21-058339,8-K,2021-11-24,"3.01,9.01",False,True,False,True,False,True,net tangible assets
-1820209,0001564590-21-031194,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1820209,0001564590-21-031194,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1820272,0001213900-21-053600,8-K,2021-10-20,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
 1820302,0001820302-24-000044,8-K,2024-03-14,"3.01,9.01",False,True,False,True,False,True,$1.00
 1820302,0001193125-21-303985,8-K,2021-10-21,"1.01,2.01,3.01,3.02,3.03,4.01,5.01,5.03,9.01",False,True,True,True,False,False,
@@ -17755,7 +17755,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1820875,0001829126-24-002658,8-K,2024-04-19,"3.01,9.01",False,True,False,True,False,True,late filing
 1820875,0001104659-23-007032,8-K,2023-01-26,3.01,False,True,True,True,False,False,
 1820875,0001104659-23-003081,8-K,2023-01-11,3.01,False,True,True,True,False,False,
-1820875,0001104659-21-077170,8-K,2021-06-04,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
+1820875,0001104659-21-077170,8-K,2021-06-04,"3.01,7.01,9.01",False,True,False,True,False,False,
 1820877,0001140361-24-032015,8-K,2024-07-01,"1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,5.03,7.01,8.01,9.01",False,True,True,True,False,False,
 1820931,0001193125-22-167455,8-K,2022-06-03,"3.01,9.01",False,True,False,True,False,False,voluntarily
 1821018,0001213900-21-033069,8-K,2021-06-21,"3.01,9.01",False,True,False,True,False,False,voluntarily
@@ -17764,8 +17764,8 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1821075,0001213900-23-032475,8-K,2023-04-25,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
 1821146,0001213900-23-055571,8-K,2023-07-07,"3.01,9.01",False,True,False,True,False,False,
 1821146,0001213900-23-002592,8-K,2023-01-13,"3.01,9.01",False,True,False,True,False,False,
-1821146,0001213900-21-031029,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1821146,0001213900-21-022576,8-K,2021-04-22,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1821146,0001213900-21-031029,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
+1821146,0001213900-21-022576,8-K,2021-04-22,"3.01,8.01,9.01",False,True,False,True,False,False,
 1821159,0001104659-23-089806,8-K,2023-08-10,3.01,False,True,False,True,False,False,
 1821159,0001104659-23-086838,8-K,2023-08-02,"3.01,5.02,7.01,9.01",False,True,False,True,False,False,
 1821159,0001213900-21-033126,8-K,2021-06-21,"3.01,7.01,9.01",False,True,True,True,False,False,
@@ -17790,7 +17790,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1821606,0001104659-24-056959,8-K,2024-05-03,"3.01,9.01",False,True,False,True,False,True,delinquen
 1821606,0001104659-24-003341,8-K,2024-01-11,"3.01,5.03,5.07,9.01",False,True,False,True,False,True,timely file
 1821606,0001104659-23-073852,8-K,2023-06-22,"1.02,3.01,8.01,9.01",False,True,False,True,False,True,market value of
-1821682,0001193125-21-177189,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1821682,0001193125-21-177189,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1821742,0001193125-22-217403,8-K,2022-08-10,"2.01,3.01,3.03,5.01,5.02,7.01",False,True,True,True,False,False,
 1821742,0001213900-21-029940,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,False,
 1821769,0001193125-21-293766,8-K,2021-10-07,"1.01,3.01,3.02,8.01,9.01",False,True,True,True,False,False,
@@ -17801,32 +17801,32 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1821806,0001193125-26-408874,8-K,2026-09-30,"1.01,1.03,2.04,2.05,2.06,3.01,7.01,9.01",True,True,False,True,True,True,bid price
 1821806,0000950170-25-061069,8-K,2025-04-30,3.01,False,True,False,True,False,True,bid price
 1821812,0001213900-23-056514,8-K,2023-07-12,"3.01,8.01,9.01",False,True,False,True,False,False,share price
-1821812,0001213900-21-030016,8-K,2021-05-28,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
+1821812,0001213900-21-030016,8-K,2021-05-28,"3.01,7.01,9.01",False,True,False,True,False,False,
 1821850,0001104659-23-124299,8-K,2023-12-07,"1.01,1.03,2.03,3.02,3.03,5.01,5.02,5.03,7.01,9.01",True,False,False,True,True,False,
 1821850,0001104659-23-117072,8-K,2023-11-13,"1.03,9.01",True,False,False,True,True,False,
 1821850,0001104659-23-112707,8-K,2023-10-31,"1.01,1.03,2.03,2.04,7.01,9.01",True,False,False,True,True,False,
 1821850,0001104659-23-104825,8-K,2023-09-28,3.01,False,True,True,True,False,False,
 1821850,0001104659-23-040563,8-K,2023-04-03,"1.01,3.01,7.01,9.01",False,True,False,True,False,True,late filing
-1822027,0001213900-21-030003,8-K,2021-05-28,"3.01,7.01,8.01,9.01",False,True,False,True,False,True,late filing
+1822027,0001213900-21-030003,8-K,2021-05-28,"3.01,7.01,8.01,9.01",False,True,False,True,False,False,
 1822027,0001213900-21-022315,8-K,2021-04-20,"3.01,9.01",False,True,False,True,False,True,timely file
 1822145,0001213900-24-065927,8-K,2024-08-07,"3.01,8.01",False,True,False,True,False,True,bid price
 1822145,0001104659-24-077787,8-K,2024-07-03,3.01,False,True,False,True,False,True,bid price
 1822145,0001104659-24-029415,8-K,2024-02-29,"3.01,5.03,5.07,8.01,9.01",False,True,False,True,False,True,bid price
 1822145,0001104659-24-012313,8-K,2024-02-08,"3.01,5.02,8.01,9.01",False,True,False,True,False,True,bid price
 1822145,0001558370-24-000064,8-K,2024-01-04,3.01,False,True,False,True,False,True,bid price
-1822145,0001213900-21-031033,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,True,not filed its quarterly
-1822219,0001213900-21-030361,8-K,2021-06-02,3.01,False,True,False,True,False,True,late filing
+1822145,0001213900-21-031033,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,False,
+1822219,0001213900-21-030361,8-K,2021-06-02,3.01,False,True,False,True,False,False,
 1822250,0000902664-25-002596,8-K,2025-05-30,"3.01,9.01",False,True,True,True,False,False,
 1822250,0000950170-25-046838,8-K,2025-03-28,3.01,False,True,False,True,False,False,
 1822250,0001193125-22-272638,8-K,2022-10-28,3.01,False,True,True,True,False,False,
-1822309,0001213900-21-030560,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1822309,0001213900-21-030560,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,False,
 1822359,0001628280-26-051396,8-K,2026-07-31,3.01,False,True,False,True,False,True,bid price
 1822359,0001822359-26-000003,8-K,2026-01-30,3.01,False,True,False,True,False,True,bid price
 1822359,0001213900-21-029947,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,delinquen
 1822366,0001193125-23-292723,8-K,2023-12-11,"1.01,3.01,5.03,5.07,9.01",False,True,False,True,False,True,timely file
 1822366,0001193125-23-008454,8-K,2023-01-13,3.01,False,True,False,True,False,False,
 1822462,0001628280-25-002466,8-K,2025-01-24,3.01,False,True,False,True,False,False,
-1822492,0001822492-21-000037,8-K,2021-12-01,"3.01,9.01",False,True,False,True,False,False,voluntarily
+1822492,0001822492-21-000037,8-K,2021-12-01,"3.01,9.01",False,True,False,True,False,False,
 1822691,0001193125-23-196931,8-K/A,2023-07-28,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1822691,0001193125-23-191971,8-K,2023-07-24,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1822711,0001140361-23-041917,8-K,2023-08-31,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
@@ -17836,18 +17836,18 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1822791,0001437749-23-022158,8-K,2023-08-04,3.01,False,True,False,True,False,True,bid price
 1822791,0001437749-23-016474,8-K,2023-06-02,3.01,False,True,False,True,False,True,bid price
 1822792,0001213900-23-018703,8-K,2023-03-09,3.01,False,True,False,True,False,False,
-1822835,0001104659-22-108866,8-K,2022-10-14,3.01,False,True,False,True,False,True,suspend
+1822835,0001104659-22-108866,8-K,2022-10-14,3.01,False,True,False,True,False,False,
 1822835,0001104659-21-074394,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1822862,0001140361-21-020265,8-K,2021-06-09,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
 1822873,0001140361-21-019300,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
-1822877,0001104659-21-076740,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1822877,0001104659-21-076740,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
 1822886,0001493152-24-029524,8-K,2024-07-30,3.01,False,True,False,True,False,False,
 1822886,0001493152-24-021341,8-K,2024-05-24,3.01,False,True,False,True,False,True,timely file
 1822886,0001493152-22-035933,8-K,2022-12-20,3.01,False,True,False,True,False,False,
-1822888,0001213900-21-030789,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1822929,0001104659-21-074631,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1822888,0001213900-21-030789,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,False,
+1822929,0001104659-21-074631,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,False,
 1822935,0001213900-22-010971,8-K,2022-03-08,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
-1822935,0001213900-21-030987,8-K,2021-06-04,3.01,False,True,False,True,False,True,timely file
+1822935,0001213900-21-030987,8-K,2021-06-04,3.01,False,True,False,True,False,False,
 1822966,0001104659-22-048924,8-K,2022-04-22,"3.01,9.01",False,True,True,True,False,False,
 1823000,0001104659-24-082379,8-K,2024-07-24,3.01,False,True,True,True,False,False,
 1823000,0001104659-24-056670,8-K,2024-05-03,3.01,False,True,True,True,False,False,
@@ -17856,11 +17856,11 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1823000,0001104659-23-093513,8-K,2023-08-18,3.01,False,True,False,True,False,True,market value of
 1823033,0001193125-22-029775,8-K,2022-02-07,"3.01,5.02",False,True,False,True,False,False,
 1823086,0001104659-22-079636,8-K,2022-07-14,"3.01,7.01,9.01",False,True,False,True,False,True,market capitalization
-1823086,0001104659-21-073218,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1823086,0001104659-21-073218,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,False,
 1823143,0001104659-22-130949,8-K,2022-12-29,"1.01,3.01,5.03,5.07,8.01,9.01",False,True,False,True,False,False,
 1823143,0001104659-22-118998,8-K,2022-11-15,3.01,False,True,False,True,False,True,abnormally low
 1823143,0001104659-22-118279,8-K,2022-11-14,3.01,False,True,False,True,False,True,abnormally low
-1823143,0001104659-21-074339,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1823143,0001104659-21-074339,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1823144,0000950142-25-002399,8-K,2025-09-08,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 1823323,0001104659-22-128691,8-K,2022-12-20,"1.01,3.01,3.03,5.07,8.01,9.01",False,True,False,True,False,False,suspend
 1823340,0001193125-21-345316,8-K,2021-12-01,"2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
@@ -17871,16 +17871,16 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1823466,0001193125-24-267900,8-K,2024-11-29,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1823466,0001193125-22-210160,8-K,2022-08-02,"1.01,2.01,3.01,3.02,3.03,5.01,5.02,5.03,5.06,8.01,9.01",False,True,True,True,False,False,
 1823466,0001104659-22-058771,8-K,2022-05-11,3.01,False,True,True,True,False,False,
-1823466,0000950103-21-008148,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1823466,0000950103-21-008148,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1823481,0001193125-23-008331,8-K,2023-01-13,"3.01,8.01",False,True,False,True,False,False,
-1823481,0001193125-21-177071,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1823481,0001193125-21-177071,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1823524,0001193125-22-246493,8-K,2022-09-16,3.01,False,True,False,True,False,False,
-1823524,0001193125-21-183012,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,True,timely file
+1823524,0001193125-21-183012,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,False,
 1823575,0001193125-24-136801,8-K,2024-05-13,"1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1823575,0000950170-23-058967,8-K,2023-11-06,3.01,False,True,True,True,False,False,
 1823575,0001140361-22-026012,8-K,2022-07-14,"3.01,8.01,9.01",False,True,True,True,False,False,
 1823575,0001140361-22-022091,8-K,2022-06-07,"3.01,7.01,9.01",False,True,True,True,False,False,
-1823575,0001140361-21-019168,8-K,2021-05-28,3.01,False,True,False,True,False,True,timely file
+1823575,0001140361-21-019168,8-K,2021-05-28,3.01,False,True,False,True,False,False,
 1823584,0001104659-24-082753,8-K,2024-07-26,3.01,False,True,False,True,False,False,
 1823584,0001104659-24-003327,8-K,2024-01-11,3.01,False,True,False,True,False,True,bid price
 1823584,0001104659-23-078774,8-K,2023-07-06,"1.01,2.03,3.01,9.01",False,True,False,True,False,False,
@@ -17895,22 +17895,22 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1823593,0001193125-23-066157,8-K,2023-03-09,"3.01,9.01",False,True,False,True,False,True,timely file
 1823593,0001193125-22-289443,8-K,2022-11-21,"3.01,4.01,9.01",False,True,True,True,False,False,
 1823593,0001193125-22-282814,8-K,2022-11-10,"3.01,5.02",False,True,True,True,False,False,
-1823634,0001213900-21-030850,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1823652,0001554855-26-002191,8-K,2026-10-26,3.01,False,True,False,True,False,True,abnormally low
+1823634,0001213900-21-030850,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
+1823652,0001554855-26-002191,8-K,2026-10-26,3.01,False,True,False,True,False,False,
 1823652,0001554855-22-000650,8-K,2022-11-29,"3.01,9.01",False,True,False,True,False,True,late filing
 1823652,0001193125-21-177259,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
-1823707,0001213900-21-033293,8-K,2021-06-21,3.01,False,True,False,True,False,True,timely file
+1823707,0001213900-21-033293,8-K,2021-06-21,3.01,False,True,False,True,False,False,
 1823733,0001193125-22-307463,8-K,2022-12-16,"3.01,5.02",False,True,False,True,False,False,
-1823733,0001193125-22-301880,8-K,2022-12-09,3.01,False,True,False,True,False,True,suspend
+1823733,0001193125-22-301880,8-K,2022-12-09,3.01,False,True,False,True,False,False,
 1823766,0001213900-22-083247,8-K,2022-12-28,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
-1823766,0001213900-21-029907,8-K,2021-05-28,3.01,False,True,False,True,False,True,timely file
-1823767,0001564590-21-030818,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1823766,0001213900-21-029907,8-K,2021-05-28,3.01,False,True,False,True,False,False,
+1823767,0001564590-21-030818,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,False,
 1823776,0001193125-22-257583,8-K,2022-10-04,3.01,False,True,False,True,False,True,abnormally low
 1823794,0000950170-23-026140,8-K,2023-06-02,3.01,False,True,False,True,False,False,
 1823854,0001213900-23-023727,8-K,2023-03-28,3.01,False,True,False,True,False,True,market value of
 1823854,0001213900-23-002134,8-K,2023-01-11,3.01,False,True,False,True,False,False,
 1823854,0001213900-21-030772,8-K,2021-06-03,"3.01,9.01",False,True,False,True,False,True,timely file
-1823855,0001193125-21-183023,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,True,timely file
+1823855,0001193125-21-183023,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,False,
 1823857,0001493152-24-028538,8-K,2024-07-19,"3.01,9.01",False,True,False,True,False,True,suspend
 1823857,0001493152-24-007998,8-K,2024-02-27,"3.01,7.01,9.01",False,True,False,True,False,True,suspend
 1823857,0001493152-23-046152,8-K,2023-12-26,3.01,False,True,False,True,False,True,suspend
@@ -17924,15 +17924,15 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1823882,0001829126-23-004627,8-K,2023-07-11,"3.01,9.01",False,True,True,True,False,False,
 1823882,0001829126-23-004149,8-K,2023-06-14,"3.01,9.01",False,True,True,True,False,False,
 1823882,0001829126-23-003322,8-K,2023-05-12,"3.01,7.01,9.01",False,True,False,True,False,True,suspend
-1823882,0001829126-23-000694,8-K,2023-01-10,"3.01,7.01,9.01",False,True,False,True,False,True,no longer suitable for listing
+1823882,0001829126-23-000694,8-K,2023-01-10,"3.01,7.01,9.01",False,True,False,True,False,False,
 1823882,0001829126-22-007857,8-K,2022-04-06,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
 1823884,0001104659-21-147295,8-K,2021-12-07,"3.01,4.02,8.01,9.01",False,True,False,True,False,True,timely file
 1823896,0001193125-21-181436,8-K,2021-06-03,3.01,False,True,False,True,False,False,
 1824013,0001104659-21-077108,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
 1824119,0000950103-22-015289,8-K,2022-09-02,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
 1824149,0001213900-22-079709,8-K,2022-12-14,"1.01,3.01,3.03,5.03,5.07,8.01,9.01",False,True,False,True,False,False,suspend
-1824149,0001213900-21-030273,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1824153,0001193125-21-178610,8-K,2021-06-01,3.01,False,True,False,True,False,True,timely file
+1824149,0001213900-21-030273,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,False,
+1824153,0001193125-21-178610,8-K,2021-06-01,3.01,False,True,False,True,False,False,
 1824211,0001213900-22-075283,8-K,2022-11-25,"3.01,5.02,9.01",False,True,False,True,False,True,delinquen
 1824211,0001193125-22-237973,8-K,2022-09-02,"3.01,9.01",False,True,False,True,False,True,delinquen
 1824211,0001193125-22-127872,8-K,2022-04-28,"3.01,9.01",False,True,False,True,False,True,delinquen
@@ -17950,10 +17950,10 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1824293,0001824293-22-000084,8-K,2022-12-29,3.01,False,True,False,True,False,True,bid price
 1824293,0001824293-22-000059,8-K,2022-06-28,3.01,False,True,False,True,False,True,bid price
 1824301,0001213900-22-077655,8-K,2022-12-05,"1.01,1.02,3.01,8.01,9.01",False,True,False,True,False,True,abnormally low
-1824434,0001193125-22-262219,8-K,2022-10-13,3.01,False,True,False,True,False,True,suspend
+1824434,0001193125-22-262219,8-K,2022-10-13,3.01,False,True,False,True,False,False,
 1824502,0001824502-26-000068,8-K,2026-09-04,"3.01,8.01",False,True,False,True,False,False,
 1824577,0001193125-21-308844,8-K,2021-10-27,"3.01,3.03,5.01,5.03,9.01",False,True,True,True,False,False,
-1824677,0001104659-21-077088,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,True,timely file
+1824677,0001104659-21-077088,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,False,
 1824734,0001140361-23-035336,8-K,2023-07-20,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1824734,0000950170-23-000770,8-K,2023-01-13,3.01,False,True,False,True,False,True,bid price
 1824846,0001140361-21-019682,8-K,2021-06-03,"3.01,9.01",False,True,False,True,False,False,
@@ -17966,25 +17966,25 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1824884,0001213900-22-084018,8-K/A,2022-12-30,"3.01,5.02,9.01",False,True,False,True,False,True,market value of
 1824884,0001213900-22-064726,8-K,2022-10-18,"3.01,5.02,9.01",False,True,False,True,False,True,market value of
 1824884,0001213900-22-020813,8-K,2022-04-20,"3.01,9.01",False,True,False,True,False,True,market value of
-1824884,0001213900-21-022611,8-K,2021-04-22,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1824884,0001213900-21-022611,8-K,2021-04-22,"3.01,8.01,9.01",False,True,False,True,False,False,
 1824893,0000950170-23-031664,8-K,2023-07-05,3.01,False,True,False,True,False,True,$1.00
 1824893,0000950170-23-000250,8-K,2023-01-05,3.01,False,True,False,True,False,True,$1.00
 1824893,0001193125-21-231359,8-K,2021-07-30,"3.01,7.01,8.01,9.01",False,True,True,True,False,False,
 1824920,0001193125-21-178706,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,did not file
 1824993,0001193125-22-297602,8-K,2022-12-02,3.01,False,True,False,True,False,True,abnormally low
-1824993,0001193125-21-177051,8-K,2021-05-28,3.01,False,True,False,True,False,True,timely file
+1824993,0001193125-21-177051,8-K,2021-05-28,3.01,False,True,False,True,False,False,
 1825024,0001193125-26-355453,8-K,2026-08-18,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 1825024,0001193125-26-096469,8-K,2026-03-06,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1825024,0001193125-25-082793,8-K,2025-04-16,3.01,False,True,False,True,False,True,stockholders’ equity
-1825024,0001193125-23-279780,8-K,2023-11-17,3.01,False,True,False,True,False,True,no longer suitable for listing
+1825024,0001193125-23-279780,8-K,2023-11-17,3.01,False,True,False,True,False,False,
 1825024,0001193125-22-289033,8-K,2022-11-18,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
-1825024,0001193125-21-180381,8-K,2021-06-03,"3.01,9.01",False,True,False,True,False,True,timely file
+1825024,0001193125-21-180381,8-K,2021-06-03,"3.01,9.01",False,True,False,True,False,False,
 1825079,0000950170-24-105603,8-K,2024-09-12,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1825079,0000950170-24-083199,8-K,2024-07-12,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1825079,0001825079-24-000001,8-K,2024-01-04,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1825079,0001825079-23-000052,8-K,2023-12-28,"1.01,3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1825088,0001825088-22-000036,8-K,2022-09-22,"3.01,9.01",False,True,False,True,False,False,voluntarily
-1825254,0001104659-21-075067,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1825254,0001104659-21-075067,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,False,
 1825367,0001140361-24-009377,8-K,2024-02-26,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1825413,0001213900-23-002153,8-K,2023-01-11,"3.01,9.01",False,True,False,True,False,False,
 1825437,0001213900-23-001451,8-K,2023-01-06,"1.01,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -18004,15 +18004,15 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1825473,0001213900-21-030081,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
 1825480,0001193125-23-002016,8-K,2023-01-05,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1825497,0001193125-22-294406,8-K,2022-11-29,"3.01,3.03,5.07,9.01",False,True,False,True,False,False,
-1825497,0001193125-22-251446,8-K,2022-09-27,3.01,False,True,False,True,False,False,suspend
-1825720,0001104659-22-122425,8-K,2022-11-28,3.01,False,True,False,True,False,True,no longer suitable for listing
+1825497,0001193125-22-251446,8-K,2022-09-27,3.01,False,True,False,True,False,False,reorganization
+1825720,0001104659-22-122425,8-K,2022-11-28,3.01,False,True,False,True,False,True,suspend
 1825739,0001104659-22-122900,8-K,2022-11-29,"3.01,3.03,5.07,8.01,9.01",False,True,False,True,False,False,
 1825962,0001213900-24-039744,8-K,2024-05-03,"1.02,3.01",False,True,False,True,False,True,suspend
 1825962,0001213900-24-016995,8-K,2024-02-27,3.01,False,True,False,True,False,True,suspend
 1825962,0001213900-24-000815,8-K,2024-01-03,3.01,False,True,False,True,False,False,
 1825962,0001213900-23-017801,8-K,2023-03-06,3.01,False,True,False,True,False,False,
 1825962,0001213900-23-012450,8-K,2023-02-16,3.01,False,True,False,True,False,False,
-1825962,0001213900-21-030804,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1825962,0001213900-21-030804,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,False,
 1826000,0001826000-24-000004,8-K,2024-03-21,3.01,False,True,False,True,False,True,suspend
 1826000,0001826000-23-000099,8-K,2023-09-22,3.01,False,True,True,True,False,False,
 1826000,0001826000-23-000085,8-K,2023-08-09,"3.01,7.01,9.01",False,True,True,True,False,False,
@@ -18035,16 +18035,16 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1826058,0001193125-22-277887,8-K,2022-11-04,3.01,False,True,False,True,False,True,suspend
 1826059,0001213900-22-073220,8-K,2022-11-16,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
 1826059,0001213900-22-054238,8-K,2022-09-06,"3.01,9.01",False,True,False,True,False,True,delinquen
-1826059,0001213900-21-030808,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1826059,0001213900-21-030808,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,False,
 1826333,0001104659-22-042296,8-K,2022-04-04,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,9.01",False,True,True,True,False,False,
 1826397,0001493152-26-011633,8-K,2026-03-19,3.01,False,True,False,True,False,True,bid price
 1826397,0001493152-24-030256,8-K,2024-08-05,"3.01,9.01",False,True,True,True,False,False,
 1826397,0001493152-24-025623,8-K,2024-06-28,"3.01,9.01",False,True,True,True,False,False,
 1826397,0001493152-24-002235,8-K,2024-01-12,"3.01,9.01",False,True,False,True,False,True,bid price
 1826397,0001493152-23-014078,8-K,2023-04-28,"3.01,9.01",False,True,False,True,False,True,bid price
-1826435,0001140361-21-019902,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,late filing
+1826435,0001140361-21-019902,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
 1826553,0001104659-22-103782,8-K,2022-09-29,"2.01,3.01,3.03,5.01,5.02,9.01",False,True,True,True,False,False,
-1826574,0001213900-21-030811,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1826574,0001213900-21-030811,8-K,2021-06-03,"3.01,8.01,9.01",False,True,False,True,False,False,
 1826660,0001213900-25-088080,8-K,2025-09-16,"3.01,9.01",False,True,False,True,False,True,delinquen
 1826660,0001213900-25-080819,8-K,2025-08-26,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
 1826660,0001213900-25-065193,8-K,2025-07-17,"3.01,9.01",False,True,False,True,False,True,bid price
@@ -18052,9 +18052,9 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1826660,0001213900-25-049544,8-K,2025-05-30,"3.01,7.01,9.01",False,True,False,True,False,True,delinquen
 1826660,0001213900-25-034855,8-K,2025-04-24,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
 1826667,0001104659-23-073335,8-K,2023-06-21,3.01,False,True,True,True,False,False,
-1826667,0001104659-21-075722,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1826667,0001104659-21-075722,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,False,
 1826669,0001213900-23-022086,8-K,2023-03-22,"2.01,3.01,3.02,3.03,4.01,5.01,5.02,5.06,9.01",False,True,True,True,False,False,
-1826669,0001213900-21-031036,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1826669,0001213900-21-031036,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
 1826671,0001213900-24-026663,8-K,2024-03-27,"1.03,3.03,5.01,5.02,8.01,9.01",True,False,False,True,True,False,
 1826671,0001213900-23-094534,8-K,2023-12-11,"1.01,1.03,2.03,2.04,3.01,8.01,9.01",True,True,True,True,True,False,
 1826671,0001213900-23-088957,8-K,2023-11-21,"2.04,3.01,5.02,9.01",False,True,False,True,False,False,
@@ -18064,7 +18064,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1826681,0000950170-23-001313,8-K,2023-01-27,3.01,False,True,False,True,False,True,bid price
 1826681,0001564590-21-047398,8-K,2021-09-09,"3.01,8.01,9.01",False,True,True,True,False,False,
 1826729,0001104659-22-129736,8-K,2022-12-23,"3.01,3.03,5.03,5.07,8.01,9.01",False,True,False,True,False,True,net tangible assets
-1826729,0001104659-21-074996,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1826729,0001104659-21-074996,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1826855,0001213900-22-082911,8-K,2022-12-27,"1.01,3.01,3.03,5.03,5.07,8.01,9.01",False,True,False,True,False,False,suspend
 1826889,0001193125-25-184085,8-K,2025-08-20,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 1826889,0000950170-25-053295,8-K,2025-04-11,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
@@ -18074,20 +18074,20 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1826892,0001193125-26-041367,8-K,2026-02-06,"3.01,7.01",False,True,False,True,False,True,$1.00
 1826892,0000950170-25-073688,8-K,2025-05-16,3.01,False,True,False,True,False,True,stockholders’ equity
 1826892,0000950170-25-016321,8-K,2025-02-07,3.01,False,True,False,True,False,True,bid price
-1826991,0001193125-21-177160,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,True,late filing
+1826991,0001193125-21-177160,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,False,
 1827075,0001193125-23-167888,8-K,2023-06-15,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1827075,0000950170-22-018609,8-K,2022-09-16,3.01,False,True,False,True,False,False,
 1827075,0000950170-22-012695,8-K,2022-07-14,"3.01,5.02",False,True,False,True,False,False,
 1827075,0001193125-21-183118,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,False,
 1827076,0001193125-21-183114,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,False,
 1827087,0001193125-25-173134,8-K,2025-08-05,"2.01,3.01,3.03,5.01,5.02,5.03,5.07,8.01,9.01",False,True,True,True,False,False,
-1827248,0001213900-21-031017,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1827248,0001213900-21-031017,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
 1827328,0001213900-22-080168,8-K,2022-12-15,"3.01,3.03,5.03,5.07,8.01,9.01",False,True,False,True,False,False,share price
 1827506,0001104659-25-102971,8-K,2025-10-28,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
-1827669,0001213900-21-030294,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1827669,0001213900-21-030294,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,False,
 1827821,0001827821-26-000010,8-K,2026-03-02,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1827821,0001628280-25-000297,8-K,2025-01-03,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
-1827821,0001104659-21-075003,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1827821,0001104659-21-075003,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1827871,0001827871-24-000005,8-K,2024-01-17,3.01,False,True,False,True,False,True,no longer suitable for listing
 1827871,0001628280-23-040233,8-K,2023-11-29,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1827899,0001213900-24-012639,8-K,2024-02-12,"3.01,5.03,5.07,9.01",False,True,False,True,False,True,suspend
@@ -18098,14 +18098,14 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1827980,0001827980-22-000037,8-K,2022-07-29,3.01,False,True,False,True,False,True,bid price
 1827980,0001213900-21-056130,8-K,2021-11-02,"3.01,7.01,9.01",False,True,True,True,False,False,
 1828049,0001193125-22-017157,8-K,2022-01-25,"2.01,3.01,3.03,5.01,5.02,5.07,7.01,8.01",False,True,True,True,False,False,
-1828096,0001193125-21-175443,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1828105,0001828105-24-000040,8-K,2024-09-10,3.01,False,True,False,True,False,True,no longer suitable for listing
+1828096,0001193125-21-175443,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,False,
+1828105,0001828105-24-000040,8-K,2024-09-10,3.01,False,True,False,True,False,False,
 1828105,0001193125-22-197180,8-K,2022-07-20,"3.01,9.01",False,True,False,True,False,True,$1.00
 1828161,0001140361-24-031132,8-K,2024-06-24,3.01,False,True,False,True,False,True,bid price
 1828161,0000950170-24-066694,8-K,2024-05-30,3.01,False,True,False,True,False,False,
 1828161,0000950170-23-073836,8-K,2023-12-29,3.01,False,True,False,True,False,True,bid price
 1828182,0001193125-23-082993,8-K,2023-03-29,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
-1828183,0001193125-22-262224,8-K,2022-10-13,3.01,False,True,False,True,False,True,suspend
+1828183,0001193125-22-262224,8-K,2022-10-13,3.01,False,True,False,True,False,False,
 1828185,0001104659-26-106183,8-K,2026-09-09,"1.02,2.01,3.01,3.03,5.01,9.01",False,True,True,True,False,False,
 1828185,0001104659-26-104368,8-K,2026-09-01,"3.01,8.01",False,True,True,True,False,False,
 1828185,0001104659-26-100470,8-K,2026-08-25,"3.01,7.01,8.01,9.01",False,True,True,True,False,False,
@@ -18138,7 +18138,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1828672,0001140361-23-012345,8-K,2023-03-17,3.01,False,True,True,True,False,False,
 1828672,0001140361-22-043130,8-K,2022-11-25,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1828672,0001140361-22-037235,8-K,2022-10-14,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
-1828672,0001104659-21-077159,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1828672,0001104659-21-077159,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
 1828673,0001493152-26-031204,8-K,2026-06-30,"3.01,9.01",False,True,False,True,False,True,bid price
 1828673,0001493152-26-026529,8-K,2026-06-01,3.01,False,True,False,True,False,True,bid price
 1828673,0001193125-26-084291,8-K,2026-03-02,"3.01,9.01",False,True,False,True,False,False,
@@ -18154,14 +18154,14 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1828791,0001828791-24-000030,8-K,2024-06-10,"3.01,5.02,5.07",False,True,False,True,False,False,
 1828811,0001193125-25-122542,8-K,2025-05-19,"1.01,1.03,2.03,2.04,7.01,9.01",True,False,False,True,True,False,
 1828811,0001193125-25-037173,8-K,2025-02-27,"1.01,3.01,7.01,8.01,9.01",False,True,False,True,False,True,$1.00
-1828817,0000950103-22-019610,8-K,2022-11-14,3.01,False,True,False,True,False,True,suspend
-1828817,0000950103-21-008139,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,True,late filing
+1828817,0000950103-22-019610,8-K,2022-11-14,3.01,False,True,False,True,False,False,
+1828817,0000950103-21-008139,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,False,
 1828852,0001828852-25-000010,8-K,2025-01-15,"1.01,1.03,2.03,2.04,5.02,7.01,8.01,9.01",True,False,False,True,True,False,
 1828852,0001828852-24-000156,8-K,2024-12-03,"3.01,7.01,9.01",False,True,False,True,False,True,suspend
 1828852,0001828852-24-000153,8-K,2024-11-26,"3.01,3.02,5.02,7.01,9.01",False,True,False,True,False,False,
 1828852,0001104659-22-113515,8-K,2022-11-01,3.01,False,True,False,True,False,False,
 1828852,0001104659-22-080570,8-K,2022-07-18,3.01,False,True,True,True,False,False,
-1828937,0001828937-24-000058,8-K,2024-07-05,3.01,False,True,False,True,False,True,abnormally low
+1828937,0001828937-24-000058,8-K,2024-07-05,3.01,False,True,False,True,False,False,
 1828937,0001828937-24-000007,8-K,2024-02-16,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1828937,0001828937-23-000126,8-K,2023-12-15,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1828957,0001829126-21-015613,8-K,2021-12-03,"1.01,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -18172,9 +18172,9 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1828972,0001828972-24-000085,8-K,2024-04-26,"3.01,5.07,9.01",False,True,True,True,False,False,
 1828972,0001828972-23-000205,8-K,2023-11-29,3.01,False,True,True,True,False,False,
 1828972,0001828972-23-000112,8-K,2023-06-02,"3.01,5.03,5.07",False,True,False,True,False,True,bid price
-1828972,0001104659-21-074328,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1828972,0001104659-21-074328,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1828989,0001213900-21-032371,8-K,2021-06-15,3.01,False,True,False,True,False,True,late filing
-1829042,0001140361-21-019285,8-K,2021-05-28,"3.01,4.02,8.01,9.01",False,True,False,True,False,True,timely file
+1829042,0001140361-21-019285,8-K,2021-05-28,"3.01,4.02,8.01,9.01",False,True,False,True,False,False,
 1829247,0001628280-26-058143,8-K,2026-08-20,3.01,False,True,False,True,False,True,bid price
 1829247,0001493152-26-007656,8-K,2026-02-23,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1829247,0001493152-26-007142,8-K,2026-02-17,"3.01,9.01",False,True,False,True,False,True,bid price
@@ -18186,9 +18186,9 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1829322,0001213900-24-019580,8-K,2024-03-04,"1.01,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1829328,0001213900-22-039692,8-K,2022-07-15,"3.01,5.02,9.01",False,True,False,True,False,False,
 1829426,0000929638-22-001965,8-K,2022-12-29,"1.02,3.01",False,True,False,True,False,True,abnormally low
-1829426,0001193125-21-177805,8-K,2021-06-01,3.01,False,True,False,True,False,True,late filing
-1829427,0001104659-21-076536,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1829558,0001193125-21-178508,8-K,2021-06-01,3.01,False,True,False,True,False,True,timely file
+1829426,0001193125-21-177805,8-K,2021-06-01,3.01,False,True,False,True,False,False,
+1829427,0001104659-21-076536,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
+1829558,0001193125-21-178508,8-K,2021-06-01,3.01,False,True,False,True,False,False,
 1829615,0001213900-22-082054,8-K,2022-12-22,"1.01,3.01,3.03,5.07,8.01,9.01",False,True,False,True,False,False,
 1829635,0001104659-26-065959,8-K/A,2026-05-26,3.01,False,True,False,True,False,True,stockholders’ equity
 1829635,0001104659-26-065728,8-K,2026-05-22,3.01,False,True,False,True,False,True,stockholders’ equity
@@ -18219,7 +18219,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1829802,0001193125-25-002920,8-K,2025-01-07,"3.01,9.01",False,True,False,True,False,True,bid price
 1829802,0001193125-24-178607,8-K,2024-07-12,3.01,False,True,False,True,False,True,bid price
 1829802,0001193125-23-259994,8-K,2023-10-20,3.01,False,True,False,True,False,True,bid price
-1829889,0001213900-21-031009,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,True,timely file
+1829889,0001213900-21-031009,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,False,
 1829953,0001104659-24-075696,8-K,2024-06-27,3.01,False,True,True,True,False,False,
 1829953,0001193125-24-138372,8-K,2024-05-14,3.01,False,True,False,True,False,True,publicly held shares
 1829953,0001193125-24-072865,8-K,2024-03-20,3.01,False,True,False,True,False,False,holding company
@@ -18234,7 +18234,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1830029,0001193125-24-000728,8-K,2024-01-02,"1.01,2.01,3.01,3.02,3.03,4.01,5.01,5.02,5.03,5.05,5.06,7.01,8.01",False,True,True,True,False,False,
 1830029,0001193125-23-038156,8-K,2023-02-14,"3.01,7.01,9.01",False,True,False,True,False,False,
 1830029,0001193125-23-028557,8-K,2023-02-08,3.01,False,True,False,True,False,True,market capitalization
-1830029,0001564590-21-030842,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1830029,0001564590-21-030842,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1830072,0001683168-25-004913,8-K,2025-07-03,3.01,False,True,False,True,False,True,bid price
 1830072,0001683168-25-000161,8-K,2025-01-08,3.01,False,True,False,True,False,True,bid price
 1830072,0001683168-24-001124,8-K,2024-02-22,3.01,False,True,False,True,False,True,bid price
@@ -18247,7 +18247,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1830180,0001193125-22-181673,8-K,2022-06-24,"3.01,7.01",False,True,True,True,False,False,
 1830188,0001104659-26-054519,8-K,2026-05-04,"1.02,2.01,3.01,3.02,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1830188,0001104659-23-003798,8-K,2023-01-13,3.01,False,True,True,True,False,False,
-1830188,0001104659-21-076513,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,late filing
+1830188,0001104659-21-076513,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
 1830197,0001140361-23-037209,8-K,2023-08-01,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1830210,0001104659-25-086777,8-K,2025-09-03,"1.03,5.02,7.01,9.01",True,False,False,True,True,False,
 1830210,0001104659-25-052703,8-K,2025-05-27,"1.01,1.03,2.01,5.02,5.03,7.01,9.01",True,False,False,True,True,False,
@@ -18259,14 +18259,14 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1830214,0001628280-24-022896,8-K,2024-05-13,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1830214,0001193125-21-263408,8-K,2021-09-02,"3.01,7.01,9.01",False,True,True,True,False,False,
 1830392,0001213900-22-074945,8-K,2022-11-23,3.01,False,True,False,True,False,False,
-1830392,0001213900-21-030182,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1830392,0001213900-21-030182,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1830531,0001104659-22-112478,8-K,2022-10-28,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
 1830547,0001104659-22-126232,8-K,2022-12-12,"3.01,3.03,5.03,5.07,8.01,9.01",False,True,False,True,False,True,net tangible assets
 1830795,0001213900-24-013349,8-K,2024-02-13,"1.01,2.01,3.01,3.03,5.01,5.07,7.01,9.01",False,True,True,True,False,False,
 1830795,0001213900-23-061390,8-K,2023-08-01,"3.01,7.01,9.01",False,True,False,True,False,False,
 1830795,0001213900-22-067859,8-K,2022-11-01,3.01,False,True,False,True,False,True,abnormally low
-1831006,0001213900-24-062562,8-K,2024-07-18,3.01,False,True,False,True,False,True,abnormally low
-1831006,0001213900-24-059629,8-K,2024-07-08,"1.02,3.01,9.01",False,True,False,True,False,True,abnormally low
+1831006,0001213900-24-062562,8-K,2024-07-18,3.01,False,True,False,True,False,True,suspend
+1831006,0001213900-24-059629,8-K,2024-07-08,"1.02,3.01,9.01",False,True,False,True,False,False,
 1831006,0001213900-24-011117,8-K,2024-02-07,"1.01,3.01,5.03,5.07,9.01",False,True,False,True,False,True,suspend
 1831006,0001104659-23-035057,8-K,2023-03-21,"3.01,8.01,9.01",False,True,False,True,False,False,voluntarily
 1831006,0001104659-23-031916,8-K,2023-03-14,3.01,False,True,False,True,False,True,market capitalization
@@ -18281,7 +18281,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1831359,0001104659-24-010732,8-K,2024-02-05,3.01,False,True,False,True,False,True,suspend
 1831359,0001104659-23-030308,8-K,2023-03-09,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 1831363,0001193125-26-205305,8-K,2026-05-05,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
-1831481,0001193125-21-177895,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1831481,0001193125-21-177895,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,False,
 1831617,0001104659-23-078137,8-K,2023-07-05,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1831631,0001831631-26-000101,8-K,2026-08-21,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1831840,0001140361-26-017299,8-K,2026-04-28,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -18311,12 +18311,12 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1831874,0001104659-22-130563,8-K,2022-12-28,3.01,False,True,False,True,False,False,
 1831874,0001104659-22-128426,8-K,2022-12-20,"3.01,5.02",False,True,False,True,False,False,
 1831874,0001104659-22-097088,8-K,2022-09-01,"3.01,5.02,9.01",False,True,False,True,False,False,
-1831874,0001104659-21-077278,8-K,2021-06-07,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
+1831874,0001104659-21-077278,8-K,2021-06-07,"3.01,7.01,9.01",False,True,False,True,False,False,
 1831964,0001213900-24-012118,8-K,2024-02-09,3.01,False,True,False,True,False,True,suspend
 1831964,0001213900-23-044539,8-K,2023-05-31,"3.01,9.01",False,True,False,True,False,True,timely file
 1831964,0001213900-23-033347,8-K,2023-04-27,"3.01,9.01",False,True,False,True,False,True,timely file
 1831964,0001213900-23-028888,8-K,2023-04-11,"3.01,9.01",False,True,False,True,False,True,market value of
-1831964,0001213900-21-030642,8-K,2021-06-03,3.01,False,True,False,True,False,True,late filing
+1831964,0001213900-21-030642,8-K,2021-06-03,3.01,False,True,False,True,False,False,
 1831978,0001213900-24-076522,8-K,2024-09-06,3.01,False,True,False,True,False,True,suspend
 1831978,0001213900-24-074612,8-K,2024-08-30,"3.01,9.01",False,True,False,True,False,True,delinquen
 1831978,0001213900-24-049181,8-K,2024-06-04,"3.01,9.01",False,True,False,True,False,True,delinquen
@@ -18366,7 +18366,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1832511,0001104659-22-064115,8-K,2022-05-24,"3.01,7.01,9.01",False,True,False,True,False,False,
 1832511,0001104659-21-148233,8-K,2021-12-09,"1.01,2.01,3.01,3.02,3.03,4.01,5.01,5.02,5.03,5.06,7.01,9.01",False,True,True,True,False,False,
 1832696,0001213900-23-002834,8-K,2023-01-13,3.01,False,True,False,True,False,False,
-1832696,0001213900-21-029950,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1832696,0001213900-21-029950,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1832765,0001213900-24-004579,8-K,2024-01-18,3.01,False,True,False,True,False,True,timely file
 1832765,0001104659-23-042184,8-K,2023-04-05,3.01,False,True,False,True,False,True,market value of
 1832765,0001213900-23-002855,8-K,2023-01-13,3.01,False,True,False,True,False,False,
@@ -18375,20 +18375,20 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1832950,0001493152-24-005092,8-K,2024-02-06,"1.01,3.01,3.03,5.03,5.07,7.01,8.01,9.01",False,True,False,True,False,True,suspend
 1832950,0001493152-23-023982,8-K,2023-07-07,3.01,False,True,False,True,False,False,
 1832950,0001140361-23-002585,8-K,2023-01-24,3.01,False,True,False,True,False,False,
-1832950,0001140361-21-020074,8-K,2021-06-07,"3.01,9.01",False,True,False,True,False,True,timely file
+1832950,0001140361-21-020074,8-K,2021-06-07,"3.01,9.01",False,True,False,True,False,False,
 1833213,0001213900-23-032848,8-K,2023-04-26,"3.01,9.01",False,True,False,True,False,True,timely file
 1833213,0001213900-23-005698,8-K,2023-01-27,3.01,False,True,False,True,False,True,market value of
 1833213,0001213900-22-077987,8-K,2022-12-06,"3.01,9.01",False,True,False,True,False,True,timely file
 1833214,0001437749-23-001990,8-K,2023-01-27,3.01,False,True,False,True,False,True,bid price
 1833214,0000950170-22-019398,8-K,2022-10-07,3.01,False,True,False,True,False,True,bid price
-1833235,0001104659-21-075017,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1833235,0001104659-21-075017,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,False,
 1833498,0001213900-24-107873,8-K,2024-12-11,3.01,False,True,False,True,False,True,bid price
 1833498,0001213900-24-050066,8-K,2024-06-05,3.01,False,True,False,True,False,True,bid price
 1833498,0001213900-23-060767,8-K,2023-07-28,3.01,False,True,True,True,False,False,
 1833498,0001213900-23-039005,8-K,2023-05-12,3.01,False,True,False,True,False,True,publicly held shares
 1833498,0001140361-23-016737,8-K,2023-04-05,3.01,False,True,False,True,False,True,stockholders’ equity
 1833498,0001140361-23-004438,8-K,2023-02-03,3.01,False,True,False,True,False,True,publicly held shares
-1833498,0001213900-21-030995,8-K,2021-06-04,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
+1833498,0001213900-21-030995,8-K,2021-06-04,"3.01,7.01,9.01",False,True,False,True,False,False,
 1833769,0001193125-26-395525,8-K,2026-09-18,3.01,False,True,False,True,False,True,bid price
 1833769,0000950170-25-062762,8-K,2025-05-02,3.01,False,True,False,True,False,True,bid price
 1833769,0000950170-24-067303,8-K,2024-05-31,3.01,False,True,False,True,False,True,bid price
@@ -18402,9 +18402,9 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1833908,0001104659-21-143595,8-K,2021-11-24,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
 1833909,0001213900-23-071735,8-K,2023-08-29,"3.01,5.02,8.01",False,True,False,True,False,True,suspend
 1833909,0001213900-22-051534,8-K,2022-08-26,"3.01,4.02,5.02",False,True,False,True,False,True,timely file
-1833909,0001213900-21-030517,8-K,2021-06-02,"3.01,8.01",False,True,False,True,False,True,timely file
+1833909,0001213900-21-030517,8-K,2021-06-02,"3.01,8.01",False,True,False,True,False,False,
 1834032,0001213900-23-097444,8-K,2023-12-21,"3.01,9.01",False,True,False,True,False,False,voluntarily
-1834032,0000950103-21-008131,8-K,2021-05-28,3.01,False,True,False,True,False,True,late filing
+1834032,0000950103-21-008131,8-K,2021-05-28,3.01,False,True,False,True,False,False,
 1834045,0000950170-24-087506,8-K,2024-07-30,"1.03,3.01,5.02",True,True,False,True,True,True,has not filed
 1834045,0000950170-24-085857,8-K,2024-07-24,"1.03,2.04,3.01,8.01,9.01",True,True,False,True,True,True,chapter 11
 1834045,0000950170-24-021198,8-K,2024-02-27,"3.01,5.02,7.01,9.01",False,True,False,True,False,True,has not filed
@@ -18428,15 +18428,15 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1834628,0001213900-22-042425,8-K,2022-07-28,3.01,False,True,False,True,False,False,
 1834645,0001193125-23-004066,8-K,2023-01-09,3.01,False,True,True,True,False,False,
 1834645,0001193125-22-275470,8-K,2022-11-02,"1.01,3.01,3.02,7.01,9.01",False,True,True,True,False,False,
-1834645,0001206774-21-001533,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1834645,0001206774-21-001533,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1834755,0001213900-24-015294,8-K,2024-02-20,3.01,False,True,False,True,False,False,share price
 1834755,0001213900-24-006084,8-K,2024-01-24,3.01,False,True,False,True,False,False,market value of
 1834755,0001213900-24-000794,8-K,2024-01-03,3.01,False,True,False,True,False,False,market value of
 1834755,0001213900-23-090608,8-K,2023-11-28,3.01,False,True,False,True,False,True,market value of
 1834755,0001193125-23-094177,8-K,2023-04-06,3.01,False,True,False,True,False,True,market value of
 1834755,0001193125-22-303923,8-K,2022-12-13,"3.01,7.01,9.01",False,True,False,True,False,False,transfer its listing to the nasdaq global
-1834755,0001213900-21-030005,8-K,2021-05-28,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
-1835205,0001104659-21-074340,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,True,late filing
+1834755,0001213900-21-030005,8-K,2021-05-28,"3.01,7.01,9.01",False,True,False,True,False,False,
+1835205,0001104659-21-074340,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,False,
 1835236,0001213900-22-067206,8-K,2022-10-28,3.01,False,True,False,True,False,True,abnormally low
 1835256,0001193125-24-284941,8-K,2024-12-26,"1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1835378,0001140361-25-004373,8-K,2025-02-13,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,7.01,8.01,9.01",False,True,True,True,False,False,
@@ -18449,27 +18449,27 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1835512,0000950170-24-100319,8-K,2024-08-26,3.01,False,True,True,True,False,False,
 1835512,0000950170-24-076347,8-K,2024-06-21,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1835512,0000950170-23-054441,8-K,2023-10-20,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
-1835512,0001104659-21-075033,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1835512,0001104659-21-075033,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1835567,0001835567-23-000022,8-K,2023-04-10,3.01,False,True,False,True,False,True,chapter 11
 1835567,0001835567-23-000020,8-K,2023-04-07,"1.02,1.03,2.04,2.05,5.02,7.01,9.01",True,False,False,True,True,False,
 1835579,0001193125-23-180591,8-K,2023-06-30,3.01,False,True,True,True,False,False,
 1835591,0001193125-24-269483,8-K,2024-12-03,"2.01,3.01,3.03,4.01,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1835636,0001193125-22-275927,8-K,2022-11-02,3.01,False,True,False,True,False,True,abnormally low
 1835681,0001193125-24-230179,8-K,2024-10-01,"1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
-1835713,0001213900-22-067200,8-K,2022-10-28,3.01,False,True,False,True,False,True,suspend
+1835713,0001213900-22-067200,8-K,2022-10-28,3.01,False,True,False,True,False,False,
 1835800,0001213900-23-060262,8-K,2023-07-27,3.01,False,True,False,True,False,True,market capitalization
 1835800,0001213900-23-015835,8-K,2023-03-01,"3.01,9.01",False,True,False,True,False,True,market capitalization
 1835800,0001193125-22-272527,8-K,2022-10-28,3.01,False,True,False,True,False,True,no longer suitable for listing
-1835800,0001193125-21-176893,8-K,2021-05-28,3.01,False,True,False,True,False,True,delinquen
+1835800,0001193125-21-176893,8-K,2021-05-28,3.01,False,True,False,True,False,False,
 1835814,0001213900-23-098643,8-K,2023-12-26,3.01,False,True,False,True,False,True,market capitalization
 1835814,0001213900-23-076730,8-K,2023-09-14,3.01,False,True,False,True,False,True,market capitalization
 1835814,0001213900-23-069019,8-K,2023-08-18,3.01,False,True,False,True,False,False,
 1835814,0001213900-23-009863,8-K,2023-02-09,3.01,False,True,False,True,False,False,
-1835814,0001193125-21-178738,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,delinquen
+1835814,0001193125-21-178738,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1835817,0001213900-23-098644,8-K,2023-12-26,3.01,False,True,False,True,False,True,market capitalization
 1835817,0001213900-23-076113,8-K,2023-09-12,3.01,False,True,False,True,False,True,market capitalization
 1835817,0001193125-22-283748,8-K,2022-11-14,3.01,False,True,False,True,False,True,no longer suitable for listing
-1835817,0001193125-21-178740,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,delinquen
+1835817,0001193125-21-178740,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1835856,0001628280-26-065877,8-K/A,2026-10-14,3.01,False,True,False,True,False,False,holding company
 1835856,0001835856-26-000074,8-K,2026-10-09,3.01,False,True,False,True,False,False,holding company
 1835856,0001628280-24-015553,8-K,2024-04-10,"3.01,9.01",False,True,False,True,False,True,$1.00
@@ -18480,7 +18480,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1835856,0001104659-23-003816,8-K,2023-01-13,3.01,False,True,False,True,False,False,
 1835881,0001104659-23-041251,8-K,2023-04-04,"3.01,5.02",False,True,False,True,False,True,suspend
 1835881,0001104659-22-121748,8-K,2022-11-23,3.01,False,True,False,True,False,True,abnormally low
-1835881,0001104659-21-075025,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1835881,0001104659-21-075025,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1835972,0001213900-25-021871,8-K,2025-03-10,"1.03,5.02,7.01",True,False,False,True,True,False,
 1835972,0001213900-25-004620,8-K,2025-01-17,"1.03,7.01",True,False,False,True,True,False,
 1835972,0001213900-25-002841,8-K,2025-01-13,"1.03,5.02,7.01,9.01",True,False,False,True,True,False,
@@ -18499,7 +18499,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1836100,0001493152-24-016492,8-K,2024-04-26,3.01,False,True,False,True,False,True,market value of
 1836100,0001493152-24-013313,8-K,2024-04-05,3.01,False,True,False,True,False,True,market value of
 1836100,0001493152-24-007025,8-K,2024-02-16,3.01,False,True,False,True,False,True,timely file
-1836154,0001564590-21-031406,8-K,2021-06-02,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
+1836154,0001564590-21-031406,8-K,2021-06-02,"3.01,7.01,9.01",False,True,False,True,False,False,
 1836154,0001193125-21-172905,8-K,2021-05-26,"1.01,3.01,7.01,9.01",False,True,False,True,False,False,
 1836176,0001193125-24-144026,8-K,2024-05-21,"1.02,2.01,2.04,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1836176,0000950170-23-049445,8-K,2023-09-22,3.01,False,True,False,True,False,True,abnormally low
@@ -18537,17 +18537,17 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1836875,0001836875-23-000074,8-K,2023-04-24,3.01,False,True,False,True,False,True,bid price
 1836875,0001836875-22-000115,8-K,2022-12-19,"3.01,8.01",False,True,False,True,False,True,bid price
 1836894,0001193125-22-315096,8-K,2022-12-30,"1.01,3.01,3.03,5.07,8.01,9.01",False,True,False,True,False,False,deregist
-1836894,0001193125-22-292011,8-K,2022-11-23,3.01,False,True,False,True,False,False,suspend
+1836894,0001193125-22-292011,8-K,2022-11-23,3.01,False,True,False,True,False,False,reorganization
 1836967,0001104659-21-128695,8-K,2021-10-22,"1.02,2.01,3.01,3.03,5.01,5.02,9.01",False,True,True,True,False,False,
 1836981,0001628280-22-032557,8-K,2022-12-23,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1836981,0001193125-21-341120,8-K,2021-11-26,"3.01,8.01,9.01",False,True,True,True,False,False,
 1837014,0000950170-25-063018,8-K,2025-05-05,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1837014,0001104659-21-105206,8-K,2021-08-13,"3.01,8.01,9.01",False,True,True,True,False,False,
-1837067,0001193125-21-177179,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
-1837105,0001193125-21-175438,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1837067,0001193125-21-177179,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
+1837105,0001193125-21-175438,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,False,
 1837160,0001104659-22-129098,8-K,2022-12-21,"1.01,2.01,3.01,3.03,5.01,5.02,9.01",False,True,True,True,False,False,
 1837160,0001213900-21-030323,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1837207,0001104659-21-074187,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1837207,0001104659-21-074187,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,False,
 1837238,0001193125-23-041458,8-K,2023-02-17,3.01,False,True,False,True,False,False,
 1837248,0001193125-23-170118,8-K,2023-06-20,"3.01,9.01",False,True,False,True,False,True,market value of
 1837248,0001140361-22-015758,8-K,2022-04-25,"3.01,9.01",False,True,False,True,False,True,late filing
@@ -18568,13 +18568,13 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1837607,0001104659-23-081686,8-K,2023-07-17,"3.01,7.01,9.01",False,True,True,True,False,False,
 1837607,0001104659-23-080054,8-K,2023-07-12,"3.01,7.01,9.01",False,True,True,True,False,False,
 1837607,0001104659-23-071656,8-K,2023-06-15,"3.01,8.01,9.01",False,True,True,True,False,False,
-1837607,0001104659-21-077068,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,late filing
+1837607,0001104659-21-077068,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
 1837686,0001104659-25-115501,8-K,2025-11-24,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1837824,0001387131-23-011392,8-K,2023-09-20,"3.01,9.01",False,True,False,True,False,False,voluntarily
 1837929,0001213900-24-095509,8-K,2024-11-07,"3.01,5.07,9.01",False,True,False,True,False,True,suspend
 1837929,0001013762-24-002094,8-K,2024-07-29,"3.01,3.02,9.01",False,True,False,True,False,True,market value of
 1837929,0001213900-23-004150,8-K,2023-01-20,3.01,False,True,False,True,False,False,
-1837997,0001193125-21-181477,8-K,2021-06-03,3.01,False,True,False,True,False,True,late filing
+1837997,0001193125-21-181477,8-K,2021-06-03,3.01,False,True,False,True,False,False,
 1838000,0001213900-24-050761,8-K,2024-06-07,"3.01,7.01,9.01",False,True,False,True,False,True,delinquen
 1838000,0001213900-24-047453,8-K,2024-05-29,"3.01,5.02,5.07,7.01,9.01",False,True,False,True,False,True,delinquen
 1838000,0001213900-24-037147,8-K,2024-04-29,"3.01,7.01,9.01",False,True,False,True,False,True,suspend
@@ -18591,7 +18591,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1838108,0001140361-23-031428,8-K,2023-06-26,3.01,False,True,False,True,False,True,market value of
 1838108,0001140361-23-027855,8-K,2023-06-02,"3.01,7.01,9.01",False,True,False,True,False,True,delinquen
 1838108,0001193125-22-269847,8-K,2022-10-27,"3.01,5.02",False,True,False,True,False,False,
-1838108,0001104659-21-075327,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1838108,0001104659-21-075327,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,False,
 1838162,0001213900-24-072599,8-K,2024-08-26,"3.01,9.01",False,True,False,True,False,True,suspend
 1838162,0001213900-24-018550,8-K,2024-02-29,3.01,False,True,False,True,False,True,suspend
 1838162,0001193125-23-013212,8-K,2023-01-23,3.01,False,True,False,True,False,False,
@@ -18602,25 +18602,25 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1838163,0001493152-25-001052,8-K,2025-01-06,3.01,False,True,False,True,False,True,bid price
 1838163,0001193125-24-064856,8-K,2024-03-11,3.01,False,True,True,True,False,False,
 1838163,0001193125-24-009750,8-K,2024-01-18,3.01,False,True,True,True,False,False,
-1838163,0001193125-21-179860,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,True,late filing
+1838163,0001193125-21-179860,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,False,
 1838176,0001104659-22-125623,8-K,2022-12-09,"1.01,3.01,3.03,5.07,8.01,9.01",False,True,False,True,False,False,suspend
-1838207,0001838207-22-000007,8-K,2022-10-06,3.01,False,True,False,True,False,True,suspend
-1838219,0001213900-22-072952,8-K,2022-11-16,3.01,False,True,False,True,False,True,suspend
+1838207,0001838207-22-000007,8-K,2022-10-06,3.01,False,True,False,True,False,False,
+1838219,0001213900-22-072952,8-K,2022-11-16,3.01,False,True,False,True,False,False,
 1838293,0001213900-24-035374,8-K,2024-04-23,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
 1838293,0001193125-24-056672,8-K/A,2024-03-04,"1.01,3.01,5.03,5.07,9.01",False,True,False,True,False,True,suspend
 1838293,0001193125-24-044719,8-K,2024-02-23,"1.01,3.01,5.03,5.07,9.01",False,True,False,True,False,True,suspend
 1838293,0001213900-23-071228,8-K,2023-08-28,"3.01,9.01",False,True,False,True,False,True,timely file
 1838293,0001213900-23-044325,8-K,2023-05-31,"3.01,9.01",False,True,False,True,False,True,timely file
 1838293,0001193125-22-282071,8-K,2022-11-10,3.01,False,True,False,True,False,True,abnormally low
-1838293,0001193125-21-178304,8-K,2021-06-01,"3.01,8.01",False,True,False,True,False,True,timely file
+1838293,0001193125-21-178304,8-K,2021-06-01,"3.01,8.01",False,True,False,True,False,False,
 1838337,0000950142-21-001797,8-K,2021-05-28,3.01,False,True,False,True,False,True,timely file
 1838359,0001104659-24-100682,8-K,2024-09-17,3.01,False,True,False,True,False,True,bid price
 1838359,0001193125-23-017601,8-K,2023-01-27,3.01,False,True,False,True,False,True,bid price
 1838359,0001193125-22-046143,8-K,2022-02-18,"3.01,7.01,9.01",False,True,True,True,False,False,
-1838359,0001193125-21-180387,8-K,2021-06-03,"3.01,9.01",False,True,False,True,False,True,timely file
-1838361,0001193125-21-180388,8-K,2021-06-03,"3.01,9.01",False,True,False,True,False,True,timely file
+1838359,0001193125-21-180387,8-K,2021-06-03,"3.01,9.01",False,True,False,True,False,False,
+1838361,0001193125-21-180388,8-K,2021-06-03,"3.01,9.01",False,True,False,True,False,False,
 1838431,0001213900-23-005678,8-K,2023-01-27,"3.01,9.01",False,True,False,True,False,False,
-1838433,0001213900-21-030506,8-K,2021-06-02,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
+1838433,0001213900-21-030506,8-K,2021-06-02,"3.01,7.01,9.01",False,True,False,True,False,False,
 1838513,0001193125-25-071789,8-K,2025-04-03,"3.01,8.01",False,True,False,True,False,True,suspend
 1838513,0001193125-24-233879,8-K,2024-10-07,3.01,False,True,False,True,False,False,
 1838513,0001193125-23-206295,8-K,2023-08-08,"3.01,8.01",False,True,False,True,False,False,
@@ -18629,30 +18629,30 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1838513,0001193125-23-094170,8-K,2023-04-06,3.01,False,True,False,True,False,True,market value of
 1838513,0001193125-23-016246,8-K,2023-01-26,3.01,False,True,False,True,False,True,publicly held shares
 1838527,0001193125-22-081611,8-K,2022-03-22,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",False,True,True,True,False,False,
-1838527,0001564590-21-030833,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1838527,0001564590-21-030833,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1838544,0001193125-22-271114,8-K,2022-10-27,"2.01,3.01,3.03,5.01,5.02,5.07",False,True,True,True,False,False,
-1838614,0001104659-22-111598,8-K,2022-10-26,3.01,False,True,False,True,False,True,suspend
+1838614,0001104659-22-111598,8-K,2022-10-26,3.01,False,True,False,True,False,False,
 1838666,0001193125-22-311712,8-K,2022-12-23,"3.01,9.01",False,True,False,True,False,True,abnormally low
 1838672,0001140361-24-030833,8-K,2024-06-21,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1838672,0001193125-21-369113,8-K,2021-12-29,"1.01,1.02,2.01,3.01,3.02,4.01,5.01,5.02,9.01",False,True,True,True,False,False,
 1838697,0001213900-22-077960,8-K,2022-12-06,"3.01,3.03,5.03,5.07,8.01,9.01",False,True,False,True,False,False,suspend
-1838697,0001213900-21-029975,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1838697,0001213900-21-029975,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1838814,0001193125-23-238689,8-K,2023-09-20,"3.01,3.03,7.01,8.01",False,True,False,True,False,False,
 1838821,0001140361-24-016371,8-K,2024-03-29,3.01,False,True,False,True,False,True,suspend
 1838821,0001140361-24-010146,8-K,2024-02-28,3.01,False,True,False,True,False,True,suspend
 1838821,0001140361-24-004571,8-K,2024-01-30,3.01,False,True,False,True,False,False,
 1838831,0000950103-23-017741,8-K,2023-12-20,3.01,False,True,False,True,False,True,market value of
 1838831,0000950103-23-008996,8-K,2023-06-20,3.01,False,True,False,True,False,True,market value of
-1838883,0001213900-22-073177,8-K,2022-11-16,3.01,False,True,False,True,False,True,suspend
-1838883,0001213900-21-029346,8-K,2021-05-26,"3.01,9.01",False,True,False,True,False,True,timely file
+1838883,0001213900-22-073177,8-K,2022-11-16,3.01,False,True,False,True,False,False,
+1838883,0001213900-21-029346,8-K,2021-05-26,"3.01,9.01",False,True,False,True,False,False,
 1838987,0001213900-26-124574,8-K,2026-11-27,"3.01,7.01,9.01",False,True,False,True,False,False,
 1838987,0001213900-26-080418,8-K,2026-07-22,3.01,False,True,False,True,False,True,bid price
 1838987,0001213900-25-114179,8-K,2025-11-24,"1.01,2.03,3.01,3.02,7.01,9.01",False,True,True,True,False,False,
 1838987,0001213900-25-038696,8-K,2025-05-02,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
 1838987,0001213900-24-034907,8-K,2024-04-22,"1.01,3.01,3.02,9.01",False,True,False,True,False,True,bid price
 1839121,0000950142-22-003229,8-K,2022-11-21,3.01,False,True,False,True,False,True,suspend
-1839121,0000950142-22-002995,8-K,2022-10-28,3.01,False,True,False,True,False,True,suspend
-1839127,0001104659-22-117216,8-K,2022-11-10,3.01,False,True,False,True,False,True,suspend
+1839121,0000950142-22-002995,8-K,2022-10-28,3.01,False,True,False,True,False,False,
+1839127,0001104659-22-117216,8-K,2022-11-10,3.01,False,True,False,True,False,False,
 1839132,0001628280-24-015496,8-K,2024-04-09,"3.01,9.01",False,True,False,True,False,False,
 1839132,0001628280-24-013854,8-K,2024-04-01,"3.01,7.01,9.01",False,True,False,True,False,False,suspend
 1839132,0001628280-24-013143,8-K,2024-03-27,"3.01,7.01,9.01",False,True,False,True,False,False,suspend
@@ -18660,11 +18660,11 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1839132,0001628280-24-002580,8-K,2024-01-30,"2.02,3.01,9.01",False,True,False,True,False,True,timely file
 1839132,0001628280-23-039342,8-K,2023-11-16,"3.01,9.01",False,True,False,True,False,True,late filing
 1839132,0001628280-23-033972,8-K,2023-10-05,"3.01,9.01",False,True,False,True,False,True,bid price
-1839175,0001193125-21-175559,8-K,2021-05-27,"3.01,8.01",False,True,False,True,False,True,timely file
+1839175,0001193125-21-175559,8-K,2021-05-27,"3.01,8.01",False,True,False,True,False,False,
 1839185,0001104659-23-033374,8-K,2023-03-16,"2.01,3.01,3.03,5.01,5.02,9.01",False,True,True,True,False,False,
 1839185,0001193125-23-026921,8-K,2023-02-07,3.01,False,True,True,True,False,False,
 1839185,0001193125-23-009396,8-K,2023-01-17,3.01,False,True,True,True,False,False,
-1839191,0001839191-22-000008,8-K,2022-10-06,3.01,False,True,False,True,False,True,suspend
+1839191,0001839191-22-000008,8-K,2022-10-06,3.01,False,True,False,True,False,False,
 1839285,0001213900-26-123975,8-K,2026-11-25,3.01,False,True,False,True,False,True,$1.00
 1839285,0001213900-26-106533,8-K,2026-10-02,"3.01,9.01",False,True,False,True,False,True,bid price
 1839285,0001213900-25-087694,8-K,2025-09-15,"3.01,7.01,9.01",False,True,True,True,False,False,
@@ -18701,9 +18701,9 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1839530,0001558370-24-013618,8-K,2024-10-24,3.01,False,True,False,True,False,True,market value of
 1839530,0001558370-24-012599,8-K,2024-09-05,3.01,False,True,False,True,False,True,market value of
 1839530,0001558370-24-005581,8-K,2024-04-24,3.01,False,True,False,True,False,True,market value of
-1839550,0000950103-22-021165,8-K,2022-12-19,3.01,False,True,False,True,False,True,suspend
+1839550,0000950103-22-021165,8-K,2022-12-19,3.01,False,True,False,True,False,False,
 1839569,0001213900-23-006965,8-K,2023-02-02,3.01,False,True,False,True,False,True,abnormally low
-1839569,0001213900-21-030604,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1839569,0001213900-21-030604,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,False,
 1839608,0000950170-24-092215,8-K,2024-08-07,"3.01,5.07",False,True,False,True,False,True,suspend
 1839608,0000950170-24-082596,8-K,2024-07-10,"3.01,9.01",False,True,False,True,False,True,suspend
 1839608,0000950170-24-004301,8-K,2024-01-12,3.01,False,True,False,True,False,True,late filing
@@ -18717,13 +18717,13 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1839611,0001213900-23-028040,8-K,2023-04-06,3.01,False,True,False,True,False,True,market value of
 1839611,0001213900-21-030248,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,did not file
 1839824,0001213900-23-079160,8-K,2023-09-25,"3.01,7.01,9.01",False,True,False,True,False,False,
-1839824,0001213900-21-029380,8-K,2021-05-26,"3.01,9.01",False,True,False,True,False,True,timely file
-1839972,0001213900-21-029967,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1839824,0001213900-21-029380,8-K,2021-05-26,"3.01,9.01",False,True,False,True,False,False,
+1839972,0001213900-21-029967,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1839990,0001104659-23-100837,8-K,2023-09-14,3.01,False,True,False,True,False,False,
 1839998,0001839998-24-000045,8-K,2024-05-21,"3.01,9.01",False,True,False,True,False,False,voluntarily
 1839998,0001104659-23-049209,8-K,2023-04-25,3.01,False,True,False,True,False,True,publicly held shares
 1840148,0001213900-22-078229,8-K,2022-12-07,"1.01,3.01,3.03,5.07,8.01,9.01",False,True,False,True,False,False,suspend
-1840148,0001213900-22-067797,8-K,2022-11-01,3.01,False,True,False,True,False,True,suspend
+1840148,0001213900-22-067797,8-K,2022-11-01,3.01,False,True,False,True,False,False,
 1840199,0001213900-21-030019,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
 1840225,0001013762-23-005507,8-K,2023-10-20,"3.01,7.01,9.01",False,True,False,True,False,True,suspend
 1840225,0001213900-23-032067,8-K,2023-04-24,"3.01,9.01",False,True,False,True,False,True,did not file
@@ -18750,8 +18750,8 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1840317,0001213900-24-024939,8-K,2024-03-22,3.01,False,True,False,True,False,False,
 1840317,0001213900-24-009674,8-K,2024-02-02,3.01,False,True,False,True,False,False,
 1840317,0001193125-22-117935,8-K,2022-04-25,"3.01,9.01",False,True,False,True,False,True,timely file
-1840317,0001193125-21-183004,8-K,2021-06-04,"3.01,4.02",False,True,False,True,False,True,timely file
-1840353,0001140361-21-019236,8-K,2021-05-28,"3.01,4.02",False,True,False,True,False,True,timely file
+1840317,0001193125-21-183004,8-K,2021-06-04,"3.01,4.02",False,True,False,True,False,False,
+1840353,0001140361-21-019236,8-K,2021-05-28,"3.01,4.02",False,True,False,True,False,False,
 1840425,0001213900-26-113126,8-K,2026-10-28,"3.01,7.01,9.01",False,True,False,True,False,True,bid price
 1840425,0001213900-26-091756,8-K,2026-08-19,"3.01,7.01,9.01",False,True,False,True,False,True,bid price
 1840425,0001213900-26-025428,8-K,2026-03-10,"3.01,9.01",False,True,True,True,False,False,
@@ -18767,7 +18767,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1840563,0001213900-24-076565,8-K,2024-09-06,3.01,False,True,False,True,False,True,bid price
 1840563,0001213900-24-046620,8-K,2024-05-24,"3.01,9.01",False,True,False,True,False,True,stockholders equity
 1840563,0001213900-24-020776,8-K,2024-03-07,"3.01,5.02,9.01",False,True,False,True,False,True,bid price
-1840572,0001213900-21-030281,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1840572,0001213900-21-030281,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1840574,0001193125-25-165462,8-K,2025-07-25,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1840748,0001104659-25-114793,8-K,2025-11-21,"2.01,3.01,3.03,5.02",False,True,True,True,False,False,
 1840748,0001104659-25-110913,8-K,2025-11-13,"3.01,5.01,5.02,9.01",False,True,True,True,False,False,
@@ -18776,7 +18776,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1840780,0001193125-24-088526,8-K,2024-04-05,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1840780,0001840780-23-000039,8-K,2023-10-20,3.01,False,True,False,True,False,True,nyse had halt
 1840780,0001840780-23-000005,8-K,2023-03-03,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
-1840780,0001193125-21-178601,8-K,2021-06-01,3.01,False,True,False,True,False,True,timely file
+1840780,0001193125-21-178601,8-K,2021-06-01,3.01,False,True,False,True,False,False,
 1840792,0001193125-22-077930,8-K,2022-03-17,3.01,False,True,False,True,False,False,
 1840856,0001213900-21-045677,8-K,2021-08-30,"3.01,9.01",False,True,False,True,False,True,timely file
 1840856,0001213900-21-030813,8-K,2021-06-03,"3.01,9.01",False,True,False,True,False,True,timely file
@@ -18788,24 +18788,24 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1840877,0001213900-25-019425,8-K,2025-03-03,3.01,False,True,False,True,False,True,market value of
 1840877,0001013762-23-002246,8-K,2023-10-05,"1.01,2.01,3.01,3.02,3.03,5.01,5.02,5.03,5.06,9.01",False,True,True,True,False,False,
 1840877,0001104659-22-086142,8-K,2022-08-04,"3.01,5.02,9.01",False,True,False,True,False,False,
-1841004,0000950142-22-003239,8-K,2022-11-22,3.01,False,True,False,True,False,True,suspend
+1841004,0000950142-22-003239,8-K,2022-11-22,3.01,False,True,False,True,False,False,
 1841004,0001193125-21-178751,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
 1841024,0001104659-24-026598,8-K,2024-02-22,"1.01,2.01,3.01,3.03,5.01,5.02,7.01,9.01",False,True,True,True,False,False,
 1841024,0001104659-24-012276,8-K,2024-02-08,3.01,False,True,True,True,False,False,
-1841080,0001193125-21-175454,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1841080,0001193125-21-175454,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,False,
 1841125,0001841125-26-000003,8-K,2026-01-05,3.01,False,True,False,True,False,False,suspend
 1841125,0001841125-25-000135,8-K,2025-10-02,3.01,False,True,False,True,False,True,market value of
 1841125,0001213900-25-013819,8-K,2025-02-14,"1.01,3.01,3.02,5.02,9.01",False,True,False,True,False,False,
 1841125,0001213900-25-013728,8-K,2025-02-14,3.01,False,True,False,True,False,True,market value of
 1841125,0001213900-24-095488,8-K,2024-11-07,3.01,False,True,True,True,False,False,
 1841125,0001213900-24-024068,8-K,2024-03-19,3.01,False,True,False,True,False,True,suspend
-1841125,0001213900-21-031034,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1841125,0001213900-21-031034,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
 1841144,0000950142-23-001977,8-K,2023-07-13,"3.01,8.01,9.01",False,True,False,True,False,False,
 1841144,0000950142-23-001839,8-K,2023-06-28,"3.01,8.01,9.01",False,True,False,True,False,False,
 1841144,0000950142-23-000196,8-K,2023-01-24,"3.01,7.01,9.01",False,True,False,True,False,True,price of the company’s common stock
-1841144,0000950142-22-002996,8-K,2022-10-28,3.01,False,True,False,True,False,True,suspend
+1841144,0000950142-22-002996,8-K,2022-10-28,3.01,False,True,False,True,False,False,
 1841209,0001829126-22-017079,8-K,2022-09-22,"1.01,2.01,3.01,3.02,3.03,5.01,5.02,5.03,5.06,7.01,9.01",False,True,True,True,False,False,
-1841258,0000950103-21-008432,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,True,late filing
+1841258,0000950103-21-008432,8-K,2021-06-04,"3.01,8.01,9.01",False,True,False,True,False,False,
 1841330,0001213900-26-092672,8-K,2026-08-21,3.01,False,True,False,True,False,True,bid price
 1841330,0001213900-26-018874,8-K,2026-02-20,3.01,False,True,False,True,False,True,$1.00
 1841330,0001213900-25-059004,8-K,2025-06-27,3.01,False,True,False,True,False,True,$1.00
@@ -18814,11 +18814,11 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1841338,0001193125-23-128099,8-K,2023-05-01,"1.01,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1841338,0001213900-22-060199,8-K,2022-09-29,3.01,False,True,False,True,False,False,
 1841383,0001193125-22-120428,8-K,2022-04-26,"3.01,9.01",False,True,False,True,False,True,timely file
-1841383,0001193125-21-182897,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,True,late filing
+1841383,0001193125-21-182897,8-K,2021-06-04,"3.01,9.01",False,True,False,True,False,False,
 1841387,0000950170-23-065567,8-K,2023-11-21,3.01,False,True,False,True,False,True,bid price
 1841408,0001193125-22-204939,8-K,2022-07-28,"3.01,5.07",False,True,False,True,False,True,bid price
 1841408,0001193125-21-362538,8-K,2021-12-20,"3.01,7.01,9.01",False,True,True,True,False,False,
-1841420,0001193125-21-198736,8-K,2021-06-24,3.01,False,True,False,True,False,True,timely file
+1841420,0001193125-21-198736,8-K,2021-06-24,3.01,False,True,False,True,False,False,
 1841420,0001193125-21-178506,8-K,2021-06-01,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
 1841425,0001213900-22-051238,8-K,2022-08-26,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
 1841585,0001193125-21-178763,8-K,2021-06-01,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
@@ -18829,12 +18829,12 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1841661,0001213900-22-084083,8-K/A,2022-12-30,"1.01,3.01,3.03,5.03,5.07,8.01,9.01",False,True,False,True,False,False,suspend
 1841661,0001213900-22-082653,8-K,2022-12-23,"1.01,3.01,3.03,5.03,5.07,8.01,9.01",False,True,False,True,False,False,suspend
 1841734,0001213900-22-080595,8-K,2022-12-16,"3.01,5.03,5.07,8.01",False,True,False,True,False,False,suspend
-1841734,0001213900-21-032150,8-K,2021-06-11,3.01,False,True,False,True,False,True,timely file
+1841734,0001213900-21-032150,8-K,2021-06-11,3.01,False,True,False,True,False,False,
 1841761,0001841761-26-000066,8-K,2026-08-11,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1841761,0001628280-25-026269,8-K,2025-05-16,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1841761,0001841761-23-000071,8-K,2023-06-09,3.01,False,True,False,True,False,True,nyse had halt
 1841761,0001841761-22-000079,8-K,2022-12-20,"3.01,9.01",False,True,False,True,False,True,$1.00
-1841761,0000950103-21-008140,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,True,late filing
+1841761,0000950103-21-008140,8-K,2021-05-28,"3.01,8.01,9.01",False,True,False,True,False,False,
 1841800,0001213900-24-041334,8-K,2024-05-09,"1.01,1.02,1.03",True,False,False,True,True,False,
 1841800,0001213900-24-029909,8-K,2024-04-03,"1.03,9.01",True,False,False,True,True,False,
 1841800,0001213900-23-096686,8-K,2023-12-19,3.01,False,True,False,True,False,True,chapter 11
@@ -18843,15 +18843,15 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1841800,0001193125-23-187341,8-K,2023-07-14,3.01,False,True,False,True,False,True,market value of
 1841800,0001193125-22-298440,8-K,2022-12-05,"3.01,9.01",False,True,False,True,False,True,bid price
 1841804,0001193125-24-257230,8-K,2024-11-13,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
-1841845,0001193125-21-175678,8-K,2021-05-28,3.01,False,True,False,True,False,True,timely file
+1841845,0001193125-21-175678,8-K,2021-05-28,3.01,False,True,False,True,False,False,
 1841867,0001104659-23-007970,8-K,2023-01-30,"3.01,9.01",False,True,False,True,False,True,market value of
 1841873,0001193125-23-220102,8-K,2023-08-24,3.01,False,True,False,True,False,True,market value of
 1841873,0001193125-23-146927,8-K,2023-05-17,3.01,False,True,False,True,False,False,
 1841873,0001193125-22-074362,8-K,2022-03-14,3.01,False,True,False,True,False,False,
-1841873,0001193125-21-311522,8-K,2021-10-28,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
+1841873,0001193125-21-311522,8-K,2021-10-28,"3.01,7.01,9.01",False,True,False,True,False,False,"transfer the listing of its class a common stock,   (“class a common stock”), from the nasdaq capital market (“nasdaq”) to the new york stock exchange"
 1841873,0001193125-21-261187,8-K,2021-08-31,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
 1841948,0001193125-22-301869,8-K,2022-12-09,"3.01,8.01,9.01",False,True,False,True,False,False,suspend
-1842046,0001193125-21-175434,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1842046,0001193125-21-175434,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,False,
 1842356,0001842356-25-000098,8-K,2025-09-04,"1.03,9.01",True,False,False,True,True,False,
 1842356,0001842356-25-000092,8-K,2025-07-28,3.01,False,True,True,True,False,False,
 1842356,0001842356-25-000090,8-K,2025-07-21,"1.01,1.03,2.04,3.01,3.02,3.03,5.02,7.01,9.01",True,True,True,True,True,False,
@@ -18865,10 +18865,10 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1842609,0001213900-23-002271,8-K,2023-01-11,3.01,False,True,False,True,False,False,
 1842718,0001140361-25-046475,8-K,2025-12-23,"1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1842729,0001193125-22-264399,8-K,2022-10-18,"3.01,9.01",False,True,False,True,False,True,abnormally low
-1842729,0001140361-21-019438,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,True,timely file
+1842729,0001140361-21-019438,8-K,2021-06-01,"3.01,9.01",False,True,False,True,False,False,
 1842883,0001193125-21-243840,8-K,2021-08-12,"1.01,3.01,7.01,9.01",False,True,False,True,False,False,
 1842883,0001564590-21-031580,8-K,2021-06-03,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
-1842912,0001213900-21-029964,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,True,timely file
+1842912,0001213900-21-029964,8-K,2021-05-28,"3.01,9.01",False,True,False,True,False,False,
 1842937,0001213900-25-051570,8-K,2025-06-05,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1842937,0001213900-25-028619,8-K,2025-04-03,"3.01,8.01",False,True,True,True,False,False,
 1842937,0001213900-24-100559,8-K,2024-11-20,3.01,False,True,False,True,False,True,market value of
@@ -18893,7 +18893,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1843165,0001213900-23-090284,8-K,2023-11-27,3.01,False,True,False,True,False,True,bid price
 1843165,0001013762-23-006703,8-K,2023-10-25,3.01,False,True,False,True,False,True,bid price
 1843212,0001140361-22-045899,8-K,2022-12-16,"1.01,3.01,3.03,5.03,5.07,8.01,9.01",False,True,False,True,False,False,
-1843212,0001140361-22-044984,8-K,2022-12-08,"3.01,8.01",False,True,False,True,False,True,suspend
+1843212,0001140361-22-044984,8-K,2022-12-08,"3.01,8.01",False,True,False,True,False,False,
 1843248,0001731122-24-000124,8-K,2024-01-24,"1.02,3.01,9.01",False,True,False,True,False,False,
 1843248,0001731122-24-000052,8-K,2024-01-11,"3.01,9.01",False,True,False,True,False,False,
 1843248,0001731122-24-000030,8-K,2024-01-08,"3.01,9.01",False,True,False,True,False,True,market value of
@@ -18930,11 +18930,11 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1843762,0001193125-23-274145,8-K,2023-11-09,"2.01,3.01,3.03,5.01,5.02,5.03,5.07,9.01",False,True,True,True,False,False,
 1843764,0001193125-22-170968,8-K,2022-06-09,"3.01,9.01",False,True,False,True,False,True,timely file
 1843764,0001193125-22-117774,8-K,2022-04-25,"3.01,9.01",False,True,False,True,False,True,timely file
-1843862,0001193125-23-161727,8-K,2023-06-06,3.01,False,True,False,True,False,True,suspend
+1843862,0001193125-23-161727,8-K,2023-06-06,3.01,False,True,False,True,False,False,
 1843973,0001628280-24-025428,8-K,2024-05-28,"3.01,8.01",False,True,False,True,False,True,timely file
 1843973,0001628280-24-017024,8-K,2024-04-22,"3.01,8.01",False,True,False,True,False,True,timely file
 1843973,0001193125-24-001570,8-K,2024-01-03,"1.01,2.01,2.02,3.01,3.02,3.03,4.01,5.01,5.02,5.06,9.01",False,True,True,True,False,False,
-1843988,0001193125-21-178764,8-K,2021-06-01,"3.01,7.01,9.01",False,True,False,True,False,True,late filing
+1843988,0001193125-21-178764,8-K,2021-06-01,"3.01,7.01,9.01",False,True,False,True,False,False,
 1843993,0001213900-24-107527,8-K,2024-12-10,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
 1843993,0001213900-24-078670,8-K,2024-09-16,3.01,False,True,True,True,False,False,
 1843993,0001213900-24-063590,8-K,2024-07-23,3.01,False,True,False,True,False,True,suspend
@@ -19001,7 +19001,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1844642,0001104659-23-051461,8-K,2023-04-27,3.01,False,True,False,True,False,True,late filing
 1844642,0001104659-23-043148,8-K,2023-04-07,3.01,False,True,False,True,False,True,market value of
 1844862,0001104659-21-148821,8-K,2021-12-13,"1.01,1.02,2.01,3.01,3.02,3.03,4.01,5.01,5.02,5.03,5.05,5.06,9.01",False,True,True,True,False,False,
-1844862,0001564590-21-031807,8-K,2021-06-04,"3.01,7.01,9.01",False,True,False,True,False,True,timely file
+1844862,0001564590-21-031807,8-K,2021-06-04,"3.01,7.01,9.01",False,True,False,True,False,False,
 1844908,0001213900-22-082185,8-K,2022-12-22,"1.01,3.01,3.03,5.03,5.07,8.01,9.01",False,True,False,True,False,False,
 1844971,0001628280-26-029106,8-K,2026-05-01,3.01,False,True,False,True,False,False,
 1844971,0001628280-25-017864,8-K,2025-04-15,3.01,False,True,False,True,False,True,bid price
@@ -19019,7 +19019,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1845149,0001104659-24-120328,8-K,2024-11-19,"3.01,5.03,5.07,8.01,9.01",False,True,False,True,False,True,suspend
 1845149,0001104659-24-117244,8-K,2024-11-13,"1.01,3.01,8.01,9.01",False,True,False,True,False,True,suspend
 1845149,0001104659-24-075143,8-K,2024-06-26,3.01,False,True,False,True,False,True,number of public holders
-1845149,0001104659-23-072870,8-K,2023-06-20,3.01,False,True,False,True,False,True,market value of
+1845149,0001104659-23-072870,8-K,2023-06-20,3.01,False,True,False,True,False,False,
 1845290,0001104659-22-081423,8-K,2022-07-21,"2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1845337,0001193125-26-171997,8-K,2026-04-23,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1845368,0001140361-24-015362,8-K,2024-03-26,"1.01,2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
@@ -19053,13 +19053,13 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1845991,0001193125-23-069163,8-K,2023-03-13,"1.01,2.01,3.01,3.03,5.01,5.03,9.01",False,True,True,True,False,False,
 1846017,0001193125-26-135897,8-K,2026-04-01,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1846068,0001193125-21-261199,8-K,2021-08-31,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1846068,0001193125-21-179902,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1846068,0001193125-21-179902,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,False,
 1846069,0001846069-26-000162,8-K,2026-10-01,"3.01,7.01,9.01",False,True,False,True,False,False,voluntarily
 1846069,0001628280-21-023197,8-K,2021-11-12,"1.01,2.01,3.01,3.02,3.03,4.01,5.01,5.02,5.03,5.05,5.06,7.01,9.01",False,True,True,True,False,False,
 1846069,0001193125-21-313180,8-K,2021-10-29,"3.01,7.01,9.01",False,True,True,True,False,False,
 1846069,0001193125-21-275950,8-K,2021-09-17,"3.01,8.01,9.01",False,True,True,True,False,False,
 1846069,0001193125-21-261191,8-K,2021-08-31,"3.01,8.01,9.01",False,True,True,True,False,False,
-1846069,0001193125-21-179895,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1846069,0001193125-21-179895,8-K,2021-06-02,"3.01,8.01,9.01",False,True,False,True,False,False,
 1846136,0001140361-22-031367,8-K,2022-08-30,"1.02,2.02,3.01,3.02,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1846136,0001567619-22-015928,8-K,2022-08-15,"3.01,8.01",False,True,True,True,False,False,
 1846163,0001193125-21-260569,8-K,2021-08-30,"3.01,9.01",False,True,False,True,False,True,timely file
@@ -19087,7 +19087,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1847064,0001104659-26-016552,8-K,2026-02-17,"2.02,3.01,9.01",False,True,False,True,False,True,stockholders equity
 1847112,0001193125-24-182414,8-K,2024-07-23,"3.01,7.01,9.01",False,True,False,True,False,True,suspend
 1847127,0001193125-22-182018,8-K,2022-06-27,"1.01,2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
-1847127,0001193125-21-175421,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
+1847127,0001193125-21-175421,8-K,2021-05-27,"3.01,8.01,9.01",False,True,False,True,False,False,
 1847241,0001013762-24-002249,8-K,2024-07-30,"1.01,2.01,3.01,3.02,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1847241,0001213900-24-050070,8-K,2024-06-05,"3.01,8.01,9.01",False,True,True,True,False,False,
 1847241,0001013762-23-003852,8-K,2023-10-13,3.01,False,True,False,True,False,False,
@@ -19097,8 +19097,8 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1847351,0001213900-23-068980,8-K,2023-08-18,3.01,False,True,False,True,False,False,
 1847351,0001193125-23-149535,8-K,2023-05-19,"1.01,3.01,8.01,9.01",False,True,False,True,False,False,
 1847355,0001193125-24-279695,8-K,2024-12-16,3.01,False,True,False,True,False,True,suspend
-1847355,0001193125-24-249838,8-K,2024-11-01,3.01,False,True,False,True,False,True,market value of
-1847355,0000950103-23-008974,8-K,2023-06-20,"3.01,9.01",False,True,False,True,False,True,market value of
+1847355,0001193125-24-249838,8-K,2024-11-01,3.01,False,True,False,True,False,False,
+1847355,0000950103-23-008974,8-K,2023-06-20,"3.01,9.01",False,True,False,True,False,False,
 1847360,0000943374-25-000107,8-K,2025-02-18,"3.01,8.01,9.01",False,True,False,True,False,False,suspend
 1847440,0001104659-24-131757,8-K,2024-12-26,"1.01,3.01,5.03,5.07,8.01,9.01",False,True,False,True,False,True,suspend
 1847440,0001104659-24-090675,8-K,2024-08-19,3.01,False,True,False,True,False,False,
@@ -19162,7 +19162,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1848898,0001213900-24-042393,8-K,2024-05-13,3.01,False,True,False,True,False,True,market value of
 1848898,0001213900-24-026572,8-K,2024-03-27,3.01,False,True,False,True,False,True,market value of
 1848898,0001213900-24-025134,8-K,2024-03-22,3.01,False,True,False,True,False,True,bid price
-1848948,0001213900-24-057214,8-K,2024-06-28,3.01,False,True,False,True,False,True,suspend
+1848948,0001213900-24-057214,8-K,2024-06-28,3.01,False,True,False,True,False,False,
 1848948,0001213900-24-035407,8-K,2024-04-23,"3.01,9.01",False,True,False,True,False,True,timely file
 1848948,0001213900-24-008519,8-K,2024-01-31,"3.01,7.01,9.01",False,True,False,True,False,False,
 1848948,0001213900-23-090570,8-K,2023-11-28,"3.01,9.01",False,True,False,True,False,True,timely file
@@ -19213,9 +19213,9 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1849635,0001193125-23-115533,8-K,2023-04-25,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
 1849635,0001193125-23-054499,8-K,2023-03-01,3.01,False,True,False,True,False,False,
 1849737,0001213900-25-024148,8-K,2025-03-14,"3.01,9.01",False,True,False,True,False,False,
-1849737,0001213900-24-097471,8-K,2024-11-13,"3.01,9.01",False,True,False,True,False,True,market value of
-1849737,0001213900-24-041768,8-K,2024-05-10,"3.01,9.01",False,True,False,True,False,True,market value of
-1849737,0001213900-23-049246,8-K,2023-06-15,"3.01,9.01",False,True,False,True,False,True,market value of
+1849737,0001213900-24-097471,8-K,2024-11-13,"3.01,9.01",False,True,False,True,False,False,
+1849737,0001213900-24-041768,8-K,2024-05-10,"3.01,9.01",False,True,False,True,False,False,
+1849737,0001213900-23-049246,8-K,2023-06-15,"3.01,9.01",False,True,False,True,False,False,
 1849820,0001849820-25-000246,8-K,2025-10-22,3.01,False,True,False,True,False,True,bid price
 1849820,0001849820-24-000214,8-K,2024-08-20,3.01,False,True,False,True,False,True,delinquen
 1849820,0001849820-24-000188,8-K,2024-07-26,3.01,False,True,False,True,False,True,bid price
@@ -19269,8 +19269,8 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1851182,0001104659-23-068019,8-K,2023-06-05,3.01,False,True,False,True,False,False,
 1851194,0001193125-26-090059,8-K,2026-03-04,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1851230,0001213900-23-055005,8-K,2023-07-06,"3.01,9.01",False,True,False,True,False,True,market value of
-1851230,0001213900-23-049248,8-K,2023-06-15,"3.01,9.01",False,True,False,True,False,True,market value of
-1851266,0001731122-23-001157,8-K,2023-06-16,"2.03,3.01,8.01,9.01",False,True,False,True,False,True,market value of
+1851230,0001213900-23-049248,8-K,2023-06-15,"3.01,9.01",False,True,False,True,False,False,
+1851266,0001731122-23-001157,8-K,2023-06-16,"2.03,3.01,8.01,9.01",False,True,False,True,False,False,
 1851484,0001213900-26-048629,8-K,2026-04-28,3.01,False,True,False,True,False,True,bid price
 1851484,0001213900-25-035575,8-K,2025-04-25,3.01,False,True,False,True,False,True,bid price
 1851491,0001575872-26-000701,8-K,2026-10-14,3.01,False,True,False,True,False,True,bid price
@@ -19463,7 +19463,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1854963,0001493152-23-033071,8-K,2023-09-19,3.01,False,True,False,True,False,True,bid price
 1854963,0001493152-23-008134,8-K,2023-03-17,3.01,False,True,False,True,False,True,bid price
 1854963,0001493152-22-020253,8-K,2022-07-25,3.01,False,True,True,True,False,False,
-1855168,0001213900-23-048920,8-K,2023-06-14,3.01,False,True,False,True,False,True,suspend
+1855168,0001213900-23-048920,8-K,2023-06-14,3.01,False,True,False,True,False,False,
 1855168,0001213900-23-012172,8-K,2023-02-15,"3.01,9.01",False,True,False,True,False,False,voluntarily
 1855168,0001213900-23-009157,8-K,2023-02-08,3.01,False,True,False,True,False,True,market capitalization
 1855168,0001213900-22-021176,8-K,2022-04-22,3.01,False,True,False,True,False,True,timely file
@@ -19520,7 +19520,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1856161,0001829126-24-008505,8-K,2024-12-23,"3.01,9.01",False,True,False,True,False,True,nasdaq suspend
 1856161,0001829126-24-003636,8-K,2024-05-22,"3.01,9.01",False,True,False,True,False,True,suspended from the nasdaq
 1856161,0001829126-24-003476,8-K,2024-05-17,"3.01,9.01",False,True,False,True,False,True,suspended from the nasdaq
-1856161,0001829126-23-004331,8-K,2023-06-21,3.01,False,True,False,True,False,True,market value of
+1856161,0001829126-23-004331,8-K,2023-06-21,3.01,False,True,False,True,False,False,
 1856236,0001193125-26-213462,8-K,2026-05-08,"1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1856242,0000950142-23-002314,8-K,2023-08-29,3.01,False,True,False,True,False,True,timely file
 1856365,0001140361-22-038066,8-K,2022-10-21,"1.02,3.01",False,True,False,True,False,False,
@@ -19535,7 +19535,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1856725,0000950170-25-064624,8-K,2025-05-06,"3.01,9.01",False,True,False,True,False,True,market value of
 1856948,0001104659-24-024566,8-K,2024-02-15,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
 1856948,0001104659-23-103688,8-K,2023-09-26,3.01,False,True,False,True,False,True,suspend
-1856948,0001104659-23-071792,8-K,2023-06-16,3.01,False,True,False,True,False,True,market value of
+1856948,0001104659-23-071792,8-K,2023-06-16,3.01,False,True,False,True,False,False,
 1856961,0001213900-24-072097,8-K,2024-08-23,3.01,False,True,False,True,False,False,
 1856995,0001829126-24-007669,8-K,2024-11-19,"3.01,9.01",False,True,False,True,False,True,suspend
 1856995,0001104659-24-098271,8-K,2024-09-10,3.01,False,True,False,True,False,True,timely file
@@ -19557,9 +19557,9 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1857086,0001493152-23-002646,8-K,2023-01-26,3.01,False,True,False,True,False,True,publicly held shares
 1857154,0001857154-22-000086,8-K,2022-07-06,"3.01,5.02",False,True,False,True,False,False,
 1857410,0001193125-24-284326,8-K,2024-12-23,"1.01,1.02,3.01,5.01,5.02,5.07,9.01",False,True,True,True,False,False,
-1857410,0001193125-24-194066,8-K,2024-08-05,3.01,False,True,False,True,False,True,market value of
+1857410,0001193125-24-194066,8-K,2024-08-05,3.01,False,True,False,True,False,False,
 1857410,0000947871-23-000482,8-K,2023-04-20,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
-1857518,0001193125-23-171352,8-K,2023-06-22,"1.01,3.01,9.01",False,True,False,True,False,True,market value of
+1857518,0001193125-23-171352,8-K,2023-06-22,"1.01,3.01,9.01",False,True,False,True,False,False,
 1857662,0001140361-23-038971,8-K,2023-08-10,"3.01,8.01,9.01",False,True,False,True,False,False,share price
 1857803,0001477932-24-007238,8-K,2024-11-14,3.01,False,True,True,True,False,False,
 1857803,0001140361-23-048339,8-K,2023-10-16,3.01,False,True,False,True,False,False,
@@ -19838,7 +19838,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1865697,0001213900-23-089919,8-K,2023-11-24,3.01,False,True,False,True,False,True,suspend
 1865697,0001213900-23-057150,8-K,2023-07-14,"3.01,7.01,9.01",False,True,False,True,False,True,suspended from the nasdaq
 1865697,0001213900-23-053499,8-K,2023-06-30,3.01,False,True,False,True,False,True,publicly held shares
-1865697,0001213900-23-049639,8-K,2023-06-16,3.01,False,True,False,True,False,True,market value of
+1865697,0001213900-23-049639,8-K,2023-06-16,3.01,False,True,False,True,False,False,
 1865697,0001213900-23-043550,8-K,2023-05-26,"3.01,9.01",False,True,False,True,False,True,timely file
 1865697,0001213900-23-031689,8-K,2023-04-21,"3.01,9.01",False,True,False,True,False,True,timely file
 1865701,0001213900-24-031867,8-K,2024-04-10,"1.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -19882,7 +19882,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1868269,0001104659-24-125279,8-K,2024-12-04,3.01,False,True,True,True,False,False,
 1868269,0001104659-23-129382,8-K,2023-12-27,"3.01,7.01,9.01",False,True,False,True,False,False,
 1868269,0001104659-23-093058,8-K,2023-08-17,"3.01,9.01",False,True,False,True,False,True,suspend
-1868269,0001104659-23-073412,8-K,2023-06-21,3.01,False,True,False,True,False,True,market value of
+1868269,0001104659-23-073412,8-K,2023-06-21,3.01,False,True,False,True,False,False,
 1868269,0001104659-23-066042,8-K,2023-05-30,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
 1868419,0001628280-26-048496,8-K,2026-07-16,"3.01,7.01,9.01",False,True,True,True,False,False,
 1868419,0001868419-25-000018,8-K,2025-11-14,"2.02,3.01,8.01,9.01",False,True,False,True,False,True,bid price
@@ -19897,11 +19897,11 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1868419,0001104659-24-014642,8-K,2024-02-12,3.01,False,True,False,True,False,True,publicly held shares
 1868419,0001104659-23-044015,8-K,2023-04-11,3.01,False,True,False,True,False,False,
 1868573,0001213900-24-109291,8-K,2024-12-16,3.01,False,True,False,True,False,True,suspend
-1868573,0001193125-24-249886,8-K,2024-11-01,3.01,False,True,False,True,False,True,market value of
-1868573,0001193125-24-215893,8-K,2024-09-09,3.01,False,True,False,True,False,True,market value of
+1868573,0001193125-24-249886,8-K,2024-11-01,3.01,False,True,False,True,False,False,
+1868573,0001193125-24-215893,8-K,2024-09-09,3.01,False,True,False,True,False,False,
 1868573,0001193125-24-154657,8-K,2024-06-05,3.01,False,True,False,True,False,True,timely file
 1868573,0001193125-23-304603,8-K,2023-12-28,"3.01,7.01,9.01",False,True,False,True,False,True,delinquen
-1868573,0001193125-23-165646,8-K,2023-06-13,3.01,False,True,False,True,False,True,market value of
+1868573,0001193125-23-165646,8-K,2023-06-13,3.01,False,True,False,True,False,False,
 1868573,0001193125-22-230079,8-K,2022-08-25,"3.01,8.01,9.01",False,True,False,True,False,True,timely file
 1868726,0001193125-26-296993,8-K,2026-07-07,"1.02,2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
 1868734,0001193125-23-047746,8-K,2023-02-24,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -20017,7 +20017,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1874097,0001213900-23-070969,8-K,2023-08-25,3.01,False,True,False,True,False,True,bid price
 1874097,0001213900-22-080536,8-K,2022-12-16,3.01,False,True,False,True,False,True,bid price
 1874218,0001213900-24-018091,8-K,2024-02-28,3.01,False,True,False,True,False,True,suspended from the nasdaq
-1874218,0001104659-23-072899,8-K,2023-06-20,3.01,False,True,False,True,False,True,market value of
+1874218,0001104659-23-072899,8-K,2023-06-20,3.01,False,True,False,True,False,False,
 1874218,0001104659-23-065498,8-K,2023-05-26,"3.01,7.01,9.01",False,True,False,True,False,False,
 1874252,0001213900-26-034103,8-K,2026-03-25,3.01,False,True,True,True,False,False,
 1874259,0001104659-23-038774,8-K,2023-03-30,"1.01,1.02,2.01,3.01,3.03,5.01,5.02,8.01,9.01",False,True,True,True,False,False,
@@ -20026,10 +20026,10 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1874944,0001140361-25-016775,8-K,2025-05-01,"1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
 1874944,0001874944-23-000030,8-K,2023-04-28,3.01,False,True,False,True,False,True,bid price
 1875493,0001193125-25-007702,8-K,2025-01-16,"3.01,8.01",False,True,False,True,False,True,suspend
-1875493,0001193125-23-170160,8-K,2023-06-20,3.01,False,True,False,True,False,True,market value of
+1875493,0001193125-23-170160,8-K,2023-06-20,3.01,False,True,False,True,False,False,
 1875943,0001564590-23-007357,8-K,2023-05-19,3.01,False,True,False,True,False,False,suspend
 1876588,0001193125-25-243136,8-K,2025-10-20,"1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,5.03,8.01,9.01",False,True,True,True,False,False,
-1876714,0001104659-23-073828,8-K,2023-06-22,3.01,False,True,False,True,False,True,market value of
+1876714,0001104659-23-073828,8-K,2023-06-22,3.01,False,True,False,True,False,False,
 1876716,0001213900-24-080036,8-K,2024-09-19,3.01,False,True,False,True,False,True,suspend
 1876716,0001213900-24-024055,8-K,2024-03-19,3.01,False,True,False,True,False,False,
 1876716,0001213900-23-095401,8-K,2023-12-13,"3.01,3.02",False,True,False,True,False,True,market value of
@@ -20046,7 +20046,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1878074,0001213900-23-094202,8-K,2023-12-08,3.01,False,True,False,True,False,True,market value of
 1878313,0001193125-23-277564,8-K,2023-11-15,"1.02,3.01,5.02,8.01,9.01",False,True,False,True,False,False,
 1879103,0000943374-25-000455,8-K,2025-11-03,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
-1879221,0001193125-23-171170,8-K,2023-06-21,3.01,False,True,False,True,False,True,market value of
+1879221,0001193125-23-171170,8-K,2023-06-21,3.01,False,True,False,True,False,False,
 1879297,0001213900-24-040496,8-K,2024-05-07,"1.01,1.02,2.01,3.01,3.02,3.03,5.01,5.02,9.01",False,True,True,True,False,False,
 1879297,0001213900-24-024782,8-K,2024-03-21,"3.01,9.01",False,True,True,True,False,False,
 1879373,0001213900-26-022336,8-K,2026-03-02,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
@@ -20184,7 +20184,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1883788,0001493152-24-002828,8-K,2024-01-18,3.01,False,True,True,True,False,False,
 1883788,0001493152-24-002206,8-K,2024-01-12,3.01,False,True,True,True,False,False,
 1883788,0001493152-23-045613,8-K,2023-12-20,"3.01,5.07,9.01",False,True,True,True,False,False,
-1883788,0001493152-23-021454,8-K,2023-06-15,3.01,False,True,False,True,False,True,market value of
+1883788,0001493152-23-021454,8-K,2023-06-15,3.01,False,True,False,True,False,False,
 1883814,0001829126-26-010433,8-K,2026-09-25,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
 1883814,0001829126-23-001599,8-K,2023-02-17,"3.01,7.01,9.01",False,True,True,True,False,False,
 1883962,0001193125-23-255095,8-K,2023-10-12,3.01,False,True,False,True,False,True,number of holders
@@ -20202,8 +20202,8 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1883984,0001213900-24-080781,8-K,2024-09-23,"1.02,3.01,8.01,9.01",False,True,True,True,False,False,
 1883984,0001213900-24-040928,8-K,2024-05-08,3.01,False,True,True,True,False,False,
 1883984,0001213900-24-024444,8-K,2024-03-21,3.01,False,True,True,True,False,False,
-1883984,0001104659-23-091400,8-K,2023-08-14,3.01,False,True,False,True,False,True,market value of
-1883984,0001104659-23-072275,8-K,2023-06-16,3.01,False,True,False,True,False,True,market value of
+1883984,0001104659-23-091400,8-K,2023-08-14,3.01,False,True,False,True,False,False,
+1883984,0001104659-23-072275,8-K,2023-06-16,3.01,False,True,False,True,False,False,
 1884046,0001104659-26-113281,8-K,2026-10-02,3.01,False,True,False,True,False,True,suspend
 1884046,0001104659-26-063235,8-K,2026-05-18,3.01,False,True,False,True,False,False,
 1884046,0001104659-26-008449,8-K,2026-01-30,3.01,False,True,False,True,False,False,
@@ -20314,9 +20314,9 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1892492,0001493152-22-028138,8-K,2022-10-11,3.01,False,True,True,True,False,False,
 1892704,0001493152-26-054281,8-K,2026-11-25,3.01,False,True,False,True,False,True,bid price
 1892747,0001493152-25-009463,8-K,2025-03-07,3.01,False,True,False,True,False,True,suspend
-1892747,0001493152-24-022954,8-K,2024-06-06,"1.01,2.03,3.01,5.03,5.07,8.01,9.01",False,True,False,True,False,True,market value of
-1892747,0001493152-24-020282,8-K,2024-05-16,3.01,False,True,False,True,False,True,market value of
-1892747,0001493152-23-022024,8-K,2023-06-21,3.01,False,True,False,True,False,True,market value of
+1892747,0001493152-24-022954,8-K,2024-06-06,"1.01,2.03,3.01,5.03,5.07,8.01,9.01",False,True,False,True,False,False,
+1892747,0001493152-24-020282,8-K,2024-05-16,3.01,False,True,False,True,False,False,
+1892747,0001493152-23-022024,8-K,2023-06-21,3.01,False,True,False,True,False,False,
 1892922,0001104659-24-092418,8-K,2024-08-23,3.01,False,True,False,True,False,True,market value of
 1892922,0001104659-24-040613,8-K,2024-03-28,"3.01,9.01",False,True,False,True,False,True,market value of
 1893219,0001213900-26-065372,8-K,2026-06-04,3.01,False,True,False,True,False,False,deregist
@@ -20409,11 +20409,11 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1898604,0001493152-23-022601,8-K,2023-06-27,"3.01,9.01",False,True,False,True,False,True,bid price
 1898766,0001493152-24-043822,8-K,2024-11-06,3.01,False,True,False,True,False,False,
 1898766,0001493152-24-008491,8-K,2024-03-01,"3.01,8.01,9.01",False,True,False,True,False,True,abnormally low
-1898795,0001898795-26-000125,8-K,2026-11-17,3.01,False,True,False,True,False,True,nyse had suspend
+1898795,0001898795-26-000125,8-K,2026-11-17,3.01,False,True,False,True,False,False,
 1898795,0001898795-26-000078,8-K,2026-07-29,"3.01,7.01,9.01",False,True,False,True,False,True,$1.00
 1899287,0001899287-24-000075,8-K,2024-09-20,3.01,False,True,True,True,False,False,
 1899287,0001193125-22-246477,8-K,2022-09-16,"1.01,2.01,3.01,3.02,3.03,4.01,5.01,5.02,5.03,5.05,5.06,7.01,9.01",False,True,True,True,False,False,
-1900402,0001641172-25-020768,8-K,2025-07-24,"3.01,3.03",False,True,False,True,False,False,share price
+1900402,0001641172-25-020768,8-K,2025-07-24,"3.01,3.03",False,True,False,True,False,True,share price
 1900402,0001493152-25-005345,8-K,2025-02-07,3.01,False,True,False,True,False,True,suspend
 1900402,0001493152-24-030181,8-K,2024-08-05,3.01,False,True,False,True,False,False,
 1900679,0001493152-25-003501,8-K,2025-01-24,"3.01,8.01",False,True,False,True,False,True,suspend
@@ -20583,7 +20583,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 1923780,0001575872-25-000302,8-K,2025-04-22,3.01,False,True,False,True,False,True,delinquen
 1923840,0001193125-25-170428,8-K,2025-07-31,"3.01,3.03,9.01",False,True,False,True,False,False,suspend
 1923840,0001193125-25-161486,8-K,2025-07-21,"3.01,3.03,5.02",False,True,False,True,False,False,suspend
-1929589,0001140361-24-037687,8-K,2024-08-16,3.01,False,True,False,True,False,False,suspend
+1929589,0001140361-24-037687,8-K,2024-08-16,3.01,False,True,False,True,False,False,
 1929589,0001104659-23-112194,8-K,2023-10-27,"3.01,8.01",False,True,False,True,False,True,stockholders’ equity
 1929589,0001104659-23-110802,8-K,2023-10-23,3.01,False,True,False,True,False,False,
 1929589,0001104659-23-103029,8-K,2023-09-22,"3.01,7.01,9.01",False,True,False,True,False,True,stockholders’ equity
@@ -20834,7 +20834,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 2009312,0001641172-25-011402,8-K,2025-05-19,"3.01,9.01",False,True,False,True,False,True,stockholders’ equity
 2009312,0001641172-25-009040,8-K,2025-05-07,3.01,False,True,False,True,False,True,bid price
 2009312,0001641172-25-006221,8-K,2025-04-25,3.01,False,True,False,True,False,True,stockholders’ equity
-2009684,0001558370-25-008831,8-K,2025-06-24,"3.01,7.01,9.01",False,True,False,True,False,False,
+2009684,0001558370-25-008831,8-K,2025-06-24,"3.01,7.01,9.01",False,True,False,True,False,False,"transfer of the listing of the company’s common stock,   from the nyse american llc (“nyse american”) to the nyse"
 2010653,0001829126-26-012116,8-K,2026-11-09,"3.01,9.01",False,True,False,True,False,False,
 2010653,0001829126-26-004602,8-K,2026-05-06,"3.01,9.01",False,True,False,True,False,True,number of public holders
 2011954,0001493152-26-004291,8-K,2026-01-30,3.01,False,True,False,True,False,True,chapter 11
@@ -20965,8 +20965,8 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 2067627,0001213900-26-045267,8-K,2026-04-17,3.01,False,True,False,True,False,True,timely file
 2070457,0001213900-26-063141,8-K/A,2026-06-01,3.01,False,True,False,True,False,True,suspend
 2070457,0001213900-26-059270,8-K,2026-05-20,"1.02,3.01,5.02,8.01,9.01",False,True,False,True,False,False,
-2073515,0001493152-26-048108,8-K,2026-10-22,3.01,False,True,False,True,False,True,market value of
-2073515,0001493152-26-041233,8-K,2026-09-02,3.01,False,True,False,True,False,True,market value of
+2073515,0001493152-26-048108,8-K,2026-10-22,3.01,False,True,False,True,False,False,
+2073515,0001493152-26-041233,8-K,2026-09-02,3.01,False,True,False,True,False,False,
 2079272,0001213900-26-120724,8-K,2026-11-16,"3.01,9.01",False,True,False,True,False,True,bid price
 2079966,0001193125-26-443221,8-K,2026-11-02,"3.01,7.01",False,True,False,True,False,False,
 2081043,0001140361-26-036283,8-K,2026-09-11,"2.01,3.01,3.03,5.01,5.02,5.03,9.01",False,True,True,True,False,False,
@@ -20979,7 +20979,7 @@ cik,accession,form,filing_date,items,has_1_03,has_3_01,merger_related,text_found
 2093507,0001829126-26-011775,8-K,2026-10-29,3.01,False,True,False,True,False,False,
 2093507,0001829126-26-002797,8-K,2026-03-27,"1.01,1.02,2.01,3.01,3.02,3.03,4.01,5.01,5.02,5.03,5.06,7.01,9.01",False,True,True,True,False,False,
 2094496,0001213900-26-076444,8-K,2026-07-08,"1.01,2.01,3.01,3.02,3.03,4.01,5.01,5.02,5.03,5.05,9.01",False,True,True,True,False,False,
-2094712,0001493152-26-048253,8-K,2026-10-23,3.01,False,True,False,True,False,True,market value of
+2094712,0001493152-26-048253,8-K,2026-10-23,3.01,False,True,False,True,False,False,
 2095443,0001213900-26-092598,8-K,2026-08-21,"3.01,7.01,9.01",False,True,False,True,False,True,has not filed
 2099656,0001213900-26-090826,8-K,2026-08-17,3.01,False,True,False,True,False,False,
 2111846,0001213900-26-114070,8-K,2026-10-30,"3.01,5.02,9.01",False,True,False,True,False,True,bid price

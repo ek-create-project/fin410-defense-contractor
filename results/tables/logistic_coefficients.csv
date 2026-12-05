@@ -1,0 +1,53 @@
+feature,coefficient
+net_loss,0.5645111250029484
+prior_distress_12m,0.5080382679116813
+cfo_to_assets,0.39212592437997734
+two_year_loss,0.3614012304757161
+current_ratio,-0.2763539476062553
+ebit_to_assets,0.22574062356147265
+roa,0.2224340174855655
+missing: liabilities_to_assets,0.21674828183869088
+net_income_change_to_assets,-0.20468647773087642
+cfo_to_liabilities,-0.15510813106203408
+missing: cfo_to_assets,0.15033123692024772
+missing: cfo_to_liabilities,-0.13062379901607346
+negative_equity,-0.1288077316426512
+working_capital_to_assets,0.12467470740866762
+missing: retained_earnings_to_assets,-0.1152612909602927
+sector_technology,-0.11456399405166165
+missing: revenue_growth,-0.1126164368621281
+log_total_assets,0.10135939013072646
+missing: ebit_to_assets,-0.09945772152449667
+sector_mining_oil_gas,0.09767285341944261
+missing: current_ratio,-0.09702752141310605
+no_revenue,-0.09547153126488145
+missing: revenue_to_assets,0.09447061984169008
+log_public_float,0.0879914733102703
+sector_pharma_biotech,0.07982144217635488
+missing: working_capital_to_assets,-0.07789754275683228
+revenue_to_assets,-0.07492727768333937
+cash_to_assets,0.07433880614734374
+debt_to_assets,0.07190328504819404
+sector_services,-0.06979647372799792
+missing: debt_to_assets,-0.06635219571574143
+sector_transport_communication,-0.06478727185615031
+missing: asset_growth,0.06390393251160378
+missing: two_year_loss,0.047499476103816315
+missing: net_income_change_to_assets,0.04749947610374008
+missing: roa,-0.04566522871120319
+missing: net_loss,-0.04566522871120319
+asset_growth,-0.04409069264572813
+missing: cash_to_assets,-0.04329543814353936
+revenue_growth,-0.04137646211540225
+sector_retail,0.039055221080419734
+interest_coverage,-0.038071677877076354
+missing: log_public_float,-0.03795614581890671
+float_to_liabilities,-0.03748820808869357
+sector_wholesale,0.03024363173283501
+missing: float_to_liabilities,-0.028355677511298673
+missing: interest_coverage,0.027252558999192555
+sector_manufacturing,-0.024891550567028877
+liabilities_to_assets,-0.02010523755493321
+retained_earnings_to_assets,0.019493316257929424
+sector_construction,-0.0051844267005381195
+missing: negative_equity,-0.004015254560772865

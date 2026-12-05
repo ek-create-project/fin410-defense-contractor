@@ -34,7 +34,7 @@ prices are not redistributed (only derived 12-month statistics and monthly close
 | Companies in the SEC universe (reported total assets 2011–2025) | 15,180 |
 | Firm-years (10-Ks filed 2012-01-01 to 2026-11-30, excluding financials and utilities) | 64,953 from 9,625 companies |
 | Firm-years with a known 12-month outcome (10-K filed by 2025-11-30) | 61,111 |
-| Distressed firm-years | 4,352 (7.1%): 610 bankruptcy, 4,048 financial delisting notice |
+| Distressed firm-years | 4,322 (7.1%): 610 bankruptcy, 4,018 financial delisting notice |
 | Defense / aerospace companies | 101 (911 firm-years) |
 | Firm-years with Yahoo Finance market features (secondary analysis) | 34,073 |
 
@@ -50,7 +50,8 @@ prices are not redistributed (only derived 12-month statistics and monthly close
 **How the label was cleaned.** 8-K item numbers alone mislabel many companies. A bankruptcy 8-K counts only if
 the company itself (not just a subsidiary) is a debtor. A delisting notice counts only if it is not tied to a
 merger and describes a *financial* compliance failure (share price below $1, equity shortfall, late 10-K/10-Q,
-bankruptcy, suspension by the exchange); voluntary exchange transfers, deregistrations and governance notices are
+bankruptcy, suspension by the exchange); voluntary exchange transfers, deregistrations, governance notices,
+warrant-only delistings and the 2021 wave of late filings caused by SPAC warrant-accounting restatements are
 excluded. This uses the text of the 8-K item section only to build the label; no filing text is a model input.
 A random sample of counted and excluded events is in `results/tables/label_validation_sample.csv` for review.
 
