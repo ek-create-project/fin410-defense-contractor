@@ -97,8 +97,9 @@ firm-years that have prices) 0.926 vs 0.916 without. Full table: `results/tables
 EBIT/assets, return on assets, liabilities/assets, operating cash flow/assets.
 
 **Defense/aerospace application.** In the test years the model (trained on 2012–2021 only) flagged all 13
-defense/aerospace firm-years that were followed by distress (e.g. Virgin Orbit, Momentus, Terran Orbital,
-AgEagle), while flagging 40 of 186 in total. On the latest 10-Ks, 7 of 64 defense/aerospace companies are on the
+defense/aerospace firm-years that were followed by distress, while flagging 40 of 186 in total. Eight of the 13
+already had a distress event in the prior 12 months; the 5 first-time cases (Momentus, AgEagle, Terran Orbital,
+AERWINS, New Horizon Aircraft) were all flagged too. On the latest 10-Ks, 7 of 64 defense/aerospace companies are on the
 watch list (the riskiest 27% of all companies scored); all large prime contractors (Lockheed Martin, RTX,
 Northrop Grumman, General Dynamics, L3Harris, Huntington Ingalls, Boeing) rank in the lowest-risk half.
 See `results/figures/07_defense_current_risk.png` and `results/tables/defense_current_risk.csv`.
