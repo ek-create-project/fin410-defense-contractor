@@ -22,7 +22,7 @@ def run(name, output):
     nb = nbformat.read(NOTEBOOKS / name, as_version=4)
     start = time.time()
     print(f"Running {name} ...", flush=True)
-    NotebookClient(nb, timeout=None, kernel_name="python3",
+    NotebookClient(nb, timeout=None, kernel_name="python3", record_timing=False,
                    resources={"metadata": {"path": str(NOTEBOOKS)}}).execute()
     output.parent.mkdir(parents=True, exist_ok=True)
     nbformat.write(nb, output)
