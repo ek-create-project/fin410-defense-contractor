@@ -31,7 +31,26 @@
 Each rule change was checked against the 30 hand-read notices from the test run (0 mismatches) and against
 random samples of newly counted/excluded events.
 
+## Later fix: errors found by my hand check (done in Session 4)
+
+I hand-checked the 40-event sample (`results/tables/label_validation_sample.csv`): 34 of 40 correct (85%). The
+agent traced the 6 errors to rule problems and changed this notebook. The fix is recorded here because it changes
+this notebook's rules; the session itself is logged in `04_reproducibility_and_drafts_session.md`.
+
+| Problem found | Example from my check | Fix |
+|---|---|---|
+| Every delisting notice within 90 days of a merger 8-K was excluded without reading it (5,332 notices) | Centric Brands (price), Sport Chalet (equity) | Read all notices; in a merger window exclude only when the text says the delisting is caused by the merger |
+| Exchange rule numbers and some wording not recognized | General Moly (NYSE American 1003(f)(v) "low price"), RCI Hospitality (Nasdaq 5250(c)(1) "have not yet filed") | Added Nasdaq/NYSE rule numbers and late-filing wording |
+| Amended 8-K/A with no reason in its text | Core Scientific | An amendment takes the classification of the original notice it amends (within 60 days) |
+| Item 1.03 used for non-bankruptcy news | Petro USA (reverse split) | A 1.03 counts only if the text mentions bankruptcy, receivership, insolvency, etc. |
+| Text reader picked a cross-reference instead of the real section | "Item 1.03 ... is incorporated herein by reference" | Use the mention followed directly by the item title; 776 filings re-downloaded |
+| Two new phrases matched too much (found by the agent reading samples after the first rerun) | "financial condition" in boilerplate; NYSE 802.01B also covers the 300-shareholder minimum | Narrowed to "financial condition ... impaired"; dropped 802.01B, added "average market capitalization" |
+
+Result: 4,260 -> 4,738 distressed firm-years (597 bankruptcies, 4,494 financial delisting notices); 487
+firm-years became distressed and 9 stopped being distressed. All 40 sample events now match my verdicts. 34
+"bankruptcies" were dropped; the agent showed samples (e.g. AT&T reporting a credit-line change under Item 1.03),
+and they were mis-tagged 8-Ks.
+
 ## What I kept / what I changed
 
-*(Edward to complete. Suggested: review `results/tables/label_validation_sample.csv`, mark each row
-correct/wrong in the `my_verdict` column, and summarise the label accuracy here.)*
+*(Edward to complete: how I did the hand check, what errors I found, and whether I agree with the fixes.)*

@@ -1,53 +1,53 @@
 feature,coefficient
-net_loss,0.564625
-prior_distress_12m,0.509125
-cfo_to_assets,0.402186
-two_year_loss,0.363742
-current_ratio,-0.279044
-ebit_to_assets,0.232128
-roa,0.220235
-missing: liabilities_to_assets,0.216602
-net_income_change_to_assets,-0.211103
-missing: cfo_to_assets,0.171479
-missing: cfo_to_liabilities,-0.162829
-cfo_to_liabilities,-0.162509
-working_capital_to_assets,0.124182
-sector_technology,-0.122526
-negative_equity,-0.121809
-no_revenue,-0.111852
-missing: retained_earnings_to_assets,-0.105471
-sector_mining_oil_gas,0.105425
-missing: ebit_to_assets,-0.103594
-missing: current_ratio,-0.102829
-missing: revenue_growth,-0.097147
-log_public_float,0.095123
-cash_to_assets,0.088514
-missing: working_capital_to_assets,-0.085806
-missing: debt_to_assets,-0.081346
-log_total_assets,0.079602
-missing: revenue_to_assets,0.078984
-sector_pharma_biotech,0.075968
-revenue_to_assets,-0.070948
-sector_services,-0.070432
-debt_to_assets,0.067189
-sector_transport_communication,-0.063214
-asset_growth,-0.058284
-missing: roa,-0.055116
-missing: net_loss,-0.055116
-missing: log_public_float,-0.048344
-missing: cash_to_assets,-0.045137
-missing: two_year_loss,0.0405
-missing: net_income_change_to_assets,0.0405
-revenue_growth,-0.040324
-float_to_liabilities,-0.039323
-interest_coverage,-0.038031
-sector_manufacturing,-0.03728
-sector_retail,0.035736
-sector_wholesale,0.029498
-missing: interest_coverage,0.022682
-retained_earnings_to_assets,0.015326
-missing: asset_growth,0.010059
-liabilities_to_assets,-0.005892
-sector_construction,-0.002754
-missing: float_to_liabilities,-0.000884
-missing: negative_equity,-0.000552
+prior_distress_12m,0.566069
+net_loss,0.524075
+two_year_loss,0.360799
+ebit_to_assets,0.303514
+current_ratio,-0.27918
+cfo_to_assets,0.2739
+missing: liabilities_to_assets,0.227913
+net_income_change_to_assets,-0.212616
+missing: cfo_to_liabilities,-0.197872
+roa,0.188588
+missing: cfo_to_assets,0.186884
+cfo_to_liabilities,-0.156076
+negative_equity,-0.144155
+missing: revenue_growth,-0.121593
+working_capital_to_assets,0.116923
+sector_technology,-0.1125
+missing: ebit_to_assets,-0.11082
+sector_mining_oil_gas,0.101215
+missing: retained_earnings_to_assets,-0.099276
+sector_pharma_biotech,0.095642
+log_public_float,0.093571
+missing: current_ratio,-0.084179
+revenue_to_assets,-0.07876
+missing: revenue_to_assets,0.078219
+missing: debt_to_assets,-0.076928
+missing: cash_to_assets,-0.07562
+asset_growth,-0.070929
+sector_transport_communication,-0.069963
+missing: working_capital_to_assets,-0.067637
+debt_to_assets,0.065944
+retained_earnings_to_assets,0.065026
+sector_services,-0.064884
+missing: log_public_float,-0.062519
+log_total_assets,0.061576
+no_revenue,-0.058646
+missing: asset_growth,0.045277
+missing: two_year_loss,0.043466
+missing: net_income_change_to_assets,0.043466
+missing: roa,-0.043144
+missing: net_loss,-0.043144
+cash_to_assets,0.042432
+revenue_growth,-0.035774
+liabilities_to_assets,-0.035032
+sector_retail,0.030138
+sector_wholesale,0.029624
+sector_manufacturing,-0.027818
+interest_coverage,-0.025149
+float_to_liabilities,-0.016039
+missing: interest_coverage,0.013153
+sector_construction,-0.012746
+missing: float_to_liabilities,0.001412
+missing: negative_equity,0.000234

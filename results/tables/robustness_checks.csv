@@ -1,10 +1,10 @@
 check,subset,firm-years,positives,ROC-AUC,avg precision,base rate,Altman ROC-AUC,Altman avg precision
-main result,all test firm-years,12399,1591,0.905094,0.550225,0.128317,0.754937,0.236028
-1. bankruptcy-only label,all test firm-years,12399,160,0.88636,0.144073,0.012904,0.750021,0.024877
-2. no distress event in prior 12 months,"test, first-time only",10890,749,0.878874,0.352183,0.068779,0.734392,0.125279
-3. model without prior-distress feature,all test firm-years,12399,1591,0.882342,0.485691,0.128317,0.754937,0.236028
-3. model without prior-distress feature,"test, first-time only",10890,749,0.876927,0.357891,0.068779,0.734392,0.125279
-4. size,public float > $700M,4511,64,0.910024,0.258207,0.014188,0.866293,0.101503
-4. size,public float <= $700M or unknown,7888,1527,0.861595,0.561905,0.193585,0.65915,0.247833
-5. market data,test firm-years with prices: financial features,9299,1018,0.915661,0.532755,0.109474,0.77263,0.230817
-5. market data,test firm-years with prices: + market features,9299,1018,0.92599,0.559031,0.109474,0.77263,0.230817
+main result,all test firm-years,12399,1752,0.909347,0.604006,0.141302,0.752782,0.256618
+1. bankruptcy-only label,all test firm-years,12399,158,0.890056,0.151233,0.012743,0.751385,0.024761
+2. no distress event in prior 12 months,"test, first-time only",10757,764,0.874879,0.363402,0.071024,0.725917,0.126418
+3. model without prior-distress feature,all test firm-years,12399,1752,0.884958,0.53642,0.141302,0.752782,0.256618
+3. model without prior-distress feature,"test, first-time only",10757,764,0.874786,0.379103,0.071024,0.725917,0.126418
+4. size,public float > $700M,4511,73,0.877166,0.246887,0.016183,0.813283,0.096848
+4. size,public float <= $700M or unknown,7888,1679,0.871004,0.617895,0.212855,0.658947,0.270443
+5. market data,test firm-years with prices: financial features,9299,1122,0.921784,0.582793,0.120658,0.77223,0.252376
+5. market data,test firm-years with prices: + market features,9299,1122,0.931497,0.611064,0.120658,0.77223,0.252376

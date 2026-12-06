@@ -6,9 +6,9 @@
   "firm_years": 64739,
   "firm_year_companies": 9530,
   "labelled_firm_years": 60929,
-  "distress_events_labelled": 4260,
-  "bankruptcy_events_labelled": 610,
-  "delisting_events_labelled": 3956,
+  "distress_events_labelled": 4738,
+  "bankruptcy_events_labelled": 597,
+  "delisting_events_labelled": 4494,
   "spac_companies_excluded": 97,
   "defense_aero_companies": 100,
   "firm_years_with_market_features": 34038

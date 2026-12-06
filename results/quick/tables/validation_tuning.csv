@@ -1,7 +1,7 @@
 model,params,val_avg_precision,val_roc_auc
-Logistic regression,"{""C"": 0.1}",0.39382,0.796992
-Logistic regression,"{""C"": 1.0}",0.394176,0.797087
-Random forest,"{""min_samples_leaf"": 20, ""max_features"": 0.2, ""n_estimators"": 150}",0.498036,0.878709
-Random forest,"{""min_samples_leaf"": 20, ""max_features"": 0.4, ""n_estimators"": 150}",0.496814,0.875148
-Gradient boosting,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 15, ""max_iter"": 150}",0.493475,0.881038
-Gradient boosting,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 31, ""max_iter"": 150}",0.499815,0.881161
+Logistic regression,"{""C"": 0.1}",0.437394,0.799571
+Logistic regression,"{""C"": 1.0}",0.437913,0.799678
+Random forest,"{""min_samples_leaf"": 20, ""max_features"": 0.2, ""n_estimators"": 150}",0.541659,0.882456
+Random forest,"{""min_samples_leaf"": 20, ""max_features"": 0.4, ""n_estimators"": 150}",0.536203,0.876705
+Gradient boosting,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 15, ""max_iter"": 150}",0.538355,0.884804
+Gradient boosting,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 31, ""max_iter"": 150}",0.53246,0.885514

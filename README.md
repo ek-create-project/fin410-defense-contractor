@@ -35,7 +35,7 @@ volatility, maximum drawdown, dollar volume, and monthly closes of defense/aeros
 | Companies in the SEC universe (reported total assets 2011–2025) | 15,180 |
 | Firm-years (10-Ks filed 2012-01-01 to 2026-11-30, excluding financials, utilities and SPACs) | 64,739 from 9,530 companies |
 | Firm-years with a known 12-month outcome (10-K filed by 2025-11-30) | 60,929 |
-| Distressed firm-years | 4,260 (7.0%): 610 bankruptcy, 3,956 financial delisting notice |
+| Distressed firm-years | 4,738 (7.8%): 597 bankruptcy, 4,494 financial delisting notice |
 | Defense / aerospace companies | 100 (909 firm-years) |
 | Firm-years with Yahoo Finance market features (secondary analysis) | 34,038 |
 
@@ -53,13 +53,23 @@ the company itself (not just a subsidiary) is a debtor. A delisting notice count
 merger and describes a *financial* compliance failure; voluntary exchange transfers, deregistrations, governance
 notices, warrant-only delistings and the 2021 wave of late filings caused by SPAC warrant-accounting restatements
 are excluded. The text of the 8-K item section is used only to build the label; no filing text is a model input.
-A random sample of counted and excluded events is in `results/tables/label_validation_sample.csv` for review.
+**Hand check of the label.** I read 40 randomly drawn events (counted and excluded) against the original 8-K
+text (`results/tables/label_validation_sample.csv`, column `my_verdict`). The first version of the rules was right on
+34 of 40 (85%). The 6 errors showed three rule problems, which were fixed before the final run:
+(1) the merger rule excluded every delisting notice filed near a merger without reading it, so real price and
+equity notices were dropped; now a notice in a merger window is excluded only if its text says the delisting is
+caused by the merger; (2) exchange rule numbers (e.g. Nasdaq 5250(c) late report, NYSE American 1003(f)(v) low
+price) and wording such as "have not yet filed our quarterly report" were not recognized; (3) Item 1.03 was
+sometimes used for unrelated news (a reverse split), and the text reader sometimes picked up a cross-reference
+("Item 1.03 ... is incorporated herein by reference") instead of the real section. After the fix all 40 sample
+events are classified as I judged them (column `category_after_fix`). The fix added 478 distressed firm-years
+(net), mostly price and equity notices that had been wrongly dropped.
 
 **SPACs are excluded.** Special purpose acquisition companies (shells that hold IPO money in trust until they
 merge with a private company) normally carry SEC code 6770 and are excluded with the financial companies. 97
 SPACs filed under an operating industry code (e.g. FACT II Acquisition Corp. under "aircraft parts") are also
 removed: name contains "Acquisition Corp/Co/Inc", "Merger Corp" or "Blank Check" and no revenue in any 10-K.
-Their delisting notices reflect missed merger deadlines, not failing businesses (33% "distress" rate vs 7%).
+Their delisting notices reflect missed merger deadlines or too few shareholders, not failing businesses.
 
 ## Approach
 1. **Features** (32, all public on the 10-K filing date): size (log assets, log public float), leverage,
@@ -76,28 +86,28 @@ Their delisting notices reflect missed merger deadlines, not failing businesses 
    latest 10-K.
 
 ## Results
-Test set: 12,399 firm-years from 10-Ks filed 2023 – Nov 2025, of which 12.8% were followed by distress.
+Test set: 12,399 firm-years from 10-Ks filed 2023 – Nov 2025, of which 14.1% were followed by distress.
 
 | Model | ROC-AUC (95% CI) | Average precision (95% CI) | Recall* | Precision* | F1* | Flagged* |
 |---|---|---|---|---|---|---|
-| Altman Z'' (benchmark) | 0.755 (0.744–0.767) | 0.236 (0.224–0.249) | 0.919 | 0.191 | 0.316 | 61.8% |
-| Logistic regression | 0.843 (0.833–0.854) | 0.459 (0.434–0.486) | 0.874 | 0.257 | 0.397 | 43.7% |
-| **Random forest** (best on validation) | **0.905 (0.898–0.912)** | **0.550 (0.524–0.578)** | 0.924 | 0.337 | 0.494 | 35.2% |
-| Gradient boosting | 0.902 (0.895–0.910) | 0.548 (0.523–0.574) | 0.907 | 0.332 | 0.486 | 35.1% |
+| Altman Z'' (benchmark) | 0.753 (0.742–0.764) | 0.257 (0.244–0.270) | 0.911 | 0.207 | 0.338 | 62.1% |
+| Logistic regression | 0.851 (0.842–0.861) | 0.511 (0.485–0.537) | 0.882 | 0.283 | 0.428 | 44.1% |
+| **Random forest** (best on validation) | **0.909 (0.903–0.916)** | **0.604 (0.578–0.629)** | 0.921 | 0.383 | 0.541 | 33.9% |
+| Gradient boosting | 0.908 (0.901–0.915) | 0.589 (0.564–0.614) | 0.909 | 0.374 | 0.530 | 34.4% |
 
 \* At the threshold chosen on the 2022 validation year to catch at least 80% of distressed firm-years.
-A random ranking would have average precision 0.128 (the base rate).
+A random ranking would have average precision 0.141 (the base rate).
 
-**Robustness (random forest vs Altman Z'', test ROC-AUC):** bankruptcy-only label 0.886 vs 0.750; firm-years with
-no distress event in the prior 12 months 0.879 vs 0.734; model without the prior-distress feature 0.882;
-companies with public float above $700M 0.910 vs 0.866; adding Yahoo Finance market features (on the half of
-firm-years that have prices) 0.926 vs 0.916 without. Full table: `results/tables/robustness_checks.csv`.
+**Robustness (random forest vs Altman Z'', test ROC-AUC):** bankruptcy-only label 0.890 vs 0.751; firm-years with
+no distress event in the prior 12 months 0.875 vs 0.726; model without the prior-distress feature 0.885;
+companies with public float above $700M 0.877 vs 0.813; adding Yahoo Finance market features (on the
+three-quarters of test firm-years that have prices) 0.931 vs 0.922 without. Full table: `results/tables/robustness_checks.csv`.
 
 **Most important features** (permutation importance): a distress event in the prior 12 months, company size,
-EBIT/assets, return on assets, liabilities/assets, operating cash flow/assets.
+EBIT/assets, operating cash flow/assets, return on assets, public float, liabilities/assets.
 
-**Defense/aerospace application.** In the test years the model (trained on 2012–2021 only) flagged all 13
-defense/aerospace firm-years that were followed by distress, while flagging 40 of 186 in total. Eight of the 13
+**Defense/aerospace application.** In the test years the model (trained on 2012–2021 only) flagged all 14
+defense/aerospace firm-years that were followed by distress, while flagging 40 of 186 in total. Nine of the 14
 already had a distress event in the prior 12 months; the 5 first-time cases (Momentus, AgEagle, Terran Orbital,
 AERWINS, New Horizon Aircraft) were all flagged too. On the latest 10-Ks, 7 of 64 defense/aerospace companies are on the
 watch list (the riskiest 27% of all companies scored); all large prime contractors (Lockheed Martin, RTX,
@@ -105,8 +115,8 @@ Northrop Grumman, General Dynamics, L3Harris, Huntington Ingalls, Boeing) rank i
 See `results/figures/07_defense_current_risk.png` and `results/tables/defense_current_risk.csv`.
 
 **Limitations.** Most positive cases are delisting notices at small companies, so the model is strongest at
-spotting small-company distress; large-company distress is rare (64 test cases above $700M float). Precision is
-modest: about two of three flags are false alarms. The test years had more distress than the training years, so
+spotting small-company distress; large-company distress is rare (73 test cases above $700M float). Precision is
+modest: about three of five flags are false alarms. The test years had more distress than the training years, so
 predicted probabilities in the riskiest group are too low (`05_calibration_best_model.png`). Defense companies are
 identified by industry code plus a list of known contractors, which is imperfect.
 
