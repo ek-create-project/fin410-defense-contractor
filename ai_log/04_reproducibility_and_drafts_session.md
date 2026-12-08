@@ -59,5 +59,7 @@
 
 ## What I kept / what I changed
 
-*(Edward to complete: e.g. whether I accepted the Python 3.13 requirement, how I used the reference drafts
-for my own report and slides, and what I think of the Virgin Orbit correction.)*
+- After I conducted my manual review of the 40 data points, I had the choice of two options: one option was where I could just cut my losses and report the 6 incorrect companies as a limitation. I chose to rebuild the data, despite the increased time. As a result, 478 distressed firm-years were added and the average precision rose from 0.550 to 0.604. 
+   - Note: the manual review of the 40 companies was done in this session but was mainly for data collection (session 2). When I chose to rebuild the data, I was worried about how much reworking we had to do, especially because adjusting the labels would have downstream effects that could impact all of the deliverables and the results. 
+- I double checked Claude on the reproducibility of the data, especially after the significant change we made. Claude reported that the “fresh-clone test” passed. However, I wanted to verify this was actually the case and prompted Claude with the wording from the directions and to double check. 
+- Throughout the four sessions, Claude automatically uploaded logs to Github. I decided to keep Claude’s summary of the prompts I made and the results. I also chose to write the reflection portion myself so it would be my thoughts in my own words.
