@@ -20,7 +20,7 @@
 9. Asked whether the check could use 750 companies instead of 1,000.
 10. Connected GitHub and asked the agent to begin the data-collection notebook.
 
-## What the agent produced
+## What Claude produced
 
 - A summary of the deliverables, grading weights and risks (repeatability, survivorship bias, SEC User-Agent,
   no free Russell 3000 list, label definition, commit history).
