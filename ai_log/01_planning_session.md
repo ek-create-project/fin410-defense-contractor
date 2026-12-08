@@ -3,7 +3,7 @@
 **Agent:** Claude Code (cloud session)
 **Date:** 2026-12-03
 
-## Prompts I gave the agent (in order)
+## Prompts given to Claude Code (in order)
 
 1. Uploaded my approved proposal slides and the Project 2 assignment directions. Asked the agent to digest the
    directions and list the deliverables, without building anything yet. Noted the deadline is 08 Dec 23:59.
