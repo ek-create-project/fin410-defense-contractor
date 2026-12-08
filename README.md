@@ -18,7 +18,7 @@ The central question this exercise explores is: Can financial-statement data pub
 | ----- | ----- | ----- |
 | [SEC EDGAR submissions API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | Company profile (SIC industry), filing history, 8-K item codes | Public, no key; U.S. government work (public domain) |
 | [SEC EDGAR XBRL company-facts and frames APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | Annual financial-statement values from each 10-K | Public, no key; public domain |
-| Yahoo Finance via [yfinance](https://github.com/ranaroussi/yfinance) | Daily prices/volume (secondary analysis only) | Public, unofficial API; raw prices are not redistributed |
+| Yahoo Finance via [yfinance](https://github.com/ranaroussi/yfinance) | Daily prices/volume (secondary analysis only) | Public, unofficial API; only derived features (return, volatility, drawdown, dollar volume) are included, not the prices |
 
 The dataset was frozen on November 30, 2026.
 
@@ -37,7 +37,6 @@ The dataset was frozen on November 30, 2026.
 | `data/processed/companies.csv` | Company profile: SIC industry, filer category, ticker, defense/aerospace and SPAC flags |
 | `data/processed/events_8k.csv` | Every Item 1.03 / 3.01 8-K and how it was classified |
 | `data/processed/market_features.csv.gz` | 12-month return, volatility, max drawdown, dollar volume before each 10-K |
-| `data/processed/defense_prices_monthly.csv` | Monthly adjusted closes of defense/aerospace stocks |
 | `data/processed/manifest.json` | Freeze date and the counts above |
 
 ### Labeling
