@@ -55,7 +55,7 @@
 | The first rerun dropped 113 real bankruptcies: the text reader grabbed "Item 1.03 ... is incorporated herein by reference" instead of the real section | Agent, comparing old and new labels | Pick the mention followed directly by the item title; re-downloaded 776 filings |
 | Two new phrases were too broad ("financial condition" in boilerplate, NYSE rule 802.01B also covering the 300-shareholder minimum) | Agent, reading samples of newly counted notices | Narrowed both; reran |
 | README claimed SPACs had a 33% "distress" rate; that figure came from the old rules and is not computed in the notebooks | Agent, while updating numbers | Removed the number |
-| Virgin Orbit was cited as a distress case the model "predicted," but its 10-K was filed two weeks **after** its bankruptcy filing | Agent, fact-checking examples while drafting the slides | README corrected: 8 of the 13 defense distress cases already had a distress event in the prior year; the honest test is the 5 first-time cases, all flagged (Momentus, AgEagle, Terran Orbital, AERWINS, New Horizon Aircraft) |
+| Virgin Orbit was cited as a distress case the model "predicted," but its 10-K was filed two weeks **after** its bankruptcy filing | Agent, fact-checking examples while drafting the slides | README corrected: 9 of the 14 defense distress cases already had a distress event in the prior year; the honest test is the 5 first-time cases, all flagged (Momentus, AgEagle, Terran Orbital, AERWINS, New Horizon Aircraft) |
 
 ## What I kept / what I changed
 
