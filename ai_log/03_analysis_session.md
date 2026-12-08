@@ -3,7 +3,7 @@
 **Agent:** Claude Code (cloud session)
 **Dates:** 2026-12-04 to 2026-12-05
 
-## Prompts I gave the agent
+## Prompts given to Claude Code (in order)
 
 1. Told the agent my professor approved dropping the 10-K risk-factor text (too costly in computing and money),
    and asked it to explain what it had done so far, the purpose of each step, and the next steps.
@@ -14,7 +14,7 @@
    training data at all if it is not an operating company**. Decided to keep the current watch-list rule.
 5. "Let's make sure we update the deliverables of that change. Let's go ahead and exclude the SPACs."
 
-## What the agent produced
+## What Claude produced
 
 - `notebooks/02_analysis.ipynb`: data understanding, 32 point-in-time features, time split (train 2012–2021,
   validate 2022, test 2023–Nov 2025), Altman Z'' benchmark, logistic regression, random forest, gradient
