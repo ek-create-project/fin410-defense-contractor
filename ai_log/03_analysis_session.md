@@ -41,6 +41,8 @@
 | Average precision | 0.545 | 0.550 |
 | Defense companies on watch list | 8 of 65 | 7 of 64 |
 
+*Note: the table numbers are from before the label fix from reviewing the 40 random cases (final ones are in ai_log 4)
+
 ## What I kept / what I changed
 
 - The biggest thing I changed in this session involved the data we were including in the training set. Claude flagged FACT II Acquisition Corporation as a special purpose acquisition company (SPAC), basically a shell company, and recommended that it should be removed from the list of defense companies but kept in the training data like any other company. This last bit confused me, I thought that since it was only a shell company, it should be removed from the training data because its data would be different from actual companies and introduce superfluous noise. It was a good thing I pushed back on this because it helped us detect additional data points that were overlooked. In the end, I decided to exclude the SPACs from the list of defense companies and the training data, to clarify the way we defined a “defense contractor” to not include shell companies, and to update all the deliverables. This showed that Claude only saw this as a single-company problem with limited impact, so I had to think about how this could impact what information we were putting into the training-data population. 
