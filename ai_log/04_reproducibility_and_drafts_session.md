@@ -3,7 +3,7 @@
 **Agent:** Claude Code (cloud session)
 **Date:** 2026-12-05
 
-## Prompts I gave the agent
+## Prompts given to Claude Code (in order)
 
 1. "Yes, proceed with steps 1 and 2": (1) finish the README, (2) test the repository from a fresh clone.
 2. Asked whether the code is truly reproducible, meaning the professor can run it **without editing any code**
@@ -20,7 +20,7 @@
 9. Uploaded my finished check (34 of 40 correct) and chose **Option A**: fix the label rules and rerun everything,
    rather than (Option B) only reporting the error rate as a limitation.
 
-## What the agent produced
+## What Claude produced
 
 - **`README.md`**: problem, scope change approved by the professor, data sources/sizes/licenses, label
   cleaning, SPAC exclusion, approach, results table with confidence intervals, robustness, defense application,
