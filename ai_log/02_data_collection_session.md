@@ -3,18 +3,18 @@
 **Agent:** Claude Code (cloud session)
 **Dates:** 2026-12-03 to 2026-12-04
 
-## Prompts I gave the agent
+## Prompts given to Claude Code (in order)
 
 1. "I have connected my GitHub, let's begin the data collection notebook."
 
-## What the agent produced
+## What Claude produced
 
 - `notebooks/01_data_collection.ipynb`: builds the company universe from SEC XBRL frames (15,180 companies),
   downloads filing histories and 10-K financial values, labels distress from 8-K items, and pulls Yahoo Finance
   market data for a secondary analysis.
 - A test run on the first 60 companies before the full run (about 1.5 hours of downloads in total).
 
-## Problems the agent found and fixed during testing
+## Problems Claude found and fixed during testing
 
 | Problem found | Example | Fix |
 |---|---|---|
