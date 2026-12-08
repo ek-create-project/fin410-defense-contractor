@@ -38,5 +38,13 @@
   Rockwell Collins). Decision: count a 3.01 only when it is not tied to a merger / change of control.
 
 ## What I kept / what I changed
+- This section was where I provided Claude Code with my intent. I had to be detailed with the information I provided to minimize confusion – with AI agents, failing to provide detailed instructions leaves a lot of room for the AI to interpret by themselves and create a product not aligned with your intent, forcing you to do double-work to fix the mistakes. 
+- The biggest change I made was the decision to remove the 10-K texts:
+   - While I had briefly previewed 10-K filings during the proposal phase, I realized that, at the scale of information I would be looking at (I needed to get data on hundreds, potentially thousands of companies), reading through text-heavy documents would be beyond my scope. It would be prohibitively costly in terms of what my subscription to Claude could process. I was confident that I could still gather enough numerical data for the model, even without the text. I decided to check with Professor Yu about my concerns and received approval to proceed with just looking at the SEC EDGAR database and Yahoo Finance.
+- I began a trend that would continue throughout my engagement with Claude Code, critical engagement:
+   - I asked what I needed from the AI agent “What do you need from me?” for several reasons: 1), to say outright the deliverables I needed to get done; 2), to prompt Claude to reach out to me with questions so that I could be the one making decisions, rather than the AI making possibly flawed assumptions that would create double work later on. 
+While Claude is the most competent AI model I have worked with, I could not take its product at face value and say “yes, go on” after each return. I would read through the returns and challenge/question why the AI did certain things or when I was confused and needed clarification. 
+- Some topics I questioned Claude on or had to make a decision:
+   - Having just finished project 1, where I made a neural network to analyze German credit users, I prompted Claude if neural networks were worth exploring. However, I decided to keep the predetermined models: Altman Z benchmark, logistic regression, random forest, and gradient boosting. 
+   - Another important item I made the call on was realizing thatYahoo Finance would be missing companies that had gone under, which would defeat the whole point of training/testing the model on companies to predict if a defense contractor would experience distress. When Claude brought that up and gave me a choice, I decided to use the SEC EDGAR database as the main training/test and use Yahoo Finance data as secondary information. 
 
-*(Edward to complete: which suggestions I accepted, which I changed, and why.)*
