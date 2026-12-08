@@ -53,4 +53,8 @@ and they were mis-tagged 8-Ks.
 
 ## What I kept / what I changed
 
-*(Edward to complete: how I did the hand check, what errors I found, and whether I agree with the fixes.)*
+- Session 2 was mostly Claude Code running the data and constructing the notebook so I couldn’t be as hands on as in Session 1. But there were still things I had to make a call on.
+  - After finalizing with Professor Yu, I confirmed with Claude Code I was going to drop the 10-K text because of the constraints on computational capability and budget costs. I also chose to “freeze the data.” Since exact reproducibility of the exercise is a key grading component, allowing the data to update when the Professor/someone else reruns the code would cause the numbers to drift to the present, causing them to get different numbers from me. Thus, I froze the data up until 30 Nov 2026.
+- There were also times I questioned Claude on what it did and/or checked it work:
+  - After Claude finished constructing the data analysis notebook, I prompted Claude to explain what it had just done and why. This was so I could orient myself to where we were in the process. 
+  - I manually reviewed 40 label events, where Claude assigned what kind of distress event a company was going through (ex: financial delisting, bankruptcy). This entailed me reading 8-K text to see for myself whether Claude’s classifications of those randomly selected companies were right. I assessed that 6 out of the 40 were incorrect, such as a company being listed for bankruptcy not actually citing bankruptcy anywhere in their 8-K. It is important to note that Claude had previously said that there were “0 mismatches,” which goes to show that AIs can be wrong when they make such claims. As a result, this meant we had to amend the way labels were assigned and notebooks were rerun.
